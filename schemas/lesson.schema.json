@@ -432,6 +432,27 @@
           "items": {
             "$ref": "#/$defs/triple"
           }
+        },
+        "speaking": {
+          "type": "object",
+          "properties": {
+            "prompt": {
+              "type": "string",
+              "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+            },
+            "alternatives": {
+              "type": "array",
+              "minItems": 0,
+              "items": {
+                "$ref": "#/$defs/triple"
+              }
+            }
+          },
+          "required": [
+            "prompt"
+          ],
+          "additionalProperties": false,
+          "description": "Tình huống tiếng Việt cho Dạng 5 trên câu translation. Các phương án bổ sung chỉ dùng khi nói."
         }
       },
       "required": [

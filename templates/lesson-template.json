@@ -153,7 +153,17 @@
           "pinyin": "jīnwǎn",
           "vi": "tối nay"
         }
-      ]
+      ],
+      "speaking": {
+        "prompt": "Bạn cùng phòng hỏi dự định tối nay. Hãy nói rằng bạn muốn viết nhật ký.",
+        "alternatives": [
+          {
+            "cn": "今晚我打算写日记。",
+            "pinyin": "Jīnwǎn wǒ dǎsuàn xiě rìjì.",
+            "vi": "Tối nay tôi định viết nhật ký."
+          }
+        ]
+      }
     },
     {
       "id": "sample-01-q002",

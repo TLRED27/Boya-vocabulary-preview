@@ -122,6 +122,11 @@ function validateTasks(list, words, prefix) {
       "ID bài tập trùng hoặc sai: " + q.id,
     );
     ids.add(q.id);
+    if (q.speaking)
+      check(
+        q.type === "translation",
+        q.id + ": tình huống luyện nói cần câu translation",
+      );
     check(
       new Set(q.related).size === q.related.length &&
         q.related.every((id) => words.some((w) => w.id === id)),
@@ -261,7 +266,7 @@ const hintLabels = {
   all: "Ẩn toàn bộ từ gợi ý",
 };
 let hiddenHints;
-function translationHelp(q) {
+function translationHelp(q, terms = translationTerms(q)) {
   if (!hiddenHints) {
     try {
       hiddenHints = JSON.parse(localStorage.getItem(KEY + "_translationHints"));
@@ -279,7 +284,7 @@ function translationHelp(q) {
         `<label><input type="checkbox" data-mask="${k}" ${hiddenHints[k] ? "checked" : ""}> ${label}</label>`,
     )
     .join("");
-  const hints = translationTerms(q)
+  const hints = terms
     .map(
       (t) =>
         `<span class="hintTerm"><strong class="cn">${escapeHTML(t.cn)}</strong>${["pinyin", "vi"].map((k) => `<span data-part="${k}" ${hiddenHints[k] ? "hidden" : ""}>${escapeHTML(t[k])}</span>`).join("")}</span>`,

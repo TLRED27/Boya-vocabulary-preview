@@ -1740,6 +1740,11 @@
           "cn": "对…感激",
           "pinyin": "duì…gǎnjī",
           "vi": "cảm kích về…"
+        },
+        {
+          "cn": "非常感激",
+          "pinyin": "fēicháng gǎnjī",
+          "vi": "vô cùng biết ơn"
         }
       ],
       "grammar": [
@@ -8070,7 +8075,17 @@
           "pinyin": "diànhuà hàomǎ",
           "vi": "số điện thoại"
         }
-      ]
+      ],
+      "speaking": {
+        "prompt": "Bạn muốn giữ liên lạc với một bạn mới quen. Hãy lịch sự xin số điện thoại của bạn ấy.",
+        "alternatives": [
+          {
+            "cn": "可以告诉我你的电话号码吗？",
+            "pinyin": "Kěyǐ gàosu wǒ nǐ de diànhuà hàomǎ ma?",
+            "vi": "Bạn có thể cho tôi biết số điện thoại của bạn không?"
+          }
+        ]
+      }
     },
     {
       "id": "boya-03-q183",
@@ -8158,7 +8173,17 @@
           "pinyin": "chóngfù yí biàn",
           "vi": "nhắc lại một lần"
         }
-      ]
+      ],
+      "speaking": {
+        "prompt": "Bạn nghe chưa rõ lời người đối diện. Hãy xin lỗi và nhờ họ nhắc lại một lần.",
+        "alternatives": [
+          {
+            "cn": "不好意思，请再说一遍。",
+            "pinyin": "Bù hǎoyìsi, qǐng zài shuō yí biàn.",
+            "vi": "Xin lỗi, vui lòng nói lại một lần."
+          }
+        ]
+      }
     },
     {
       "id": "boya-03-q186",
@@ -8241,7 +8266,10 @@
           "pinyin": "méi kòng",
           "vi": "không rảnh"
         }
-      ]
+      ],
+      "speaking": {
+        "prompt": "Hôm nay bạn bận và không thể đến cuộc hẹn. Hãy giải thích và hỏi một người bạn có thể đi thay mình không."
+      }
     },
     {
       "id": "boya-03-q189",
@@ -8329,7 +8357,10 @@
           "pinyin": "yìzhí",
           "vi": "luôn luôn"
         }
-      ]
+      ],
+      "speaking": {
+        "prompt": "Một người bạn đã luôn giúp đỡ bạn. Hãy bày tỏ lòng biết ơn sâu sắc vì điều đó."
+      }
     },
     {
       "id": "boya-03-q192",
@@ -8357,7 +8388,10 @@
           "pinyin": "bāng…yí ge máng",
           "vi": "giúp… một việc"
         }
-      ]
+      ],
+      "speaking": {
+        "prompt": "Bạn đang chuyển đồ và muốn nhờ người bên cạnh. Hãy hỏi xem họ có thể giúp bạn một việc không."
+      }
     },
     {
       "id": "boya-03-q193",
@@ -8472,7 +8506,10 @@
           "pinyin": "qǔxiāo",
           "vi": "hủy bỏ"
         }
-      ]
+      ],
+      "speaking": {
+        "prompt": "Bạn phụ trách thông báo cho đội bóng. Hãy báo rằng trận đấu bị hủy vì mưa lớn."
+      }
     },
     {
       "id": "boya-03-q197",
@@ -8566,7 +8603,10 @@
           "pinyin": "yì pán",
           "vi": "một đĩa"
         }
-      ]
+      ],
+      "speaking": {
+        "prompt": "Bạn đang xem thực đơn với bạn bè. Hãy đề nghị cả nhóm gọi một đĩa thịt heo chua ngọt."
+      }
     },
     {
       "id": "boya-03-q200",
@@ -8594,7 +8634,10 @@
           "pinyin": "xīhóngshì chǎo jīdàn",
           "vi": "trứng xào cà chua"
         }
-      ]
+      ],
+      "speaking": {
+        "prompt": "Bạn gọi món cho cả nhóm. Hãy nhờ nhân viên mang một đĩa trứng xào cà chua."
+      }
     },
     {
       "id": "boya-03-q201",

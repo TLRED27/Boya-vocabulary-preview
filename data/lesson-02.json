@@ -2137,6 +2137,11 @@
           "cn": "例如，…",
           "pinyin": "lìrú, …",
           "vi": "ví dụ, …"
+        },
+        {
+          "cn": "例如苹果和梨",
+          "pinyin": "lìrú píngguǒ hé lí",
+          "vi": "ví dụ như táo và lê"
         }
       ],
       "comparisons": [
@@ -2654,7 +2659,17 @@
           "pinyin": "bàn…shǒuxù",
           "vi": "làm thủ tục"
         }
-      ]
+      ],
+      "speaking": {
+        "prompt": "Bạn trực bàn đón tân sinh viên. Hãy lịch sự nhắc một bạn làm thủ tục nhập học trước.",
+        "alternatives": [
+          {
+            "cn": "请先办理入学手续。",
+            "pinyin": "Qǐng xiān bànlǐ rùxué shǒuxù.",
+            "vi": "Xin hãy làm thủ tục nhập học trước."
+          }
+        ]
+      }
     },
     {
       "id": "boya-02-q003",
@@ -2727,7 +2742,17 @@
           "pinyin": "shàngkè qián",
           "vi": "trước giờ học"
         }
-      ]
+      ],
+      "speaking": {
+        "prompt": "Bạn cùng lớp hỏi bí quyết học tập. Hãy cho biết ngày nào bạn cũng chuẩn bị bài trước giờ học.",
+        "alternatives": [
+          {
+            "cn": "每天上课前我都预习。",
+            "pinyin": "Měitiān shàngkè qián wǒ dōu yùxí.",
+            "vi": "Mỗi ngày trước giờ học tôi đều chuẩn bị bài."
+          }
+        ]
+      }
     },
     {
       "id": "boya-02-q006",
@@ -3057,7 +3082,17 @@
           "pinyin": "dàxué shēnghuó",
           "vi": "cuộc sống đại học"
         }
-      ]
+      ],
+      "speaking": {
+        "prompt": "Gặp lại một tân sinh viên sau vài tuần, hãy hỏi bạn ấy đã quen với cuộc sống đại học chưa.",
+        "alternatives": [
+          {
+            "cn": "你习惯大学生活了吗？",
+            "pinyin": "Nǐ xíguàn dàxué shēnghuó le ma?",
+            "vi": "Bạn đã quen với cuộc sống đại học chưa?"
+          }
+        ]
+      }
     },
     {
       "id": "boya-02-q021",
@@ -3146,7 +3181,17 @@
           "pinyin": "guàng gōngyuán",
           "vi": "đi dạo công viên"
         }
-      ]
+      ],
+      "speaking": {
+        "prompt": "Khi trò chuyện về gia đình, hãy kể rằng ngày nào ông nội cũng đi dạo công viên.",
+        "alternatives": [
+          {
+            "cn": "爷爷每天都去公园散步。",
+            "pinyin": "Yéye měitiān dōu qù gōngyuán sànbù.",
+            "vi": "Ngày nào ông nội cũng đi dạo trong công viên."
+          }
+        ]
+      }
     },
     {
       "id": "boya-02-q025",

@@ -278,6 +278,11 @@
           "cn": "也",
           "pinyin": "yě",
           "vi": "cũng"
+        },
+        {
+          "cn": "不仅如此",
+          "pinyin": "bùjǐn rúcǐ",
+          "vi": "không chỉ có vậy"
         }
       ],
       "comparisons": [
@@ -2665,7 +2670,17 @@
           "pinyin": "shēntǐ hěn hǎo",
           "vi": "sức khỏe rất tốt"
         }
-      ]
+      ],
+      "speaking": {
+        "prompt": "Bạn bè cho rằng ăn chay hằng ngày dễ làm người ta yếu đi. Hãy kể về một người đàn ông ngày nào cũng ăn chay mà sức khỏe vẫn rất tốt.",
+        "alternatives": [
+          {
+            "cn": "虽然他每天吃素，但是身体很好。",
+            "pinyin": "Suīrán tā měitiān chī sù, dànshì shēntǐ hěn hǎo.",
+            "vi": "Tuy anh ấy ăn chay mỗi ngày nhưng sức khỏe rất tốt."
+          }
+        ]
+      }
     },
     {
       "id": "boya-01-q005",
@@ -2703,7 +2718,10 @@
           "pinyin": "Zuótiān wǒ gěi bàba māma fā le yìxiē wǒ gāng pāi de zhàopiàn.",
           "vi": "Hôm qua tôi đã gửi cho bố mẹ một ít ảnh tôi vừa chụp."
         }
-      ]
+      ],
+      "speaking": {
+        "prompt": "Bạn đang kể chuyện gia đình. Hãy nói rằng hôm qua bạn đã gửi cho bố mẹ một số bức ảnh mình vừa chụp."
+      }
     }
   ]
 }
