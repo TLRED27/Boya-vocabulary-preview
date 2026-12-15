@@ -97,6 +97,56 @@ function wordData(w, legacy = false) {
   }
   return result;
 }
+// A v1 TXT import can have the same numeric tab ID as a published lesson.
+// Compare the actual vocabulary, never the tab position or the title alone.
+function retireDiary(list, records, archive) {
+  const official = list.find(
+    (l) => l.key === "boya-02" && l.lessonId === "boya-02",
+  );
+  if (
+    !official ||
+    official.title !== "Bài 2 · Một trang nhật ký" ||
+    official.source?.lesson !== 2 ||
+    official.words.length !== 30
+  )
+    return list;
+  const headword = (w) => {
+    const han = identity(w.word).replace(/[^\p{Script=Han}]/gu, "");
+    return han === "老" ? "老是" : han;
+  };
+  const targets = new Map(official.words.map((w) => [headword(w), w]));
+  return list.filter((l) => {
+    if (
+      l.key ||
+      l.lessonId ||
+      l.words.length !== 30 ||
+      !/^Bài2[-–—·:：]一篇日记$/iu.test(identity(l.title))
+    )
+      return true;
+    const matches = l.words.map((w) => targets.get(headword(w)));
+    // Allow minor transcription differences. Never guess the ID of an unmatched word.
+    if (new Set(matches.filter(Boolean)).size < 27) return true;
+    const saved = {};
+    l.words.forEach((w, i) => {
+      const old = records[w.id],
+        target = matches[i];
+      if (!old) return;
+      saved[w.id] = old;
+      if (!target) return;
+      const current = records[target.id];
+      records[target.id] = current
+        ? {
+            ...current,
+            ok: current.ok + old.ok,
+            wrong: current.wrong + old.wrong,
+          }
+        : old;
+      delete records[w.id];
+    });
+    archive.push({ lesson: l, records: saved });
+    return false;
+  });
+}
 function validate(data) {
   data = withCatalog(data);
   check(
@@ -168,7 +218,15 @@ function validate(data) {
       }
     }
   }
-  return { version: 2, lessons: list, records, hidden: data.hidden };
+  const diaryArchive = [...(data.diaryArchive ?? [])];
+  const active = retireDiary(list, records, diaryArchive);
+  return {
+    version: 2,
+    lessons: active,
+    records,
+    hidden: data.hidden,
+    ...(diaryArchive.length ? { diaryArchive } : {}),
+  };
 }
 let state,
   source,

@@ -157,6 +157,9 @@ function withCatalog(data) {
     const oldFirst = !l.key && l.id === 1 && catalog.has("boya-01");
     const oldDiary =
       !l.key &&
+      // Only the old bundled diary had structured uses. A v1 TXT lesson
+      // may share the title and numeric ID without belonging to the catalog.
+      l.words?.some((w) => w.uses?.length) &&
       catalog.has("boya-02") &&
       (l.title === catalog.get("boya-02").title ||
         l.title === "Bài 2: 一篇日记 · Yì piān rìjì · Một trang nhật ký");
