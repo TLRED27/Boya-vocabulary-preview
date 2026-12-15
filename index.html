@@ -153,7 +153,7 @@ let lessons=[];
 let currentLessonId=null,currentMode='vocab',currentExerciseType='context',currentQuestionIndex=0;
 let hidePinyin=false,hideMeaning=false,searchQuery='',selectedSentenceWords=[];
 const $=id=>document.getElementById(id);
-const EX_TYPES=[['context','Dạng 1 • Ngữ cảnh','Diễn đạt tự nhiên','Sắc thái & ngữ pháp'],['collocation','Dạng 2 • Kết hợp từ','Hội thoại thực tế','Từ bài này + bài trước'],['sentence','Dạng 3 • Đặt câu','Sắp xếp trật tự từ','Ngữ pháp trọng tâm'],['translation','Dạng 4 • Dịch Việt → Trung','Chuyển câu tiếng Trung','Gõ câu & đối chiếu mẫu'],['speaking','DẠNG 5 · LUYỆN NÓI VIỆT → TRUNG','Phản xạ giao tiếp tự nhiên','Nói tiếng Trung và kiểm tra đáp án.']];
+const EX_TYPES=[['context','Dạng 1 • Ngữ cảnh','Diễn đạt tự nhiên','Sắc thái & ngữ pháp'],['collocation','Dạng 2 • Kết hợp từ','Hội thoại thực tế','Từ bài này + bài trước'],['sentence','Dạng 3 • Đặt câu','Sắp xếp trật tự từ','Ngữ pháp trọng tâm'],['translation','Dạng 4 • Dịch Việt → Trung','Chuyển câu tiếng Trung','Gõ câu & đối chiếu mẫu'],['speaking','DẠNG 5 · HỘI THOẠI TƯƠNG TÁC','Luyện phản xạ giao tiếp và vận dụng từ vựng thực tế.','']];
 
 
 function renderLessonTabs(){

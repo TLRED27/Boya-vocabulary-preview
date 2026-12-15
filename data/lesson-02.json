@@ -2137,11 +2137,6 @@
           "cn": "例如，…",
           "pinyin": "lìrú, …",
           "vi": "ví dụ, …"
-        },
-        {
-          "cn": "例如苹果和梨",
-          "pinyin": "lìrú píngguǒ hé lí",
-          "vi": "ví dụ như táo và lê"
         }
       ],
       "comparisons": [
@@ -2659,17 +2654,7 @@
           "pinyin": "bàn…shǒuxù",
           "vi": "làm thủ tục"
         }
-      ],
-      "speaking": {
-        "prompt": "Bạn trực bàn đón tân sinh viên. Hãy lịch sự nhắc một bạn làm thủ tục nhập học trước.",
-        "alternatives": [
-          {
-            "cn": "请先办理入学手续。",
-            "pinyin": "Qǐng xiān bànlǐ rùxué shǒuxù.",
-            "vi": "Xin hãy làm thủ tục nhập học trước."
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "boya-02-q003",
@@ -2742,17 +2727,7 @@
           "pinyin": "shàngkè qián",
           "vi": "trước giờ học"
         }
-      ],
-      "speaking": {
-        "prompt": "Bạn cùng lớp hỏi bí quyết học tập. Hãy cho biết ngày nào bạn cũng chuẩn bị bài trước giờ học.",
-        "alternatives": [
-          {
-            "cn": "每天上课前我都预习。",
-            "pinyin": "Měitiān shàngkè qián wǒ dōu yùxí.",
-            "vi": "Mỗi ngày trước giờ học tôi đều chuẩn bị bài."
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "boya-02-q006",
@@ -3082,17 +3057,7 @@
           "pinyin": "dàxué shēnghuó",
           "vi": "cuộc sống đại học"
         }
-      ],
-      "speaking": {
-        "prompt": "Gặp lại một tân sinh viên sau vài tuần, hãy hỏi bạn ấy đã quen với cuộc sống đại học chưa.",
-        "alternatives": [
-          {
-            "cn": "你习惯大学生活了吗？",
-            "pinyin": "Nǐ xíguàn dàxué shēnghuó le ma?",
-            "vi": "Bạn đã quen với cuộc sống đại học chưa?"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "boya-02-q021",
@@ -3181,17 +3146,7 @@
           "pinyin": "guàng gōngyuán",
           "vi": "đi dạo công viên"
         }
-      ],
-      "speaking": {
-        "prompt": "Khi trò chuyện về gia đình, hãy kể rằng ngày nào ông nội cũng đi dạo công viên.",
-        "alternatives": [
-          {
-            "cn": "爷爷每天都去公园散步。",
-            "pinyin": "Yéye měitiān dōu qù gōngyuán sànbù.",
-            "vi": "Ngày nào ông nội cũng đi dạo trong công viên."
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "boya-02-q025",
@@ -3331,6 +3286,751 @@
           "cn": "电脑通",
           "pinyin": "diànnǎotōng",
           "vi": "người am hiểu máy tính"
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "boya-02-chat01",
+      "title": "Từ tân sinh viên đến người dẫn đường",
+      "context": "Ryan mời Lucia chia sẻ kinh nghiệm nhập học để cùng tổ chức buổi đón sinh viên quốc tế.",
+      "turns": [
+        {
+          "ryan": {
+            "id": "boya-02-chat01-01r",
+            "line": {
+              "cn": "下周新生就到了，你愿意来接他们吗？",
+              "pinyin": "xià zhōu xīn shēng jiù dào le, nǐ yuàn yì lái jiē tā men ma?",
+              "vi": "Tuần sau tân sinh viên đến rồi, cậu có muốn đi đón không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-01l",
+            "prompt": "Tất nhiên, mình vẫn nhớ ngày đầu nhập học mình căng thẳng thế nào.",
+            "answer": {
+              "cn": "当然，我还记得自己入学头一天有多紧张。",
+              "pinyin": "dāng rán, wǒ hái jì de zì jǐ rù xué tóu yì tiān yǒu duō jǐn zhāng.",
+              "vi": "Tất nhiên, mình vẫn nhớ ngày đầu nhập học mình căng thẳng thế nào."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w002",
+              "boya-02-w001"
+            ],
+            "hints": [
+              {
+                "cn": "入学",
+                "pinyin": "rù xué",
+                "vi": "nhập học"
+              },
+              {
+                "cn": "头",
+                "pinyin": "tóu",
+                "vi": "đầu tiên"
+              }
+            ],
+            "explanation": "Dùng từ chỉ đầu tiên trước một ngày. Mệnh đề sau động từ nhớ diễn tả mức độ căng thẳng."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-02r",
+            "line": {
+              "cn": "当时最让你头疼的是什么？",
+              "pinyin": "dāng shí zuì ràng nǐ tóu téng de shì shén me?",
+              "vi": "Hồi đó điều gì khiến cậu đau đầu nhất?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-02l",
+            "prompt": "Lúc làm thủ tục ký túc xá mình đến mẫu đơn cũng không biết điền.",
+            "answer": {
+              "cn": "办宿舍手续的时候，我连表都不会填。",
+              "pinyin": "bàn sù shè shǒu xù de shí hou, wǒ lián biǎo dōu bú huì tián.",
+              "vi": "Lúc làm thủ tục ký túc xá mình đến mẫu đơn cũng không biết điền."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w003",
+              "boya-02-w013"
+            ],
+            "hints": [
+              {
+                "cn": "手续",
+                "pinyin": "shǒuxù",
+                "vi": "thủ tục"
+              },
+              {
+                "cn": "填",
+                "pinyin": "tián",
+                "vi": "điền, lấp"
+              }
+            ],
+            "explanation": "Dùng cấu trúc ngay cả… cũng… để nhấn mạnh khó khăn tưởng chừng đơn giản."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-03r",
+            "line": {
+              "cn": "那咱们怎么帮他们呢？",
+              "pinyin": "nà zán men zěn me bāng tā men ne?",
+              "vi": "Vậy mình giúp các bạn ấy thế nào?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-03l",
+            "prompt": "Trước hết phải cho các bạn ấy xem một mẫu đơn đã điền xong.",
+            "answer": {
+              "cn": "首先得给他们看一张填好的表。",
+              "pinyin": "shǒu xiān děi gěi tā men kàn yì zhāng tián hǎo de biǎo.",
+              "vi": "Trước hết phải cho các bạn ấy xem một mẫu đơn đã điền xong."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w008",
+              "boya-02-w013"
+            ],
+            "hints": [
+              {
+                "cn": "首先",
+                "pinyin": "shǒuxiān",
+                "vi": "trước tiên"
+              },
+              {
+                "cn": "填",
+                "pinyin": "tián",
+                "vi": "điền, lấp"
+              }
+            ],
+            "explanation": "Đặt từ chỉ thứ tự ở đầu câu. Bổ ngữ kết quả cho biết đơn đã được hoàn tất."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-04r",
+            "line": {
+              "cn": "表上哪一项最容易写错？",
+              "pinyin": "biǎo shàng nǎ yí xiàng zuì róng yì xiě cuò?",
+              "vi": "Mục nào trên đơn dễ viết sai nhất?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-04l",
+            "prompt": "Địa chỉ ký túc xá nhất định phải ghi chính xác, nhất là số tòa nhà.",
+            "answer": {
+              "cn": "宿舍地址一定要写准确，尤其是楼号。",
+              "pinyin": "sù shè dì zhǐ yí dìng yào xiě zhǔn què, yóu qí shì lóu hào.",
+              "vi": "Địa chỉ ký túc xá nhất định phải ghi chính xác, nhất là số tòa nhà."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w009",
+              "boya-02-w012"
+            ],
+            "hints": [
+              {
+                "cn": "准确",
+                "pinyin": "zhǔnquè",
+                "vi": "chính xác"
+              },
+              {
+                "cn": "尤其",
+                "pinyin": "yóuqí",
+                "vi": "đặc biệt là"
+              }
+            ],
+            "explanation": "Dùng tính từ sau động từ viết để chỉ kết quả rồi nhấn mạnh một chi tiết."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-05r",
+            "line": {
+              "cn": "办完以后，先带大家去哪儿？",
+              "pinyin": "bàn wán yǐ hòu, xiān dài dà jiā qù nǎr?",
+              "vi": "Làm xong thì dẫn mọi người đi đâu trước?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-05l",
+            "prompt": "Đi dạo một vòng trong trường trước để các bạn làm quen với môi trường mới.",
+            "answer": {
+              "cn": "先在校园里逛一圈，让他们熟悉一下环境。",
+              "pinyin": "xiān zài xiào yuán lǐ guàng yì quān, ràng tā men shú xī yí xià huán jìng.",
+              "vi": "Đi dạo một vòng trong trường trước để các bạn làm quen với môi trường mới."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w024",
+              "boya-02-w018",
+              "boya-02-w019"
+            ],
+            "hints": [
+              {
+                "cn": "逛",
+                "pinyin": "guàng",
+                "vi": "đi dạo, đi xem"
+              },
+              {
+                "cn": "熟悉",
+                "pinyin": "shúxī",
+                "vi": "quen thuộc, biết rõ"
+              },
+              {
+                "cn": "环境",
+                "pinyin": "huánjìng",
+                "vi": "môi trường"
+              }
+            ],
+            "explanation": "Một vòng diễn tả phạm vi đi dạo. Dùng động từ khiến cho để giới thiệu mục đích."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-06r",
+            "line": {
+              "cn": "一天看得完吗？",
+              "pinyin": "yì tiān kàn de wán ma?",
+              "vi": "Một ngày xem hết được không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-06l",
+            "prompt": "Không cần đi khắp trường, ghé vài chỗ thường dùng là được.",
+            "answer": {
+              "cn": "没必要走遍全校，去几个常用的地方就行。",
+              "pinyin": "méi bì yào zǒu biàn quán xiào, qù jǐ gè cháng yòng de dì fang jiù xíng.",
+              "vi": "Không cần đi khắp trường, ghé vài chỗ thường dùng là được."
+            },
+            "alternatives": [
+              {
+                "cn": "不用走遍全校，去几个常用的地方就行。",
+                "pinyin": "bú yòng zǒu biàn quán xiào, qù jǐ gè cháng yòng de dì fang jiù xíng.",
+                "vi": "Không cần đi khắp trường, ghé vài chỗ thường dùng là được."
+              }
+            ],
+            "related": [
+              "boya-02-w028"
+            ],
+            "hints": [
+              {
+                "cn": "必要",
+                "pinyin": "bìyào",
+                "vi": "cần thiết"
+              }
+            ],
+            "explanation": "Phủ định sự cần thiết rồi nêu phương án tối thiểu có thể chấp nhận."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-07r",
+            "line": {
+              "cn": "能说几个具体的地方吗？",
+              "pinyin": "néng shuō jǐ gè jù tǐ de dì fang ma?",
+              "vi": "Cậu nêu vài chỗ cụ thể được không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-07l",
+            "prompt": "Ví dụ như nhà ăn và bệnh viện trường, cả thư viện có thể vào mạng nữa.",
+            "answer": {
+              "cn": "例如食堂和校医院，还有能上网的图书馆。",
+              "pinyin": "lì rú shí táng hé xiào yī yuàn, hái yǒu néng shàng wǎng de tú shū guǎn.",
+              "vi": "Ví dụ như nhà ăn và bệnh viện trường, cả thư viện có thể vào mạng nữa."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w025",
+              "boya-02-w022"
+            ],
+            "hints": [
+              {
+                "cn": "例如",
+                "pinyin": "lìrú",
+                "vi": "ví dụ như"
+              },
+              {
+                "cn": "网",
+                "pinyin": "wǎng",
+                "vi": "lưới, mạng"
+              }
+            ],
+            "explanation": "Dùng từ mở đầu ví dụ trước danh sách, thêm mệnh đề bổ nghĩa trước thư viện."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-08r",
+            "line": {
+              "cn": "校门外的路也得介绍吧？",
+              "pinyin": "xiào mén wài de lù yě děi jiè shào ba?",
+              "vi": "Chắc cũng phải giới thiệu đường ngoài cổng trường nhỉ?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-08l",
+            "prompt": "Đúng, giao thông ở đây thuận tiện hơn mình tưởng nhiều.",
+            "answer": {
+              "cn": "对，这儿的交通比我想象的方便多了。",
+              "pinyin": "duì, zhèr de jiāo tōng bǐ wǒ xiǎng xiàng de fāng biàn duō le.",
+              "vi": "Đúng, giao thông ở đây thuận tiện hơn mình tưởng nhiều."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w023",
+              "boya-02-w021"
+            ],
+            "hints": [
+              {
+                "cn": "交通",
+                "pinyin": "jiāotōng",
+                "vi": "giao thông"
+              },
+              {
+                "cn": "想象",
+                "pinyin": "xiǎngxiàng",
+                "vi": "tưởng tượng"
+              }
+            ],
+            "explanation": "Dùng điều đã hình dung làm mốc so sánh, đặt mức chênh lệch sau tính từ."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-09r",
+            "line": {
+              "cn": "那你刚来时怎么总迟到？",
+              "pinyin": "nà nǐ gāng lái shí zěn me zǒng chí dào?",
+              "vi": "Thế sao hồi mới đến cậu toàn đi muộn?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-09l",
+            "prompt": "Hồi đó mình cứ lên nhầm xe, sau này mới dần thích nghi.",
+            "answer": {
+              "cn": "我那时候老是坐错车，后来才慢慢适应。",
+              "pinyin": "wǒ nà shí hou lǎo shì zuò cuò chē, hòu lái cái màn màn shì yìng.",
+              "vi": "Hồi đó mình cứ lên nhầm xe, sau này mới dần thích nghi."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w015",
+              "boya-02-w020"
+            ],
+            "hints": [
+              {
+                "cn": "老是",
+                "pinyin": "lǎoshì",
+                "vi": "cứ, luôn luôn"
+              },
+              {
+                "cn": "适应",
+                "pinyin": "shìyìng",
+                "vi": "thích nghi"
+              }
+            ],
+            "explanation": "Phó từ chỉ lặp lại gợi chút phiền lòng. Bổ ngữ sai theo sau động từ đi xe."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-10r",
+            "line": {
+              "cn": "看来得给大家画张地图。",
+              "pinyin": "kàn lái děi gěi dà jiā huà zhāng dì tú.",
+              "vi": "Xem ra phải vẽ một tấm bản đồ cho mọi người."
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-10l",
+            "prompt": "Trên bản đồ có thể đánh dấu cả trạm xe và chợ gần đó cùng lúc.",
+            "answer": {
+              "cn": "地图上可以同时标出车站和附近的市场。",
+              "pinyin": "dì tú shàng kě yǐ tóng shí biāo chū chē zhàn hé fù jìn de shì chǎng.",
+              "vi": "Trên bản đồ có thể đánh dấu cả trạm xe và chợ gần đó cùng lúc."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w017"
+            ],
+            "hints": [
+              {
+                "cn": "同时",
+                "pinyin": "tóngshí",
+                "vi": "đồng thời"
+              }
+            ],
+            "explanation": "Đặt phó từ chỉ đồng thời trước hành động đánh dấu hai địa điểm."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-11r",
+            "line": {
+              "cn": "你第一次去那个市场，敢开口吗？",
+              "pinyin": "nǐ dì yī cì qù nà ge shì chǎng, gǎn kāi kǒu ma?",
+              "vi": "Lần đầu đi chợ đó cậu có dám mở lời không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-11l",
+            "prompt": "Không dám, mình nghe giá còn không hiểu, nói gì đến mặc cả.",
+            "answer": {
+              "cn": "不敢，我听不明白价钱，更别说砍价了。",
+              "pinyin": "bù gǎn, wǒ tīng bu míng bai jià qian, gèng bié shuō kǎn jià le.",
+              "vi": "Không dám, mình nghe giá còn không hiểu, nói gì đến mặc cả."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w010",
+              "boya-02-w026"
+            ],
+            "hints": [
+              {
+                "cn": "明白",
+                "pinyin": "míngbai",
+                "vi": "hiểu rõ"
+              },
+              {
+                "cn": "砍价",
+                "pinyin": "kǎn jià",
+                "vi": "mặc cả"
+              }
+            ],
+            "explanation": "Bổ ngữ khả năng phủ định theo sau động từ nghe. Vế sau nâng mức độ khó lên."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-12r",
+            "line": {
+              "cn": "现在你可是我们宿舍的购物专家了！",
+              "pinyin": "xiàn zài nǐ kě shì wǒ men sù shè de gòu wù zhuān jiā le!",
+              "vi": "Giờ cậu là chuyên gia mua sắm của phòng mình rồi đấy!"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-12l",
+            "prompt": "Chưa thể gọi là người sành mua sắm đâu, nhưng mình học được khá nhiều câu hữu ích.",
+            "answer": {
+              "cn": "还算不上购物通，不过我学了不少实用的话。",
+              "pinyin": "hái suàn bù shàng gòu wù tōng, bú guò wǒ xué le bù shǎo shí yòng de huà.",
+              "vi": "Chưa thể gọi là người sành mua sắm đâu, nhưng mình học được khá nhiều câu hữu ích."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w030",
+              "boya-02-w016"
+            ],
+            "hints": [
+              {
+                "cn": "购物通",
+                "pinyin": "gòuwùtōng",
+                "vi": "người sành mua sắm"
+              },
+              {
+                "cn": "不少",
+                "pinyin": "bùshǎo",
+                "vi": "khá nhiều"
+              }
+            ],
+            "explanation": "Ghép từ chỉ lĩnh vực với hậu tố chỉ người am hiểu. Dùng cách nói khiêm tốn trước khi nêu điều học được."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-13r",
+            "line": {
+              "cn": "跟小贩说话也算学习吗？",
+              "pinyin": "gēn xiǎo fàn shuō huà yě suàn xué xí ma?",
+              "vi": "Nói chuyện với người bán hàng cũng tính là học à?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-13l",
+            "prompt": "Tất nhiên rồi, giao tiếp với mọi người rất giúp rèn khẩu ngữ.",
+            "answer": {
+              "cn": "当然算，跟人交流特别能锻炼口语。",
+              "pinyin": "dāng rán suàn, gēn rén jiāo liú tè bié néng duàn liàn kǒu yǔ.",
+              "vi": "Tất nhiên rồi, giao tiếp với mọi người rất giúp rèn khẩu ngữ."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w029",
+              "boya-02-w006"
+            ],
+            "hints": [
+              {
+                "cn": "交流",
+                "pinyin": "jiāoliú",
+                "vi": "giao lưu, trao đổi"
+              },
+              {
+                "cn": "锻炼",
+                "pinyin": "duànliàn",
+                "vi": "rèn luyện"
+              }
+            ],
+            "explanation": "Dùng cả cụm động từ giao tiếp với người khác làm chủ đề để nhận xét lợi ích."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-14r",
+            "line": {
+              "cn": "要不要给新生安排一次市场调查？",
+              "pinyin": "yào bu yào gěi xīn shēng ān pái yí cì shì chǎng diào chá?",
+              "vi": "Có nên tổ chức một buổi khảo sát chợ cho tân sinh viên không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-14l",
+            "prompt": "Được đấy, các bạn lớp quốc tế có thể chia nhóm hai người.",
+            "answer": {
+              "cn": "好啊，国际班的同学可以两个人一组。",
+              "pinyin": "hǎo a, guó jì bān de tóng xué kě yǐ liǎng gè rén yì zǔ.",
+              "vi": "Được đấy, các bạn lớp quốc tế có thể chia nhóm hai người."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w027"
+            ],
+            "hints": [
+              {
+                "cn": "国际",
+                "pinyin": "guójì",
+                "vi": "quốc tế"
+              }
+            ],
+            "explanation": "Cụm hai người một nhóm diễn tả cách phân nhóm mà không cần thêm động từ chia."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-15r",
+            "line": {
+              "cn": "出发前要准备什么？",
+              "pinyin": "chū fā qián yào zhǔn bèi shén me?",
+              "vi": "Trước khi đi cần chuẩn bị gì?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-15l",
+            "prompt": "Hãy cho mọi người xem trước bài mua sắm trong sách giáo khoa nhé.",
+            "answer": {
+              "cn": "让大家提前预习课本里买东西的那一课吧。",
+              "pinyin": "ràng dà jiā tí qián yù xí kè běn lǐ mǎi dōng xi de nà yí kè ba.",
+              "vi": "Hãy cho mọi người xem trước bài mua sắm trong sách giáo khoa nhé."
+            },
+            "alternatives": [
+              {
+                "cn": "请大家提前预习课本里买东西的那一课吧。",
+                "pinyin": "qǐng dà jiā tí qián yù xí kè běn lǐ mǎi dōng xi de nà yí kè ba.",
+                "vi": "Hãy cho mọi người xem trước bài mua sắm trong sách giáo khoa nhé."
+              }
+            ],
+            "related": [
+              "boya-02-w005"
+            ],
+            "hints": [
+              {
+                "cn": "预习",
+                "pinyin": "yùxí",
+                "vi": "xem trước bài"
+              }
+            ],
+            "explanation": "Đặt phần mô tả nội dung trước cụm chỉ bài học cụ thể."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-16r",
+            "line": {
+              "cn": "还要布置作业吗？",
+              "pinyin": "hái yào bù zhì zuò yè ma?",
+              "vi": "Còn cần giao bài tập không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-16l",
+            "prompt": "Chỉ ra hai câu hỏi để các bạn đến chợ tìm đáp án.",
+            "answer": {
+              "cn": "只出两道题，让他们去市场找答案。",
+              "pinyin": "zhǐ chū liǎng dào tí, ràng tā men qù shì chǎng zhǎo dá àn.",
+              "vi": "Chỉ ra hai câu hỏi để các bạn đến chợ tìm đáp án."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w011"
+            ],
+            "hints": [
+              {
+                "cn": "题",
+                "pinyin": "tí",
+                "vi": "đề, câu hỏi"
+              }
+            ],
+            "explanation": "Dùng lượng từ dành cho đề bài và giới hạn số câu bằng phó từ chỉ."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-17r",
+            "line": {
+              "cn": "会不会有人觉得太难？",
+              "pinyin": "huì bu huì yǒu rén jué de tài nán?",
+              "vi": "Có ai thấy khó quá không nhỉ?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-17l",
+            "prompt": "Có thể, hồi mới đến mình cũng rất khổ sở khi làm bài đọc hiểu.",
+            "answer": {
+              "cn": "可能会，我刚来时做阅读练习也很痛苦。",
+              "pinyin": "kě néng huì, wǒ gāng lái shí zuò yuè dú liàn xí yě hěn tòng kǔ.",
+              "vi": "Có thể, hồi mới đến mình cũng rất khổ sở khi làm bài đọc hiểu."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w014",
+              "boya-02-w004"
+            ],
+            "hints": [
+              {
+                "cn": "阅读",
+                "pinyin": "yuèdú",
+                "vi": "đọc"
+              },
+              {
+                "cn": "痛苦",
+                "pinyin": "tòngkǔ",
+                "vi": "đau khổ"
+              }
+            ],
+            "explanation": "Nêu thời điểm bằng mệnh đề ngắn rồi dùng hoạt động làm bài đọc làm chủ đề."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-18r",
+            "line": {
+              "cn": "那就不要求写长报告了。",
+              "pinyin": "nà jiù bù yāo qiú xiě cháng bào gào le.",
+              "vi": "Vậy không yêu cầu viết báo cáo dài nữa."
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-18l",
+            "prompt": "Đúng, chỉ cần mỗi người kể điều lớn nhất mình thu nhận được là ổn.",
+            "answer": {
+              "cn": "对，让每个人说说自己最大的收获就好。",
+              "pinyin": "duì, ràng měi gè rén shuō shuo zì jǐ zuì dà de shōu huò jiù hǎo.",
+              "vi": "Đúng, chỉ cần mỗi người kể điều lớn nhất mình thu nhận được là ổn."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w007"
+            ],
+            "hints": [
+              {
+                "cn": "收获",
+                "pinyin": "shōuhuò",
+                "vi": "điều thu nhận được"
+              }
+            ],
+            "explanation": "Lặp động từ nói để giảm áp lực. Cụm cuối giới hạn yêu cầu ở mức vừa đủ."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-19r",
+            "line": {
+              "cn": "谁来带第一组？",
+              "pinyin": "shuí lái dài dì yī zǔ?",
+              "vi": "Ai dẫn nhóm đầu tiên đây?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-19l",
+            "prompt": "Để mình nhé, mình rất quen đường khu đó.",
+            "answer": {
+              "cn": "我来吧，我对那一带的路很熟悉。",
+              "pinyin": "wǒ lái ba, wǒ duì nà yí dài de lù hěn shú xī.",
+              "vi": "Để mình nhé, mình rất quen đường khu đó."
+            },
+            "alternatives": [
+              {
+                "cn": "我来带吧，那一带的路我很熟悉。",
+                "pinyin": "wǒ lái dài ba, nà yí dài de lù wǒ hěn shú xī.",
+                "vi": "Để mình nhé, mình rất quen đường khu đó."
+              }
+            ],
+            "related": [
+              "boya-02-w018"
+            ],
+            "hints": [
+              {
+                "cn": "熟悉",
+                "pinyin": "shúxī",
+                "vi": "quen thuộc, biết rõ"
+              }
+            ],
+            "explanation": "Giới thiệu đối tượng quen thuộc bằng giới từ trước tính từ chỉ mức độ quen biết."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-02-chat01-20r",
+            "line": {
+              "cn": "太好了，明早一起去看看路线吧！",
+              "pinyin": "tài hǎo le, míng zǎo yì qǐ qù kàn kan lù xiàn ba!",
+              "vi": "Tuyệt, sáng mai mình cùng đi xem lộ trình nhé!"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-02-chat01-20l",
+            "prompt": "Được, tám giờ gặp ở cổng trường, mình lên mạng tra các chuyến xe trước.",
+            "answer": {
+              "cn": "好，八点校门口见，我先上网查查车次。",
+              "pinyin": "hǎo, bā diǎn xiào mén kǒu jiàn, wǒ xiān shàng wǎng chá cha chē cì.",
+              "vi": "Được, tám giờ gặp ở cổng trường, mình lên mạng tra các chuyến xe trước."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-02-w022"
+            ],
+            "hints": [
+              {
+                "cn": "网",
+                "pinyin": "wǎng",
+                "vi": "lưới, mạng"
+              }
+            ],
+            "explanation": "Chốt giờ và nơi gặp rồi dùng hai động từ nối tiếp để nói cách tra cứu."
+          }
         }
       ]
     }

@@ -153,17 +153,7 @@
           "pinyin": "jīnwǎn",
           "vi": "tối nay"
         }
-      ],
-      "speaking": {
-        "prompt": "Bạn cùng phòng hỏi dự định tối nay. Hãy nói rằng bạn muốn viết nhật ký.",
-        "alternatives": [
-          {
-            "cn": "今晚我打算写日记。",
-            "pinyin": "Jīnwǎn wǒ dǎsuàn xiě rìjì.",
-            "vi": "Tối nay tôi định viết nhật ký."
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "sample-01-q002",
@@ -396,6 +386,639 @@
         "vi": "Tôi viết nhật ký mỗi ngày."
       },
       "explanation": "Nhật ký ghi lại việc xảy ra từng ngày."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "sample-01-chat01",
+      "title": "Cuốn nhật ký thất lạc",
+      "context": "Sau buổi tham quan, Ryan giúp Lucia tìm lại cuốn nhật ký bị bỏ quên.",
+      "turns": [
+        {
+          "ryan": {
+            "id": "sample-01-chat01-01r",
+            "line": {
+              "cn": "你怎么又回来了？",
+              "pinyin": "nǐ zěn me yòu huí lái le?",
+              "vi": "Sao cậu lại quay lại đây?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-01l",
+            "prompt": "Mình không tìm thấy sổ nhật ký của mình nữa.",
+            "answer": {
+              "cn": "我找不到我的日记本了。",
+              "pinyin": "wǒ zhǎo bu dào wǒ de rì jì běn le.",
+              "vi": "Mình không tìm thấy sổ nhật ký của mình nữa."
+            },
+            "alternatives": [
+              {
+                "cn": "我的日记本不见了。",
+                "pinyin": "wǒ de rì jì běn bú jiàn le.",
+                "vi": "Mình không tìm thấy sổ nhật ký của mình nữa."
+              }
+            ],
+            "related": [
+              "sample-01-w001"
+            ],
+            "hints": [
+              {
+                "cn": "日记",
+                "pinyin": "rìjì",
+                "vi": "nhật ký"
+              }
+            ],
+            "explanation": "Bổ ngữ khả năng phủ định nhấn mạnh đã tìm mà không thấy."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-02r",
+            "line": {
+              "cn": "你最后一次用它是什么时候？",
+              "pinyin": "nǐ zuì hòu yí cì yòng tā shì shén me shí hou?",
+              "vi": "Lần cuối cậu dùng nó là khi nào?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-02l",
+            "prompt": "Tham quan xong, mình viết nửa trang nhật ký ở cổng.",
+            "answer": {
+              "cn": "参观完以后，我在门口写了半页日记。",
+              "pinyin": "cān guān wán yǐ hòu, wǒ zài mén kǒu xiě le bàn yè rì jì.",
+              "vi": "Tham quan xong, mình viết nửa trang nhật ký ở cổng."
+            },
+            "alternatives": [],
+            "related": [
+              "sample-01-w001"
+            ],
+            "hints": [
+              {
+                "cn": "日记",
+                "pinyin": "rìjì",
+                "vi": "nhật ký"
+              }
+            ],
+            "explanation": "Đặt mốc thời gian trước nơi chốn và hành động."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-03r",
+            "line": {
+              "cn": "是在长椅上吗？",
+              "pinyin": "shì zài cháng yǐ shàng ma?",
+              "vi": "Ở ghế dài à?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-03l",
+            "prompt": "Đúng, ngay dưới cái cây to kia.",
+            "answer": {
+              "cn": "对，就在那棵大树下面。",
+              "pinyin": "duì, jiù zài nà kē dà shù xià miàn.",
+              "vi": "Đúng, ngay dưới cái cây to kia."
+            },
+            "alternatives": [],
+            "related": [],
+            "hints": [
+              {
+                "cn": "下面",
+                "pinyin": "xià miàn",
+                "vi": "bên dưới"
+              }
+            ],
+            "explanation": "Nhấn mạnh vị trí chính xác bằng phó từ ngay."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-04r",
+            "line": {
+              "cn": "我们过去看看吧。",
+              "pinyin": "wǒ men guò qù kàn kan ba.",
+              "vi": "Mình qua xem thử nhé."
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-04l",
+            "prompt": "Mình vừa qua rồi, trên ghế chẳng có gì.",
+            "answer": {
+              "cn": "我刚去过，椅子上什么也没有。",
+              "pinyin": "wǒ gāng qù guò, yǐ zi shàng shén me yě méi yǒu.",
+              "vi": "Mình vừa qua rồi, trên ghế chẳng có gì."
+            },
+            "alternatives": [],
+            "related": [],
+            "hints": [
+              {
+                "cn": "刚",
+                "pinyin": "gāng",
+                "vi": "vừa mới"
+              }
+            ],
+            "explanation": "Dùng đại từ nghi vấn kèm phủ định để diễn tả hoàn toàn không có."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-05r",
+            "line": {
+              "cn": "后来你去哪儿了？",
+              "pinyin": "hòu lái nǐ qù nǎr le?",
+              "vi": "Sau đó cậu đi đâu?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-05l",
+            "prompt": "Mình đến cửa hàng bên cạnh mua một chai nước.",
+            "answer": {
+              "cn": "我去旁边的小店买了瓶水。",
+              "pinyin": "wǒ qù páng biān de xiǎo diàn mǎi le píng shuǐ.",
+              "vi": "Mình đến cửa hàng bên cạnh mua một chai nước."
+            },
+            "alternatives": [],
+            "related": [],
+            "hints": [
+              {
+                "cn": "旁边",
+                "pinyin": "páng biān",
+                "vi": "bên cạnh"
+              }
+            ],
+            "explanation": "Nối hành động đi với mục đích mua."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-06r",
+            "line": {
+              "cn": "付钱时你把本子放下了吗？",
+              "pinyin": "fù qián shí nǐ bǎ běn zi fàng xià le ma?",
+              "vi": "Lúc trả tiền cậu có đặt sổ xuống không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-06l",
+            "prompt": "Có lẽ mình đặt sổ nhật ký trên quầy rồi.",
+            "answer": {
+              "cn": "我可能把日记本放在柜台上了。",
+              "pinyin": "wǒ kě néng bǎ rì jì běn fàng zài guì tái shàng le.",
+              "vi": "Có lẽ mình đặt sổ nhật ký trên quầy rồi."
+            },
+            "alternatives": [],
+            "related": [
+              "sample-01-w001"
+            ],
+            "hints": [
+              {
+                "cn": "日记",
+                "pinyin": "rìjì",
+                "vi": "nhật ký"
+              }
+            ],
+            "explanation": "Đưa vật cần xác định vị trí lên trước hành động đặt."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-07r",
+            "line": {
+              "cn": "你有那家店的电话吗？",
+              "pinyin": "nǐ yǒu nà jiā diàn de diàn huà ma?",
+              "vi": "Cậu có số điện thoại cửa hàng không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-07l",
+            "prompt": "Không, nhưng hóa đơn vẫn còn trong túi mình.",
+            "answer": {
+              "cn": "没有，不过小票还在我包里。",
+              "pinyin": "méi yǒu, bú guò xiǎo piào hái zài wǒ bāo lǐ.",
+              "vi": "Không, nhưng hóa đơn vẫn còn trong túi mình."
+            },
+            "alternatives": [],
+            "related": [],
+            "hints": [
+              {
+                "cn": "小票",
+                "pinyin": "xiǎo piào",
+                "vi": "hóa đơn bán lẻ"
+              }
+            ],
+            "explanation": "Chuyển ý để nêu một manh mối khác."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-08r",
+            "line": {
+              "cn": "上面有号码吗？",
+              "pinyin": "shàng miàn yǒu hào mǎ ma?",
+              "vi": "Trên đó có số không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-08l",
+            "prompt": "Có, mình sẽ gọi ngay bây giờ.",
+            "answer": {
+              "cn": "有，我现在就打过去。",
+              "pinyin": "yǒu, wǒ xiàn zài jiù dǎ guò qù.",
+              "vi": "Có, mình sẽ gọi ngay bây giờ."
+            },
+            "alternatives": [],
+            "related": [],
+            "hints": [
+              {
+                "cn": "现在",
+                "pinyin": "xiàn zài",
+                "vi": "bây giờ"
+              }
+            ],
+            "explanation": "Đặt phó từ nhấn mạnh ngay sau mốc thời gian."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-09r",
+            "line": {
+              "cn": "有人接吗？",
+              "pinyin": "yǒu rén jiē ma?",
+              "vi": "Có ai nghe máy không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-09l",
+            "prompt": "Nhân viên bảo cô ấy nhặt được một cuốn nhật ký.",
+            "answer": {
+              "cn": "店员说她捡到了一本日记。",
+              "pinyin": "diàn yuán shuō tā jiǎn dào le yì běn rì jì.",
+              "vi": "Nhân viên bảo cô ấy nhặt được một cuốn nhật ký."
+            },
+            "alternatives": [],
+            "related": [
+              "sample-01-w001"
+            ],
+            "hints": [
+              {
+                "cn": "日记",
+                "pinyin": "rìjì",
+                "vi": "nhật ký"
+              }
+            ],
+            "explanation": "Bổ ngữ kết quả sau động từ nhặt xác nhận đã có được đồ vật."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-10r",
+            "line": {
+              "cn": "她怎么知道是你的？",
+              "pinyin": "tā zěn me zhī dào shì nǐ de?",
+              "vi": "Làm sao cô ấy biết là của cậu?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-10l",
+            "prompt": "Cô ấy bảo mình nói màu bìa.",
+            "answer": {
+              "cn": "她让我说说封面的颜色。",
+              "pinyin": "tā ràng wǒ shuō shuo fēng miàn de yán sè.",
+              "vi": "Cô ấy bảo mình nói màu bìa."
+            },
+            "alternatives": [],
+            "related": [],
+            "hints": [
+              {
+                "cn": "封面",
+                "pinyin": "fēng miàn",
+                "vi": "bìa sách"
+              }
+            ],
+            "explanation": "Sau động từ yêu cầu là người thực hiện rồi mới đến hành động."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-11r",
+            "line": {
+              "cn": "你的本子是蓝色的吧？",
+              "pinyin": "nǐ de běn zi shì lán sè de ba?",
+              "vi": "Sổ cậu màu xanh lam phải không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-11l",
+            "prompt": "Màu xanh lam nhạt, góc dưới bên phải còn có một con mèo nhỏ.",
+            "answer": {
+              "cn": "是浅蓝色的，右下角还有一只小猫。",
+              "pinyin": "shì qiǎn lán sè de, yòu xià jiǎo hái yǒu yì zhī xiǎo māo.",
+              "vi": "Màu xanh lam nhạt, góc dưới bên phải còn có một con mèo nhỏ."
+            },
+            "alternatives": [],
+            "related": [],
+            "hints": [
+              {
+                "cn": "浅蓝色",
+                "pinyin": "qiǎn lán sè",
+                "vi": "màu xanh lam nhạt"
+              }
+            ],
+            "explanation": "Dùng cụm nơi chốn đứng trước động từ chỉ sự tồn tại."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-12r",
+            "line": {
+              "cn": "她说颜色对吗？",
+              "pinyin": "tā shuō yán sè duì ma?",
+              "vi": "Cô ấy bảo màu có đúng không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-12l",
+            "prompt": "Đúng, cô ấy bảo có thể đến lấy rồi.",
+            "answer": {
+              "cn": "对，她说可以去拿了。",
+              "pinyin": "duì, tā shuō kě yǐ qù ná le.",
+              "vi": "Đúng, cô ấy bảo có thể đến lấy rồi."
+            },
+            "alternatives": [],
+            "related": [],
+            "hints": [
+              {
+                "cn": "拿",
+                "pinyin": "ná",
+                "vi": "lấy"
+              }
+            ],
+            "explanation": "Nêu sự cho phép và thay đổi tình trạng bằng trợ từ cuối câu."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-13r",
+            "line": {
+              "cn": "小店几点关门？",
+              "pinyin": "xiǎo diàn jǐ diǎn guān mén?",
+              "vi": "Cửa hàng đóng lúc mấy giờ?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-13l",
+            "prompt": "Còn mười phút nữa là đóng cửa.",
+            "answer": {
+              "cn": "还有十分钟就关门了。",
+              "pinyin": "hái yǒu shí fēn zhōng jiù guān mén le.",
+              "vi": "Còn mười phút nữa là đóng cửa."
+            },
+            "alternatives": [],
+            "related": [],
+            "hints": [
+              {
+                "cn": "关门",
+                "pinyin": "guān mén",
+                "vi": "đóng cửa"
+              }
+            ],
+            "explanation": "Nêu khoảng thời gian còn lại trước sự việc sắp xảy ra."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-14r",
+            "line": {
+              "cn": "走近路吧？",
+              "pinyin": "zǒu jìn lù ba?",
+              "vi": "Đi đường tắt nhé?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-14l",
+            "prompt": "Được, xuyên qua sân này là tới.",
+            "answer": {
+              "cn": "好，穿过这个院子就到了。",
+              "pinyin": "hǎo, chuān guò zhè ge yuàn zi jiù dào le.",
+              "vi": "Được, xuyên qua sân này là tới."
+            },
+            "alternatives": [],
+            "related": [],
+            "hints": [
+              {
+                "cn": "穿过",
+                "pinyin": "chuān guò",
+                "vi": "đi xuyên qua"
+              }
+            ],
+            "explanation": "Đặt hành động chỉ đường trước kết quả đến nơi."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-15r",
+            "line": {
+              "cn": "你看，店员在门口等呢。",
+              "pinyin": "nǐ kàn, diàn yuán zài mén kǒu děng ne.",
+              "vi": "Kìa, nhân viên đang chờ ở cửa."
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-15l",
+            "prompt": "Mình thấy cô ấy rồi, cô ấy đang cầm sổ nhật ký của mình!",
+            "answer": {
+              "cn": "我看见她了，她手里拿着我的日记本！",
+              "pinyin": "wǒ kàn jiàn tā le, tā shǒu lǐ ná zhe wǒ de rì jì běn!",
+              "vi": "Mình thấy cô ấy rồi, cô ấy đang cầm sổ nhật ký của mình!"
+            },
+            "alternatives": [],
+            "related": [
+              "sample-01-w001"
+            ],
+            "hints": [
+              {
+                "cn": "日记",
+                "pinyin": "rìjì",
+                "vi": "nhật ký"
+              }
+            ],
+            "explanation": "Trợ từ sau động từ cầm chỉ trạng thái đang duy trì."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-16r",
+            "line": {
+              "cn": "快看看里面少了什么没有。",
+              "pinyin": "kuài kàn kan lǐ miàn shǎo le shén me méi yǒu.",
+              "vi": "Mau xem bên trong có thiếu gì không."
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-16l",
+            "prompt": "Vé xe kẹp trong nhật ký vẫn còn.",
+            "answer": {
+              "cn": "夹在日记里的车票也还在。",
+              "pinyin": "jiā zài rì jì lǐ de chē piào yě hái zài.",
+              "vi": "Vé xe kẹp trong nhật ký vẫn còn."
+            },
+            "alternatives": [],
+            "related": [
+              "sample-01-w001"
+            ],
+            "hints": [
+              {
+                "cn": "日记",
+                "pinyin": "rìjì",
+                "vi": "nhật ký"
+              }
+            ],
+            "explanation": "Cụm mô tả vị trí bổ nghĩa cho danh từ vé xe."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-17r",
+            "line": {
+              "cn": "那张票很重要吗？",
+              "pinyin": "nà zhāng piào hěn zhòng yào ma?",
+              "vi": "Tấm vé đó quan trọng lắm à?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-17l",
+            "prompt": "Đây là vật kỷ niệm lần đầu mình đến đây.",
+            "answer": {
+              "cn": "这是我第一次来这里的纪念品。",
+              "pinyin": "zhè shì wǒ dì yī cì lái zhè lǐ de jì niàn pǐn.",
+              "vi": "Đây là vật kỷ niệm lần đầu mình đến đây."
+            },
+            "alternatives": [],
+            "related": [],
+            "hints": [
+              {
+                "cn": "纪念品",
+                "pinyin": "jì niàn pǐn",
+                "vi": "vật kỷ niệm"
+              }
+            ],
+            "explanation": "Nêu trải nghiệm cụ thể để giải thích giá trị món đồ."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-18r",
+            "line": {
+              "cn": "今天的事也值得记下来。",
+              "pinyin": "jīn tiān de shì yě zhí de jì xià lái.",
+              "vi": "Chuyện hôm nay cũng đáng ghi lại đấy."
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-18l",
+            "prompt": "Mình sẽ ghi chuyện này vào nhật ký.",
+            "answer": {
+              "cn": "我要把这件事写进日记里。",
+              "pinyin": "wǒ yào bǎ zhè jiàn shì xiě jìn rì jì lǐ.",
+              "vi": "Mình sẽ ghi chuyện này vào nhật ký."
+            },
+            "alternatives": [],
+            "related": [
+              "sample-01-w001"
+            ],
+            "hints": [
+              {
+                "cn": "日记",
+                "pinyin": "rìjì",
+                "vi": "nhật ký"
+              }
+            ],
+            "explanation": "Bổ ngữ chỉ hướng vào kết hợp với nơi ghi chép."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-19r",
+            "line": {
+              "cn": "打算起个什么题目？",
+              "pinyin": "dǎ suàn qǐ gè shén me tí mù?",
+              "vi": "Cậu định đặt tiêu đề gì?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-19l",
+            "prompt": "Gọi là Nhật ký mất rồi tìm lại được nhé.",
+            "answer": {
+              "cn": "就叫《失而复得的日记》吧。",
+              "pinyin": "jiù jiào《 shī ér fù dé de rì jì》 ba.",
+              "vi": "Gọi là Nhật ký mất rồi tìm lại được nhé."
+            },
+            "alternatives": [],
+            "related": [
+              "sample-01-w001"
+            ],
+            "hints": [
+              {
+                "cn": "日记",
+                "pinyin": "rìjì",
+                "vi": "nhật ký"
+              }
+            ],
+            "explanation": "Dùng trợ từ cuối câu để đưa ra đề nghị."
+          }
+        },
+        {
+          "ryan": {
+            "id": "sample-01-chat01-20r",
+            "line": {
+              "cn": "这回别再忘了带走啊！",
+              "pinyin": "zhè huí bié zài wàng le dài zǒu a!",
+              "vi": "Lần này đừng quên mang đi nữa nhé!"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "sample-01-chat01-20l",
+            "prompt": "Yên tâm, sổ nhật ký đã ở trong túi rồi, cảm ơn cậu đã đi tìm cùng mình!",
+            "answer": {
+              "cn": "放心，日记本已经放进包里了，谢谢你陪我找！",
+              "pinyin": "fàng xīn, rì jì běn yǐ jīng fàng jìn bāo lǐ le, xiè xie nǐ péi wǒ zhǎo!",
+              "vi": "Yên tâm, sổ nhật ký đã ở trong túi rồi, cảm ơn cậu đã đi tìm cùng mình!"
+            },
+            "alternatives": [],
+            "related": [
+              "sample-01-w001"
+            ],
+            "hints": [
+              {
+                "cn": "日记",
+                "pinyin": "rìjì",
+                "vi": "nhật ký"
+              }
+            ],
+            "explanation": "Xác nhận việc đã hoàn thành rồi cảm ơn người đồng hành."
+          }
+        }
+      ]
     }
   ]
 }

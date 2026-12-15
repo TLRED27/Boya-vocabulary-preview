@@ -1740,11 +1740,6 @@
           "cn": "对…感激",
           "pinyin": "duì…gǎnjī",
           "vi": "cảm kích về…"
-        },
-        {
-          "cn": "非常感激",
-          "pinyin": "fēicháng gǎnjī",
-          "vi": "vô cùng biết ơn"
         }
       ],
       "grammar": [
@@ -8075,17 +8070,7 @@
           "pinyin": "diànhuà hàomǎ",
           "vi": "số điện thoại"
         }
-      ],
-      "speaking": {
-        "prompt": "Bạn muốn giữ liên lạc với một bạn mới quen. Hãy lịch sự xin số điện thoại của bạn ấy.",
-        "alternatives": [
-          {
-            "cn": "可以告诉我你的电话号码吗？",
-            "pinyin": "Kěyǐ gàosu wǒ nǐ de diànhuà hàomǎ ma?",
-            "vi": "Bạn có thể cho tôi biết số điện thoại của bạn không?"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "boya-03-q183",
@@ -8173,17 +8158,7 @@
           "pinyin": "chóngfù yí biàn",
           "vi": "nhắc lại một lần"
         }
-      ],
-      "speaking": {
-        "prompt": "Bạn nghe chưa rõ lời người đối diện. Hãy xin lỗi và nhờ họ nhắc lại một lần.",
-        "alternatives": [
-          {
-            "cn": "不好意思，请再说一遍。",
-            "pinyin": "Bù hǎoyìsi, qǐng zài shuō yí biàn.",
-            "vi": "Xin lỗi, vui lòng nói lại một lần."
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "boya-03-q186",
@@ -8266,10 +8241,7 @@
           "pinyin": "méi kòng",
           "vi": "không rảnh"
         }
-      ],
-      "speaking": {
-        "prompt": "Hôm nay bạn bận và không thể đến cuộc hẹn. Hãy giải thích và hỏi một người bạn có thể đi thay mình không."
-      }
+      ]
     },
     {
       "id": "boya-03-q189",
@@ -8357,10 +8329,7 @@
           "pinyin": "yìzhí",
           "vi": "luôn luôn"
         }
-      ],
-      "speaking": {
-        "prompt": "Một người bạn đã luôn giúp đỡ bạn. Hãy bày tỏ lòng biết ơn sâu sắc vì điều đó."
-      }
+      ]
     },
     {
       "id": "boya-03-q192",
@@ -8388,10 +8357,7 @@
           "pinyin": "bāng…yí ge máng",
           "vi": "giúp… một việc"
         }
-      ],
-      "speaking": {
-        "prompt": "Bạn đang chuyển đồ và muốn nhờ người bên cạnh. Hãy hỏi xem họ có thể giúp bạn một việc không."
-      }
+      ]
     },
     {
       "id": "boya-03-q193",
@@ -8506,10 +8472,7 @@
           "pinyin": "qǔxiāo",
           "vi": "hủy bỏ"
         }
-      ],
-      "speaking": {
-        "prompt": "Bạn phụ trách thông báo cho đội bóng. Hãy báo rằng trận đấu bị hủy vì mưa lớn."
-      }
+      ]
     },
     {
       "id": "boya-03-q197",
@@ -8603,10 +8566,7 @@
           "pinyin": "yì pán",
           "vi": "một đĩa"
         }
-      ],
-      "speaking": {
-        "prompt": "Bạn đang xem thực đơn với bạn bè. Hãy đề nghị cả nhóm gọi một đĩa thịt heo chua ngọt."
-      }
+      ]
     },
     {
       "id": "boya-03-q200",
@@ -8634,10 +8594,7 @@
           "pinyin": "xīhóngshì chǎo jīdàn",
           "vi": "trứng xào cà chua"
         }
-      ],
-      "speaking": {
-        "prompt": "Bạn gọi món cho cả nhóm. Hãy nhờ nhân viên mang một đĩa trứng xào cà chua."
-      }
+      ]
     },
     {
       "id": "boya-03-q201",
@@ -9294,6 +9251,781 @@
           "cn": "主持",
           "pinyin": "zhǔchí",
           "vi": "chủ trì"
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "boya-03-chat01",
+      "title": "Bếp nhỏ lên sóng",
+      "context": "Trước giờ ghi hình cho câu lạc bộ tiếng Trung, Ryan và Lucia thống nhất cách dẫn chương trình và thực đơn cùng một đầu bếp khách mời.",
+      "turns": [
+        {
+          "ryan": {
+            "id": "boya-03-chat01-01r",
+            "line": {
+              "cn": "咱们的校园美食节目还缺一个人。",
+              "pinyin": "zán men de xiào yuán měi shí jié mù hái quē yí gè rén.",
+              "vi": "Chương trình ẩm thực học đường của mình vẫn thiếu một người."
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-01l",
+            "prompt": "Nếu cậu phụ trách quay thì để mình dẫn chương trình nhé.",
+            "answer": {
+              "cn": "如果你负责拍摄，那就由我来主持吧。",
+              "pinyin": "rú guǒ nǐ fù zé pāi shè, nà jiù yóu wǒ lái zhǔ chí ba.",
+              "vi": "Nếu cậu phụ trách quay thì để mình dẫn chương trình nhé."
+            },
+            "alternatives": [
+              {
+                "cn": "你要是负责拍摄，就让我来主持吧。",
+                "pinyin": "nǐ yào shì fù zé pāi shè, jiù ràng wǒ lái zhǔ chí ba.",
+                "vi": "Nếu cậu phụ trách quay thì để mình dẫn chương trình nhé."
+              }
+            ],
+            "related": [
+              "boya-03-w001",
+              "boya-03-w031"
+            ],
+            "hints": [
+              {
+                "cn": "如果",
+                "pinyin": "rúguǒ",
+                "vi": "nếu, nếu như"
+              },
+              {
+                "cn": "主持",
+                "pinyin": "zhǔchí",
+                "vi": "chủ trì, dẫn chương trình"
+              }
+            ],
+            "explanation": "Nêu điều kiện trước, sau đó dùng giới từ chỉ người đảm nhiệm công việc."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-02r",
+            "line": {
+              "cn": "你以前做过这样的节目吗？",
+              "pinyin": "nǐ yǐ qián zuò guò zhè yàng de jié mù ma?",
+              "vi": "Trước đây cậu từng làm chương trình thế này chưa?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-02l",
+            "prompt": "Mình từng chủ trì một buổi thảo luận trên lớp.",
+            "answer": {
+              "cn": "我曾经在课堂上主持过一次讨论。",
+              "pinyin": "wǒ céng jīng zài kè táng shàng zhǔ chí guò yí cì tǎo lùn.",
+              "vi": "Mình từng chủ trì một buổi thảo luận trên lớp."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w022",
+              "boya-03-w004",
+              "boya-03-w031"
+            ],
+            "hints": [
+              {
+                "cn": "曾经",
+                "pinyin": "céngjīng",
+                "vi": "đã từng"
+              },
+              {
+                "cn": "课堂",
+                "pinyin": "kètáng",
+                "vi": "lớp học, giờ học trên lớp"
+              },
+              {
+                "cn": "主持",
+                "pinyin": "zhǔchí",
+                "vi": "chủ trì, dẫn chương trình"
+              }
+            ],
+            "explanation": "Kết hợp phó từ chỉ kinh nghiệm với trợ từ sau động từ, rồi nêu số lần."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-03r",
+            "line": {
+              "cn": "面对镜头，你会紧张吗？",
+              "pinyin": "miàn duì jìng tóu, nǐ huì jǐn zhāng ma?",
+              "vi": "Đứng trước ống kính cậu có căng thẳng không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-03l",
+            "prompt": "Chỉ cần giống như trò chuyện thường ngày thì mình có thể nói rất trôi chảy.",
+            "answer": {
+              "cn": "只要像平时聊天儿一样，我就能说得很流利。",
+              "pinyin": "zhǐ yào xiàng píng shí liáo tiānr yí yàng, wǒ jiù néng shuō de hěn liú lì.",
+              "vi": "Chỉ cần giống như trò chuyện thường ngày thì mình có thể nói rất trôi chảy."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w003",
+              "boya-03-w026"
+            ],
+            "hints": [
+              {
+                "cn": "聊天儿",
+                "pinyin": "liáo tiānr",
+                "vi": "trò chuyện, tán gẫu"
+              },
+              {
+                "cn": "流利",
+                "pinyin": "liúlì",
+                "vi": "lưu loát, trôi chảy"
+              }
+            ],
+            "explanation": "Nêu điều kiện đủ rồi dùng bổ ngữ mức độ để nhận xét cách nói."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-04r",
+            "line": {
+              "cn": "今天请来的厨师是哪儿人？",
+              "pinyin": "jīn tiān qǐng lái de chú shī shì nǎr rén?",
+              "vi": "Đầu bếp mời đến hôm nay là người ở đâu?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-04l",
+            "prompt": "Chú ấy là người Đông Bắc, nói tiếng Phổ thông hơi có giọng địa phương.",
+            "answer": {
+              "cn": "他是东北人，说普通话带一点儿口音。",
+              "pinyin": "tā shì dōng běi rén, shuō pǔ tōng huà dài yì diǎnr kǒu yīn.",
+              "vi": "Chú ấy là người Đông Bắc, nói tiếng Phổ thông hơi có giọng địa phương."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w029",
+              "boya-03-w020",
+              "boya-03-w032"
+            ],
+            "hints": [
+              {
+                "cn": "东北",
+                "pinyin": "dōngběi",
+                "vi": "phía đông bắc, vùng Đông Bắc Trung Quốc"
+              },
+              {
+                "cn": "普通话",
+                "pinyin": "pǔtōnghuà",
+                "vi": "tiếng Phổ thông Trung Quốc"
+              },
+              {
+                "cn": "口音",
+                "pinyin": "kǒuyīn",
+                "vi": "giọng nói, âm sắc vùng miền"
+              }
+            ],
+            "explanation": "Dùng động từ mang kèm với một chút để miêu tả nhẹ nhàng đặc điểm giọng nói."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-05r",
+            "line": {
+              "cn": "要提醒他注意发音吗？",
+              "pinyin": "yào tí xǐng tā zhù yì fā yīn ma?",
+              "vi": "Có cần nhắc chú ấy chú ý phát âm không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-05l",
+            "prompt": "Không cần yêu cầu từng âm đều thật chuẩn, nghe hiểu là được.",
+            "answer": {
+              "cn": "不用要求每个音都特别标准，听得懂就行。",
+              "pinyin": "bú yòng yāo qiú měi gè yīn dōu tè bié biāo zhǔn, tīng de dǒng jiù xíng.",
+              "vi": "Không cần yêu cầu từng âm đều thật chuẩn, nghe hiểu là được."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w021"
+            ],
+            "hints": [
+              {
+                "cn": "标准",
+                "pinyin": "biāozhǔn",
+                "vi": "chuẩn, tiêu chuẩn"
+              }
+            ],
+            "explanation": "Kết hợp mỗi với đều để bao quát từng âm rồi nêu tiêu chí tối thiểu."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-06r",
+            "line": {
+              "cn": "他说家乡话的时候怎么办？",
+              "pinyin": "tā shuō jiā xiāng huà de shí hou zěn me bàn?",
+              "vi": "Lúc chú ấy nói tiếng quê thì làm sao?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-06l",
+            "prompt": "Gặp phương ngữ nghe không hiểu, mình sẽ nhờ chú ấy giải thích một chút.",
+            "answer": {
+              "cn": "碰到听不懂的方言，我会请他解释一下。",
+              "pinyin": "pèng dào tīng bu dǒng de fāng yán, wǒ huì qǐng tā jiě shì yí xià.",
+              "vi": "Gặp phương ngữ nghe không hiểu, mình sẽ nhờ chú ấy giải thích một chút."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w028",
+              "boya-03-w011"
+            ],
+            "hints": [
+              {
+                "cn": "方言",
+                "pinyin": "fāngyán",
+                "vi": "phương ngữ, tiếng địa phương"
+              },
+              {
+                "cn": "解释",
+                "pinyin": "jiěshì",
+                "vi": "giải thích"
+              }
+            ],
+            "explanation": "Đặt điều kiện gặp phải ở đầu câu, dùng một chút để làm nhẹ lời nhờ."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-07r",
+            "line": {
+              "cn": "你们要先把台词写下来吗？",
+              "pinyin": "nǐ men yào xiān bǎ tái cí xiě xià lái ma?",
+              "vi": "Hai người có cần viết sẵn lời thoại không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-07l",
+            "prompt": "Không cần, mình muốn đoạn đối thoại này tự nhiên hơn một chút, đừng nghiêm túc quá.",
+            "answer": {
+              "cn": "不用，我想让这段对话自然一点儿，别太严肃。",
+              "pinyin": "bú yòng, wǒ xiǎng ràng zhè duàn duì huà zì rán yì diǎnr, bié tài yán sù.",
+              "vi": "Không cần, mình muốn đoạn đối thoại này tự nhiên hơn một chút, đừng nghiêm túc quá."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w023",
+              "boya-03-w030"
+            ],
+            "hints": [
+              {
+                "cn": "对话",
+                "pinyin": "duìhuà",
+                "vi": "đối thoại, cuộc hội thoại"
+              },
+              {
+                "cn": "严肃",
+                "pinyin": "yánsù",
+                "vi": "nghiêm túc, nghiêm nghị"
+              }
+            ],
+            "explanation": "Dùng động từ khiến cho trước đối tượng muốn thay đổi, rồi nêu mức điều chỉnh."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-08r",
+            "line": {
+              "cn": "他愿意让学生跟着做吗？",
+              "pinyin": "tā yuàn yì ràng xué shēng gēn zhe zuò ma?",
+              "vi": "Chú ấy có đồng ý cho sinh viên làm theo không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-08l",
+            "prompt": "Có, chú ấy thích nhất sinh viên ham học và còn chủ động đề nghị giúp đỡ.",
+            "answer": {
+              "cn": "愿意，他最喜欢好学的学生，还主动提出要帮忙。",
+              "pinyin": "yuàn yì, tā zuì xǐ huan hào xué de xué shēng, hái zhǔ dòng tí chū yào bāng máng.",
+              "vi": "Có, chú ấy thích nhất sinh viên ham học và còn chủ động đề nghị giúp đỡ."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w024",
+              "boya-03-w019"
+            ],
+            "hints": [
+              {
+                "cn": "好",
+                "pinyin": "hào",
+                "vi": "ham, thích (làm việc gì)"
+              },
+              {
+                "cn": "帮忙",
+                "pinyin": "bāng máng",
+                "vi": "giúp đỡ, giúp một tay"
+              }
+            ],
+            "explanation": "Trong từ ham học, chữ đầu đọc thanh bốn và mang nghĩa yêu thích. Vế sau bổ sung hành động chủ động."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-09r",
+            "line": {
+              "cn": "学生们最想学哪道菜？",
+              "pinyin": "xué shēng men zuì xiǎng xué nǎ dào cài?",
+              "vi": "Các bạn sinh viên muốn học món nào nhất?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-09l",
+            "prompt": "Gần như ai cũng muốn học làm thịt heo chua ngọt.",
+            "answer": {
+              "cn": "几乎每个人都想学做古老肉。",
+              "pinyin": "jī hū měi gè rén dōu xiǎng xué zuò gǔ lǎo ròu.",
+              "vi": "Gần như ai cũng muốn học làm thịt heo chua ngọt."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w014",
+              "boya-03-w033"
+            ],
+            "hints": [
+              {
+                "cn": "几乎",
+                "pinyin": "jīhū",
+                "vi": "gần như, hầu như"
+              },
+              {
+                "cn": "古老肉",
+                "pinyin": "gǔlǎoròu",
+                "vi": "thịt heo xào chua ngọt (tên món)"
+              }
+            ],
+            "explanation": "Đặt từ gần như trước cụm mỗi người đều để chừa ngoại lệ."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-10r",
+            "line": {
+              "cn": "可是这道菜要花不少时间吧？",
+              "pinyin": "kě shì zhè dào cài yào huā bù shǎo shí jiān ba?",
+              "vi": "Nhưng món này chắc tốn khá nhiều thời gian nhỉ?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-10l",
+            "prompt": "Do thời gian có hạn, mình quay món trứng xào cà chua trước nhé.",
+            "answer": {
+              "cn": "由于时间有限，咱们先拍西红柿炒鸡蛋。",
+              "pinyin": "yóu yú shí jiān yǒu xiàn, zán men xiān pāi xī hóng shì chǎo jī dàn.",
+              "vi": "Do thời gian có hạn, mình quay món trứng xào cà chua trước nhé."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w025",
+              "boya-03-w034"
+            ],
+            "hints": [
+              {
+                "cn": "由于",
+                "pinyin": "yóuyú",
+                "vi": "do, bởi vì, do nguyên nhân"
+              },
+              {
+                "cn": "西红柿炒鸡蛋",
+                "pinyin": "xīhóngshì chǎo jīdàn",
+                "vi": "trứng xào cà chua"
+              }
+            ],
+            "explanation": "Dẫn nguyên nhân ở đầu câu rồi nêu quyết định về thứ tự ghi hình."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-11r",
+            "line": {
+              "cn": "那肉菜的材料也准备好了吗？",
+              "pinyin": "nà ròu cài de cái liào yě zhǔn bèi hǎo le ma?",
+              "vi": "Thế nguyên liệu món thịt cũng chuẩn bị xong chưa?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-11l",
+            "prompt": "Thịt nạc để làm món heo chua ngọt đã chuẩn bị xong.",
+            "answer": {
+              "cn": "做古老肉的瘦肉已经准备好了。",
+              "pinyin": "zuò gǔ lǎo ròu de shòu ròu yǐ jīng zhǔn bèi hǎo le.",
+              "vi": "Thịt nạc để làm món heo chua ngọt đã chuẩn bị xong."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w033"
+            ],
+            "hints": [
+              {
+                "cn": "古老肉",
+                "pinyin": "gǔlǎoròu",
+                "vi": "thịt heo xào chua ngọt (tên món)"
+              }
+            ],
+            "explanation": "Đặt công dụng của nguyên liệu trước danh từ thịt nạc, dùng bổ ngữ kết quả để xác nhận đã sẵn sàng."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-12r",
+            "line": {
+              "cn": "冰箱里那两盘也是做这道菜的吗？",
+              "pinyin": "bīng xiāng lǐ nà liǎng pán yě shì zuò zhè dào cài de ma?",
+              "vi": "Hai đĩa trong tủ lạnh cũng để làm món này à?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-12l",
+            "prompt": "Không, đó là dạ dày lợn và gan lợn, đều là nội tạng lợn.",
+            "answer": {
+              "cn": "不是，那是猪肚和猪肝，都是猪下水。",
+              "pinyin": "bú shì, nà shì zhū dǔ hé zhū gān, dōu shì zhū xià shui.",
+              "vi": "Không, đó là dạ dày lợn và gan lợn, đều là nội tạng lợn."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w010",
+              "boya-03-w016",
+              "boya-03-w017"
+            ],
+            "hints": [
+              {
+                "cn": "肚",
+                "pinyin": "dǔ",
+                "vi": "dạ dày động vật dùng làm thực phẩm"
+              },
+              {
+                "cn": "肝",
+                "pinyin": "gān",
+                "vi": "gan"
+              },
+              {
+                "cn": "下水",
+                "pinyin": "xiàshui",
+                "vi": "lòng, nội tạng động vật làm thực phẩm"
+              }
+            ],
+            "explanation": "Khi gọi nguyên liệu dạ dày động vật, đọc âm chỉ dạ dày ở thanh ba. Dùng đều để quy hai món về cùng một nhóm."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-13r",
+            "line": {
+              "cn": "这些今天也要用吗？",
+              "pinyin": "zhè xiē jīn tiān yě yào yòng ma?",
+              "vi": "Hôm nay cũng dùng những thứ đó à?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-13l",
+            "prompt": "Không, thầy bếp nói ngày mai mới dạy chúng mình xào gan lợn.",
+            "answer": {
+              "cn": "不，师傅说明天再教我们炒猪肝。",
+              "pinyin": "bù, shī fu shuō míng tiān zài jiāo wǒ men chǎo zhū gān.",
+              "vi": "Không, thầy bếp nói ngày mai mới dạy chúng mình xào gan lợn."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w013",
+              "boya-03-w016"
+            ],
+            "hints": [
+              {
+                "cn": "炒",
+                "pinyin": "chǎo",
+                "vi": "xào, rang"
+              },
+              {
+                "cn": "肝",
+                "pinyin": "gān",
+                "vi": "gan"
+              }
+            ],
+            "explanation": "Đặt mốc ngày mai trước phó từ chỉ việc để dành làm sau, tiếp theo là cách chế biến."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-14r",
+            "line": {
+              "cn": "拍切菜的时候，我把镜头拉近点儿？",
+              "pinyin": "pāi qiē cài de shí hou, wǒ bǎ jìng tóu lā jìn diǎnr?",
+              "vi": "Lúc quay cảnh thái rau, mình kéo máy lại gần hơn nhé?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-14l",
+            "prompt": "Ừ, hãy quay rõ động tác tay, điều này rất hữu ích cho người mới học.",
+            "answer": {
+              "cn": "好，请把手上的动作拍清楚，这对初学者很有用。",
+              "pinyin": "hǎo, qǐng bǎ shǒu shàng de dòng zuò pāi qīng chu, zhè duì chū xué zhě hěn yǒu yòng.",
+              "vi": "Ừ, hãy quay rõ động tác tay, điều này rất hữu ích cho người mới học."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w005",
+              "boya-03-w015"
+            ],
+            "hints": [
+              {
+                "cn": "动作",
+                "pinyin": "dòngzuò",
+                "vi": "động tác, cử động"
+              },
+              {
+                "cn": "有用",
+                "pinyin": "yǒuyòng",
+                "vi": "hữu ích, có tác dụng"
+              }
+            ],
+            "explanation": "Đưa đối tượng cần quay lên trước động từ kèm bổ ngữ kết quả. Vế sau nêu người được hưởng lợi."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-15r",
+            "line": {
+              "cn": "要是第一遍没拍好呢？",
+              "pinyin": "yào shì dì yī biàn méi pāi hǎo ne?",
+              "vi": "Nếu lần đầu quay chưa đẹp thì sao?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-15l",
+            "prompt": "Đừng vội, có thể nhờ thầy bếp lặp lại động tác đó một lần.",
+            "answer": {
+              "cn": "别急，可以请师傅把那个动作重复一次。",
+              "pinyin": "bié jí, kě yǐ qǐng shī fu bǎ nà ge dòng zuò chóng fù yí cì.",
+              "vi": "Đừng vội, có thể nhờ thầy bếp lặp lại động tác đó một lần."
+            },
+            "alternatives": [
+              {
+                "cn": "不用急，请师傅再做一遍那个动作就行。",
+                "pinyin": "bú yòng jí, qǐng shī fu zài zuò yí biàn nà ge dòng zuò jiù xíng.",
+                "vi": "Đừng vội, có thể nhờ thầy bếp lặp lại động tác đó một lần."
+              }
+            ],
+            "related": [
+              "boya-03-w007",
+              "boya-03-w005",
+              "boya-03-w006"
+            ],
+            "hints": [
+              {
+                "cn": "急",
+                "pinyin": "jí",
+                "vi": "vội, sốt ruột, lo lắng"
+              },
+              {
+                "cn": "动作",
+                "pinyin": "dòngzuò",
+                "vi": "động tác, cử động"
+              },
+              {
+                "cn": "重复",
+                "pinyin": "chóngfù",
+                "vi": "lặp lại, trùng lặp"
+              }
+            ],
+            "explanation": "Trấn an trước rồi đề nghị lặp lại một động tác cụ thể, đặt số lần ở cuối."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-16r",
+            "line": {
+              "cn": "灯放在哪儿比较好？",
+              "pinyin": "dēng fàng zài nǎr bǐ jiào hǎo?",
+              "vi": "Đặt đèn ở đâu thì tốt hơn?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-16l",
+            "prompt": "Đặt bên trái nhé, đừng để ánh đèn chiếu thẳng vào mắt chú ấy.",
+            "answer": {
+              "cn": "放在左边吧，别让灯光直照他的眼睛。",
+              "pinyin": "fàng zài zuǒ biān ba, bié ràng dēng guāng zhí zhào tā de yǎn jing.",
+              "vi": "Đặt bên trái nhé, đừng để ánh đèn chiếu thẳng vào mắt chú ấy."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w008"
+            ],
+            "hints": [
+              {
+                "cn": "直",
+                "pinyin": "zhí",
+                "vi": "thẳng, liên tục, cứ mãi"
+              }
+            ],
+            "explanation": "Dùng phó từ chỉ hướng ngay trước động từ chiếu. Câu phủ định là lời nhắc phòng tránh."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-17r",
+            "line": {
+              "cn": "那我把这盏灯搬过去。",
+              "pinyin": "nà wǒ bǎ zhè zhǎn dēng bān guò qù.",
+              "vi": "Vậy mình chuyển đèn này sang đó."
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-17l",
+            "prompt": "Cẩn thận, đừng lấy tay chạm bóng đèn, nãy giờ đèn vẫn bật đấy.",
+            "answer": {
+              "cn": "小心，别用手摸灯泡，刚才一直开着呢。",
+              "pinyin": "xiǎo xīn, bié yòng shǒu mō dēng pào, gāng cái yì zhí kāi zhe ne.",
+              "vi": "Cẩn thận, đừng lấy tay chạm bóng đèn, nãy giờ đèn vẫn bật đấy."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w009"
+            ],
+            "hints": [
+              {
+                "cn": "摸",
+                "pinyin": "mō",
+                "vi": "sờ, chạm, lần tìm bằng tay"
+              }
+            ],
+            "explanation": "Dùng lời ngăn trực tiếp rồi giải thích bằng trạng thái kéo dài tới hiện tại."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-18r",
+            "line": {
+              "cn": "我去拿手套，你能看一下机器吗？",
+              "pinyin": "wǒ qù ná shǒu tào, nǐ néng kàn yí xià jī qì ma?",
+              "vi": "Mình đi lấy găng tay, cậu trông máy một chút được không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-18l",
+            "prompt": "Được thôi, mình trông thay cậu, cậu chỉ cần nói mình biết công tắc ở đâu.",
+            "answer": {
+              "cn": "没问题，我替你看着，你告诉我开关在哪儿就行。",
+              "pinyin": "méi wèn tí, wǒ tì nǐ kān zhe, nǐ gào su wǒ kāi guān zài nǎr jiù xíng.",
+              "vi": "Được thôi, mình trông thay cậu, cậu chỉ cần nói mình biết công tắc ở đâu."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w012",
+              "boya-03-w002"
+            ],
+            "hints": [
+              {
+                "cn": "替",
+                "pinyin": "tì",
+                "vi": "thay, giúp, thay mặt cho"
+              },
+              {
+                "cn": "告诉",
+                "pinyin": "gàosu",
+                "vi": "nói cho biết, báo cho"
+              }
+            ],
+            "explanation": "Nêu người được làm thay trước động từ. Giữ trật tự câu hỏi địa điểm sau động từ thông báo."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-19r",
+            "line": {
+              "cn": "就在右边。电池能用到拍完吗？",
+              "pinyin": "jiù zài yòu biān. diàn chí néng yòng dào pāi wán ma?",
+              "vi": "Ngay bên phải. Pin có dùng được đến lúc quay xong không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-19l",
+            "prompt": "Lượng pin đủ rồi, mình có thể bắt đầu ghi hình được rồi.",
+            "answer": {
+              "cn": "电量足够了，咱们可以开始录了。",
+              "pinyin": "diàn liàng zú gòu le, zán men kě yǐ kāi shǐ lù le.",
+              "vi": "Lượng pin đủ rồi, mình có thể bắt đầu ghi hình được rồi."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w027"
+            ],
+            "hints": [
+              {
+                "cn": "足够",
+                "pinyin": "zúgòu",
+                "vi": "đủ, đầy đủ"
+              }
+            ],
+            "explanation": "Dùng tính từ đủ làm vị ngữ độc lập rồi báo hiệu có thể bắt đầu một giai đoạn mới."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-03-chat01-20r",
+            "line": {
+              "cn": "好，开场第一句想说什么？",
+              "pinyin": "hǎo, kāi chǎng dì yī jù xiǎng shuō shén me?",
+              "vi": "Được, câu mở đầu cậu muốn nói gì?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-03-chat01-20l",
+            "prompt": "Chào mừng đến với Bếp học đường! Chúng em rất cảm kích thầy Trương đã đến giúp hôm nay.",
+            "answer": {
+              "cn": "欢迎来到校园厨房！我们非常感激张师傅今天来帮忙。",
+              "pinyin": "huān yíng lái dào xiào yuán chú fáng! wǒ men fēi cháng gǎn jī zhāng shī fu jīn tiān lái bāng máng.",
+              "vi": "Chào mừng đến với Bếp học đường! Chúng em rất cảm kích thầy Trương đã đến giúp hôm nay."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-03-w018",
+              "boya-03-w019"
+            ],
+            "hints": [
+              {
+                "cn": "感激",
+                "pinyin": "gǎnjī",
+                "vi": "biết ơn, cảm kích"
+              },
+              {
+                "cn": "帮忙",
+                "pinyin": "bāng máng",
+                "vi": "giúp đỡ, giúp một tay"
+              }
+            ],
+            "explanation": "Mở lời chào khán giả rồi cảm ơn bằng cách nêu người và việc họ đã giúp."
+          }
         }
       ]
     }

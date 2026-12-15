@@ -394,6 +394,10 @@ function editLesson(index) {
         check(l.words.length > 1, "Hãy xóa cả bài nếu chỉ còn một từ.");
         if (confirm("Xóa " + w.word + "?")) {
           l.words.splice(index, 1);
+          for (const d of l.dialogues || [])
+            for (const { ryan, lucia } of d.turns)
+              for (const role of [ryan, lucia])
+                role.related = role.related.filter((id) => id !== w.id);
           l.exercises = l.exercises.filter(
             (q) => q.focus !== w.word && !q.related?.includes(w.id),
           );
@@ -410,7 +414,9 @@ function editLesson(index) {
       button("delete", "Xóa bài") +
       button("add", "Thêm từ", true) +
       "<p>Chọn từ để chỉnh sửa. Thao tác chỉ thay đổi bản trên thiết bị này.</p>" +
-      l.words.map((w, i) => button("edit" + i, escapeHTML(emo(w) + " " + w.word))).join("") +
+      l.words
+        .map((w, i) => button("edit" + i, escapeHTML(emo(w) + " " + w.word)))
+        .join("") +
       "<hr>" +
       button("undo", "Khôi phục bản trước lần sửa gần nhất"),
   );
@@ -1132,6 +1138,7 @@ function readLesson(raw) {
         return wordData(w);
       })
       .sort((a, b) => a.order - b.order);
+    speaking.validate(meta);
     return {
       meta,
       rows,

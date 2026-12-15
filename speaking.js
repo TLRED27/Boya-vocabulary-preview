@@ -1,113 +1,53 @@
 "use strict";
 const speaking = (() => {
-  const levels = [
-    "Hỗn hợp",
-    "Nói cụm từ",
-    "Nói câu hoàn chỉnh",
-    "Phản xạ theo tình huống",
-  ];
-  const esc = (text) => escapeHTML(String(text));
-  function questions(l) {
-    const out = [],
-      seen = new Set();
-    function add(
-      level,
-      w,
-      answer,
-      explanation,
-      task = {},
-      prompt = answer?.vi,
-    ) {
-      if (
-        !answer?.cn ||
-        !answer.pinyin ||
-        !answer.vi ||
-        !prompt ||
-        /[一-鿿]/.test(prompt) ||
-        /[…_]|\.{2}|某人|某事/.test(answer.cn)
-      )
-        return;
-      const id = level + ":" + voiceNorm(answer.cn);
-      const alternatives = [
-        ...(task.alternatives || []),
-        ...(task.speaking?.alternatives || []),
-      ];
-      if (seen.has(id)) return;
-      const item = {
-        level,
-        id,
-        answer,
-        alternatives,
-        explanation,
-        prompt,
-        w,
-        hints: task.hints,
-        // A parenthesized optional syllable can be absent in the spoken form.
-        optional:
-          w.word.includes("（") && !answer.cn.includes(voiceNorm(w.word)),
-        related: task.related || [w.id],
-        focus: w.word,
-      };
-      seen.add(id);
-      out.push(item);
+  const esc = (v) => escapeHTML(String(v));
+  const resultNames = {
+    ok: "Chính xác",
+    near: "Gần khớp",
+    different: "Chưa khớp",
+    review: "Cần đối chiếu",
+  };
+  const presets = {
+    Dễ: [],
+    "Trung bình": ["pinyin", "vi", "all"],
+    Khó: ["cn", "pinyin", "vi", "all"],
+  };
+  const labels = {
+    cn: "Ẩn chữ Hán",
+    pinyin: "Ẩn Pinyin",
+    vi: "Ẩn nghĩa Việt",
+    pinHint: "Ẩn phiên âm Pinyin",
+    viHint: "Ẩn nghĩa tiếng Việt của từ gợi ý",
+    all: "Ẩn toàn bộ từ gợi ý",
+  };
+  const chars = (s) => s.replace(/[^\p{Script=Han}]/gu, "");
+  function validate(doc) {
+    const ids = new Set(),
+      words = new Set(doc.words.map((w) => w.id));
+    for (const d of doc.dialogues || []) {
+      for (const node of [d, ...d.turns.flatMap((t) => [t.ryan, t.lucia])]) {
+        check(!ids.has(node.id), "ID hội thoại trùng " + node.id);
+        ids.add(node.id);
+        if (node.related)
+          check(
+            node.related.every((id) => words.has(id)),
+            node.id + " tham chiếu sai bài",
+          );
+      }
+      for (const { lucia: q } of d.turns) {
+        const answers = [q.answer, ...q.alternatives].map((t) => chars(t.cn));
+        const hints = q.hints.map((t) => chars(t.cn));
+        check(
+          !answers.some(
+            (a) =>
+              hints.some((h) => h.includes(a)) || hints.join("").includes(a),
+          ),
+          q.id + " gợi ý tiết lộ đáp án",
+        );
+      }
     }
-    for (const q of l.exercises || []) {
-      if (q.type !== "translation" || !q.answer?.cn) continue;
-      const w = l.words.find((w) => w.id === q.related?.[0]);
-      if (!w) continue;
-      add(2, w, q.answer, q.explanation, q);
-      if (q.speaking) add(3, w, q.answer, q.explanation, q, q.speaking.prompt);
-    }
-    for (const w of l.words) {
-      const uses = w.uses || [],
-        context = w.naturalUsage || w.core || w.meaning;
-      const phrases = [
-        ...uses.map((u) => u.phrase),
-        ...(w.collocations || []),
-        ...(w.grammar || []).map((g) => g.pattern),
-      ];
-      const phrase = phrases.find(
-        (p) =>
-          p?.cn &&
-          voiceNorm(p.cn) !== voiceNorm(w.word) &&
-          Array.from(w.word.replace(/（.*?）/g, ""))
-            .filter((c) => /\p{Script=Han}/u.test(c))
-            .every((c) => p.cn.includes(c)) &&
-          !/[…_。！？＋+]|\.{2}|某人|某事/.test(p.cn),
-      );
-      add(
-        1,
-        w,
-        phrase || asTerm(w),
-        uses.find((u) => u.phrase === phrase)?.context || context,
-      );
-      for (const u of uses)
-        for (const a of u.examples || []) add(2, w, a, u.context);
-      add(
-        2,
-        w,
-        { cn: w.exampleCn, pinyin: w.examplePinyin, vi: w.exampleVi },
-        context,
-      );
-    }
-    // Older lessons can supply a situation through the usage context.
-    if (!out.some((q) => q.level === 3)) {
-      for (const w of l.words)
-        for (const u of w.uses || []) {
-          const a = u.examples?.[0];
-          if (a && u.context)
-            add(
-              3,
-              w,
-              a,
-              u.context,
-              {},
-              u.context + " Hãy diễn đạt ý sau theo cách của bạn. " + a.vi,
-            );
-        }
-    }
-    return out;
   }
+
   function evaluate(q, raw) {
     const input = voiceNorm(raw);
     if (!input) return null;
@@ -135,273 +75,441 @@ const speaking = (() => {
       status:
         input === expected
           ? "ok"
-          : expected.includes(input)
-            ? "partial"
-            : "review",
-      focus: input.includes(voiceNorm(q.w.word)),
-    };
-  }
-  let bank,
-    round,
-    key,
-    session,
-    url,
-    owner,
-    take = 0;
-  function saveRound() {
-    try {
-      localStorage.setItem(key, JSON.stringify(round));
-    } catch {
-      showToast("Không thể lưu lượt luyện nói trên thiết bị này.");
-    }
-  }
-  function open(l) {
-    owner = l.id;
-    key = KEY + "_speaking_" + (l.lessonId || l.key || l.id);
-    bank = questions(l);
-    try {
-      round = JSON.parse(localStorage.getItem(key));
-    } catch {
-      round = null;
-    }
-    if (
-      !Array.isArray(round?.ids) ||
-      !Array.isArray(round.results) ||
-      !round.ids.every((id) => bank.some((q) => q.id === id)) ||
-      round.results.length > round.ids.length
-    )
-      round = null;
-    if (!round) start(0, 10);
-    else render();
-  }
-  function start(level, count, repeat) {
-    const groups = [1, 2, 3]
-      .filter((n) => !level || level === n)
-      .map((n) => sh(bank.filter((q) => q.level === n)));
-    const ids = [];
-    while (groups.some((g) => g.length))
-      for (const g of groups) if (g.length) ids.push(g.pop().id);
-    round = {
-      level,
-      count,
-      ids: repeat || ids.slice(0, count || ids.length),
-      results: [],
-      pending: null,
-    };
-    saveRound();
-    render();
-  }
-  const get = (id) => bank.find((q) => q.id === id);
-  function summary(box) {
-    const rows = round.results;
-    const retry = round.ids.filter(
-      (_, i) => rows[i]?.status !== "ok" || rows[i]?.mode !== "voice",
-    );
-    const words = [
-      ...new Set(retry.map((id) => showTriple(asTerm(get(id).w)))),
-    ];
-    box.innerHTML =
-      `<h3>Hoàn thành · ${rows.length} câu</h3>` +
-      ["voice", "text"]
-        .map((mode) => {
-          const entries = rows.filter((r) => r?.mode === mode),
-            count = (s) => entries.filter((r) => r.status === s).length;
-          if (!entries.length) return "";
-          return `<p><b>${mode === "voice" ? "Luyện nói" : "Luyện dịch bằng văn bản"} · ${entries.length} câu</b><br>Đúng theo mẫu ${count("ok")} · Chưa khớp ${count("partial")} · Cần đối chiếu ${count("review")}<br>Được chấp nhận ${Math.round((100 * count("ok")) / entries.length)}%</p>`;
-        })
-        .join("") +
-      `<p>Bỏ qua ${rows.filter((r) => !r).length} câu</p>` +
-      (retry.length
-        ? `<b>Cần luyện nói lại</b><ul>${words.map((w) => `<li>${esc(w)}</li>`).join("")}</ul><button id="oralRetry">Luyện lại ${retry.length} câu</button>`
-        : "");
-    if (retry.length)
-      $("oralRetry").onclick = () => start(round.level, round.count, retry);
-  }
-  function render() {
-    cleanup();
-    const n = round.results.length,
-      total = round.ids.length;
-    $("exerciseContainer").innerHTML = `<section class="oral">
- <div class="oralSettings"><label>Cấp độ<select id="oralLevel">${levels.map((s, i) => `<option value="${i}" ${i === round.level ? "selected" : ""}>${i ? i + " · " : ""}${s}</option>`).join("")}</select></label>
- <label>Số câu<select id="oralCount">${[5, 10, 20, 0].map((c) => `<option value="${c}" ${c === round.count ? "selected" : ""}>${c || "Tất cả"}</option>`).join("")}</select></label>
- <button id="oralStart">Lượt mới</button></div><div id="oralBody"></div></section>`;
-    $("oralStart").onclick = () =>
-      start(+$("oralLevel").value, +$("oralCount").value);
-    const box = $("oralBody");
-    if (!total) {
-      box.textContent = "Bài này chưa có đủ dữ liệu cho cấp độ đã chọn.";
-      return;
-    }
-    if (n === total) {
-      summary(box);
-      return;
-    }
-    const q = get(round.ids[n]);
-    let hints =
-      q.optional &&
-      q.answer.cn.includes(q.w.word.split("（")[0]) &&
-      !q.hints?.length
-        ? [asTerm(q.w)]
-        : translationTerms(q);
-    // Individual hints can also reveal the whole sentence when concatenated.
-    const joined = voiceNorm(hints.map((h) => h.cn).join(""));
-    if (
-      hints.length > 1 &&
-      [q.answer, ...q.alternatives].some((a) => voiceNorm(a.cn) === joined)
-    )
-      hints = hints.slice(0, -1);
-    box.innerHTML = `<div class="oralMeta">Câu ${n + 1}/${total} · ${levels[q.level]}</div>
- <progress max="${total}" value="${n + 1}"></progress>
- <h3>${esc(q.prompt)}</h3>${translationHelp(q, hints)}
- <label id="oralRecordLabel"><input type="checkbox" id="oralRecord"> Ghi âm để nghe lại trên thiết bị</label>
- <button id="oralMic">🎙 Bắt đầu nói</button>
- <p id="oralState" role="status"></p>
- <small>Hãy trả lời bằng tiếng Trung. Trình duyệt có thể gửi âm thanh đến dịch vụ nhận diện của nhà cung cấp.</small>
- <div id="oralClip" hidden>Nghe lại giọng của tôi<audio controls></audio></div>
- <details id="oralText"><summary>Luyện dịch bằng văn bản</summary>
- <form><input aria-label="Bản dịch tiếng Trung" required maxlength="500"><button>Kiểm tra bản dịch</button></form></details>
- <div id="oralFeedback" aria-live="polite"></div>
- <div class="oralActions"><button id="oralReveal">Xem đáp án mẫu</button><button id="oralListen">Nghe đáp án mẫu</button></div>
- <div id="oralModel" hidden></div><button id="oralNext">Câu tiếp theo →</button>`;
-    const mic = $("oralMic"),
-      status = $("oralState"),
-      form = $("oralText").querySelector("form");
-    $("oralRecordLabel").hidden = !(
-      window.MediaRecorder && navigator.mediaDevices?.getUserMedia
-    );
-    $("oralRecord").checked = !!round.record;
-    $("oralRecord").onchange = () => {
-      round.record = $("oralRecord").checked;
-      saveRound();
-    };
-    const show = () => {
-      $("oralModel").hidden = false;
-    };
-    $("oralModel").innerHTML =
-      `<b>Đáp án mẫu</b><p>${esc(showTriple(q.answer))}</p><p>${esc(q.explanation)}</p>` +
-      (q.alternatives.length
-        ? "<b>Cách nói khác</b>" +
-          q.alternatives.map((t) => `<p>${esc(showTriple(t))}</p>`).join("")
-        : "");
-    $("oralReveal").onclick = show;
-    $("oralListen").onclick = () => {
-      if (!session) {
-        $("oralClip").querySelector("audio").pause();
-        speakChinese(q.answer.cn);
-      }
-    };
-    function respond(raw, mode) {
-      const r = evaluate(q, raw);
-      if (!r) return;
-      round.pending = { mode, status: r.status };
-      saveRound();
-      $("oralFeedback").innerHTML =
-        `<p>${mode === "voice" ? "Máy nhận diện" : "Luyện dịch bằng văn bản"} · <strong>${esc(raw)}</strong></p>
- <b>${r.status === "ok" ? "Khớp đáp án được chấp nhận" : r.status === "partial" ? "Chưa khớp đầy đủ · Hãy đối chiếu thêm" : "Cần đối chiếu thêm"}</b>
- <p>Khớp nội dung ${r.score}% · Chỉ so văn bản, chưa đánh giá phát âm, thanh điệu hay ngữ pháp tự do.</p>
- <p>Trọng tâm · ${esc(showTriple(asTerm(q.w)))} ${r.focus ? "✓" : ""}</p>` +
-        (r.score === 100
-          ? ""
-          : `<p>Mẫu gần nhất · ${esc(r.closest)}<br>Phần khác biệt · ${esc(r.heard || "∅")} → ${esc(r.missing || "∅")}</p>`);
-      show();
-    }
-    form.onsubmit = (e) => {
-      e.preventDefault();
-      if (!session) respond(form.querySelector("input").value, "text");
-    };
-    if (!recognitionAPI()) {
-      $("oralRecordLabel").hidden = true;
-      mic.disabled = true;
-      status.textContent =
-        "Trình duyệt không hỗ trợ nhận diện giọng nói. Bạn có thể luyện dịch bằng văn bản.";
-      $("oralText").open = true;
-    }
-    if (round.pending)
-      status.textContent +=
-        " Đã lưu kết quả câu này. Bạn có thể thử lại hoặc chuyển câu.";
-    mic.onclick = () => (session ? session.stop() : listen(respond));
-    $("oralNext").onclick = () => {
-      round.results.push(round.pending);
-      round.pending = null;
-      saveRound();
-      render();
+          : score >= 75
+            ? "near"
+            : score < 30 || expected.includes(input)
+              ? "different"
+              : "review",
+      matched: q.hints
+        .filter((t) => input.includes(voiceNorm(t.cn)))
+        .map((t) => t.cn),
     };
   }
 
-  function cleanup() {
-    const clip = $("oralClip");
-    if (clip) {
-      clip.querySelector("audio").pause();
-      delete clip.dataset.take;
+  let lesson, story, run, key, prefs, active, phase, ttsFailure;
+  const root = () => $("dialogue");
+  const row = () => story.turns[run.done.length];
+  const read = (name, fallback) => {
+    try {
+      return JSON.parse(localStorage.getItem(name)) ?? fallback;
+    } catch {
+      return fallback;
     }
-    const old = session;
-    session = null;
-    if (old) {
-      clearTimeout(old.timer);
-      try {
-        old.rec.abort();
-      } catch {}
-      old.stream?.getTracks().forEach((t) => t.stop());
-    }
-    if (url) {
-      URL.revokeObjectURL(url);
-      url = null;
+  };
+  function store(name, value) {
+    try {
+      localStorage.setItem(name, JSON.stringify(value));
+    } catch {
+      showToast("Không thể lưu hội thoại. Kiểm tra dung lượng trình duyệt.");
     }
   }
+  const persist = () => store(key, run);
+  const fresh = () => ({ done: [], turn: { tries: 0 } });
   function close() {
-    if (owner == null) return;
-    owner = null;
-    cleanup();
-    window.speechSynthesis?.cancel();
+    const old = active;
+    active = null;
+    lesson = null;
+    clearTimeout(old?.timer);
+    if (old?.tts) window.speechSynthesis?.cancel();
+    try {
+      old?.rec?.abort();
+    } catch {}
   }
-  function listen(respond) {
-    cleanup();
-    const mic = $("oralMic"),
-      state = $("oralState"),
-      clip = $("oralClip"),
-      audio = clip.querySelector("audio");
-    audio.pause();
-    clip.hidden = true;
-    window.speechSynthesis?.cancel();
-    $("oralModel").hidden = true;
-    $("oralFeedback").textContent = "";
-    const s = (session = {});
-    const chunks = [];
-    function finish(error) {
-      if (session !== s) return;
-      session = null;
+  function open(l, choice) {
+    close();
+    lesson = l;
+    if (!l.dialogues?.length) {
+      $("exerciseContainer").textContent =
+        "Bài này chưa có nội dung Dạng 5. Hãy nhập JSON có hội thoại Ryan và Lucia.";
+      return;
+    }
+    const base = KEY + "_chat_" + l.lessonId;
+    prefs = read(KEY + "_chatOptions", { speed: 1, hide: [] });
+    if (!Array.isArray(prefs?.hide) || ![0.75, 1, 1.25].includes(prefs.speed))
+      prefs = { speed: 1, hide: [] };
+    story =
+      l.dialogues.find((d) => d.id === (choice || read(base, null))) ||
+      l.dialogues[0];
+    store(base, story.id);
+    key =
+      base +
+      "_" +
+      story.id +
+      "_" +
+      contentRevision(story.turns.map((t) => [t.ryan.id, t.lucia.id]));
+    run = read(key, fresh());
+    if (
+      !Array.isArray(run?.done) ||
+      run.done.length > story.turns.length ||
+      !run.turn
+    )
+      run = fresh();
+    $("exerciseContainer").innerHTML = `<section id="dialogue">
+ <select id="storyList" aria-label="Chọn hội thoại">${l.dialogues.map((d) => `<option value="${esc(d.id)}" ${story === d ? "selected" : ""}>${esc(d.title)}</option>`).join("")}</select>
+ <p>${esc(story.context)}</p>
+ <div class="chatLine"><label>Hỗ trợ <select id="chatMode">${[...Object.keys(presets), "Tùy chỉnh"].map((k) => `<option>${k}</option>`).join("")}</select></label>
+ <label>Tốc độ <select id="chatSpeed">${[0.75, 1, 1.25].map((v) => `<option value="${v}">${v === 1 ? "1.0" : v}×</option>`).join("")}</select></label></div>
+ ${["Ryan", "Lucia"]
+   .map(
+     (name, i) =>
+       `<fieldset><legend>${name}</legend><div class="chatLine">${Object.keys(
+         labels,
+       )
+         .slice(i * 3, i * 3 + 3)
+         .map(
+           (k) =>
+             `<label><input type="checkbox" data-hide="${k}"> ${labels[k]}</label>`,
+         )
+         .join("")}</div></fieldset>`,
+   )
+   .join("")}
+ <div id="chatRound"></div></section>`;
+    $("storyList").onchange = (e) => open(l, e.target.value);
+    $("chatMode").onchange = (e) => {
+      prefs.hide = [...(presets[e.target.value] || prefs.hide)];
+      apply();
+    };
+    $("chatSpeed").value = prefs.speed;
+    $("chatSpeed").onchange = (e) => {
+      prefs.speed = Number(e.target.value);
+      apply();
+    };
+    for (const el of root().querySelectorAll("[data-hide]"))
+      el.onchange = () => {
+        prefs.hide = [...root().querySelectorAll("[data-hide]:checked")].map(
+          (x) => x.dataset.hide,
+        );
+        apply();
+      };
+    render();
+  }
+  function apply() {
+    const hidden = prefs.hide;
+    $("chatMode").value =
+      Object.keys(presets).find(
+        (k) =>
+          presets[k].length === hidden.length &&
+          presets[k].every((x) => hidden.includes(x)),
+      ) || "Tùy chỉnh";
+    for (const e of root().querySelectorAll("[data-hide]"))
+      e.checked = hidden.includes(e.dataset.hide);
+    for (const e of root().querySelectorAll("[data-support]"))
+      e.hidden = hidden.includes(e.dataset.support);
+    store(KEY + "_chatOptions", prefs);
+  }
+  const badge = (name) =>
+    `<b class="person"><span>${name === "Ryan" ? "👨🏻" : "👩🏻"}</span> ${name}</b>`;
+  function ryan(i) {
+    const line = story.turns[i].ryan.line;
+    return `<article class="ryan">${badge("Ryan")}<button data-play="${i}" aria-label="Nghe Ryan lượt ${i + 1}">🔊 Nghe</button>
+ ${["cn", "pinyin", "vi"].map((k) => `<p data-support="${k}">${esc(line[k])}</p>`).join("")}
+ <details><summary>Xem lại lời Ryan</summary>${esc(showTriple(line))}</details></article>`;
+  }
+  function transcript(turn, i) {
+    const q = story.turns[i].lucia;
+    return `<div class="past" data-weak="${weak(turn)}">${ryan(i)}<article class="lucia">${badge("Lucia")}
+ <p>${turn.skipped ? "Đã bỏ qua" : esc(turn.raw)} · ${turn.skipped ? "" : turn.mode === "voice" ? "Micro" : "Văn bản"}</p>
+ <p>${turn.skipped ? "" : resultNames[turn.status]} ${turn.viewed ? "· Đã xem mẫu" : ""}</p>
+ <details><summary>Đối chiếu lượt ${i + 1}</summary>${esc(showTriple(q.answer))}<p>${esc(q.explanation)}</p></details></article></div>`;
+  }
+  function weak(t) {
+    return t.mode !== "voice" || t.status !== "ok" || t.assisted || t.tries > 1;
+  }
+  function summary() {
+    const rows = run.done,
+      count = (f) => rows.filter(f).length;
+    const voice = (t) => t.mode === "voice",
+      correct = (t) => voice(t) && t.status === "ok";
+    const n = count(voice),
+      accepted = count(correct),
+      applied = new Set(),
+      retry = new Set();
+    rows.forEach((t, i) => {
+      const q = story.turns[i].lucia;
+      q.related.forEach((id) => {
+        const word = lesson.words.find((w) => w.id === id);
+        if (!word) return;
+        const target = chars(word.word);
+        if (correct(t) && voiceNorm(t.raw).includes(target)) applied.add(word);
+        else retry.add(word);
+      });
+    });
+    const list = (set) =>
+      [...set].map((w) => esc(showTriple(asTerm(w)))).join("<br>") || "Chưa có";
+    return `<h3>Hoàn thành hội thoại</h3><p>Đã trả lời ${count((t) => !t.skipped)}/${rows.length} · Bỏ qua ${count((t) => t.skipped)} · Văn bản ${count((t) => t.mode === "text")}</p>
+ <p>Chấp nhận ${accepted}/${n} lượt nói ${n ? "(" + Math.round((accepted / n) * 100) + "%)" : "· Chưa có dữ liệu"}</p>
+ <p>Đúng ngay lần đầu ${count((t) => correct(t) && !weak(t))} · Đúng sau khi thử lại ${count((t) => correct(t) && t.tries > 1)} · Đúng lần đầu có trợ giúp ${count((t) => correct(t) && t.tries === 1 && t.assisted)}</p>
+ <p>${["near", "different", "review"].map((k) => resultNames[k] + " " + count((t) => voice(t) && t.status === k)).join(" · ")}</p>
+ <p>Đã xem đáp án ${count((t) => t.viewed)} · Xem trước khi trả lời ${count((t) => t.assisted)} · Gặp lỗi nhận diện ${count((t) => t.error)}</p>
+ <details><summary>Đã vận dụng (${applied.size})</summary>${list(applied)}</details>
+ <details><summary>Cần luyện lại (${retry.size})</summary>${list(retry)}</details>
+ <div class="chatLine"><button id="repeatChat">Luyện lại toàn bộ</button><label><input type="checkbox" id="weakOnly"> Chỉ xem lượt cần ôn</label><button id="chatHome">Danh sách bài học</button></div>`;
+  }
+  function render() {
+    const n = run.done.length,
+      total = story.turns.length,
+      t = row(),
+      q = t?.lucia;
+    ttsFailure = false;
+    $("chatRound").innerHTML =
+      `<strong>${t ? "Lượt " + (n + 1) : "Đã kết thúc " + n}/${total}</strong><progress max="${total}" value="${n}"></progress>
+ ${t ? "" : summary()}<div id="chatLog" tabindex="0" aria-label="Lịch sử hội thoại">${run.done.map(transcript).join("")}${t ? ryan(n) : ""}</div>
+ <p id="chatStatus" role="status"></p>
+ <button id="readInstead" hidden>Đã đọc lời Ryan · Trả lời</button>
+ ${
+   t
+     ? `<article class="lucia" id="myTurn" hidden>${badge("Lucia")}<h3>${esc(q.prompt)}</h3>
+ <div data-support="all"><b>Từ/cấu trúc gợi ý</b><div class="hintTerms">${q.hints.map((h) => `<span class="hintTerm"><strong>${esc(h.cn)}</strong><span data-support="pinHint">${esc(h.pinyin)}</span><span data-support="viHint">${esc(h.vi)}</span></span>`).join("")}</div></div></article>
+ <button id="chatMic" disabled>🎙 Bắt đầu nói</button>
+ <section id="chatTools" hidden>
+ <details id="typeInstead"><summary>Trả lời bằng văn bản</summary><form><input aria-label="Câu trả lời tiếng Trung" required maxlength="500"><button>Đối chiếu</button></form></details>
+ <div id="chatFeedback" aria-live="polite"></div>
+ <div class="chatLine"><button id="seeModel">Xem đáp án mẫu</button><button id="playModel">Nghe đáp án mẫu</button></div>
+ <div id="chatAnswer" hidden></div><button id="chatNext">Tiếp tục hội thoại →</button></section>
+ <button id="skipChat">Bỏ qua lượt này</button><small>Tiến độ và câu trả lời được lưu trên trình duyệt. Dịch vụ nhận diện có thể xử lý âm thanh qua mạng.</small>`
+     : ""
+ }`;
+    apply();
+    const log = $("chatLog");
+    if (t) log.scrollTop = log.scrollHeight;
+    for (const b of log.querySelectorAll("[data-play]"))
+      b.onclick = () => speak(+b.dataset.play);
+    if (!t) {
+      $("repeatChat").onclick = () => {
+        run = fresh();
+        persist();
+        render();
+      };
+      $("weakOnly").onchange = (e) => {
+        log
+          .querySelectorAll('[data-weak="false"]')
+          .forEach((el) => (el.hidden = e.target.checked));
+        log.scrollTop = 0;
+      };
+      $("chatHome").onclick = () => switchMode("vocab");
+      update("finished");
+      return;
+    }
+    $("readInstead").onclick = () => {
+      if (ttsFailure && !active) unlock();
+    };
+    $("chatMic").onclick = () =>
+      phase === "listening" ? active.stop() : listen();
+    $("seeModel").onclick = () => reveal(true);
+    $("playModel").onclick = () => {
+      reveal(true);
+      speak(-1);
+    };
+    $("chatNext").onclick = () => advance(false);
+    $("skipChat").onclick = () => advance(true);
+    $("typeInstead").querySelector("form").onsubmit = (e) => {
+      e.preventDefault();
+      if (!active && run.turn.ready)
+        answer(e.target.querySelector("input").value, "text");
+    };
+    if (run.turn.raw) feedback();
+    update(run.turn.raw ? "result" : run.turn.ready ? "ready" : "waiting");
+  }
+
+  function advance(skip) {
+    if (active || (!skip && !run.turn.raw)) return;
+    const log = $("chatLog");
+    const reading = log.scrollHeight - log.clientHeight - log.scrollTop > 40;
+    const position = log.scrollTop;
+    const t = run.turn;
+    run.done.push(
+      skip
+        ? {
+            skipped: true,
+            viewed: t.viewed,
+            assisted: t.assisted,
+            error: t.error,
+          }
+        : t,
+    );
+    run.turn = { tries: 0 };
+    persist();
+    render();
+    if (reading && row()) $("chatLog").scrollTop = position;
+    else if (row()) $("chatLog").scrollIntoView({ block: "center" });
+    else $("chatRound").scrollIntoView({ block: "start" });
+  }
+  function reveal(manual) {
+    const q = row().lucia,
+      t = run.turn;
+    if (manual) {
+      t.viewed = true;
+      if (!t.tries) t.assisted = true;
+      persist();
+    }
+    $("chatAnswer").innerHTML =
+      `<b>Đáp án mẫu</b><p>${esc(showTriple(q.answer))}</p><p>${esc(q.explanation)}</p>
+ ${q.alternatives.length ? "<b>Cách nói khác</b>" : ""}${q.alternatives.map((a) => `<p>${esc(showTriple(a))}</p>`).join("")}`;
+    $("chatAnswer").hidden = false;
+  }
+  function feedback() {
+    const t = run.turn,
+      q = row().lucia,
+      r = evaluate(q, t.raw);
+    $("chatFeedback").innerHTML =
+      `<p>${t.mode === "voice" ? "Máy nhận diện" : "Văn bản"} · <strong>${esc(t.raw)}</strong></p>
+ <b>${resultNames[r.status]}</b><p>Mức độ khớp nội dung ${r.score}%</p>
+ <small>Chỉ so sánh văn bản, không chấm phát âm, thanh điệu hay độ lưu loát. Cách nói khác có thể vẫn đúng.</small>
+ ${r.score === 100 ? "" : `<p>Mẫu gần nhất · ${esc(r.closest)}</p><p>Khác biệt · ${esc(r.heard || "∅")} → ${esc(r.missing || "∅")}</p>`}
+ <p>Trọng tâm · ${q.hints.map((h) => esc(showTriple(h)) + (r.matched.includes(h.cn) ? " ✓" : "")).join("<br>")}</p>`;
+    reveal(false);
+  }
+  function answer(raw, mode) {
+    const r = evaluate(row().lucia, raw);
+    if (!r) return;
+    const t = run.turn;
+    t.tries++;
+    Object.assign(t, { raw, mode, status: r.status });
+    persist();
+    feedback();
+    update("result");
+  }
+  function unlock() {
+    ttsFailure = false;
+    run.turn.ready = true;
+    persist();
+    update(run.turn.raw ? "result" : "ready");
+  }
+  function update(next, message) {
+    phase = next;
+    const busy = !!active,
+      t = run.turn;
+    root().dataset.phase = phase;
+    $("chatStatus").textContent =
+      message ||
+      {
+        waiting: "Nhấn loa để nghe Ryan trước.",
+        playing: "Ryan đang nói…",
+        sample: "Đang phát đáp án…",
+        ready: "Đến lượt bạn trả lời.",
+        listening: "Đang nghe Lucia…",
+        processing: "Đang xử lý kết quả…",
+        result: "Đã có kết quả. Bạn có thể nói lại hoặc tiếp tục.",
+        finished: "Toàn bộ hội thoại",
+      }[phase];
+    root()
+      .querySelectorAll("button,form input")
+      .forEach((el) => (el.disabled = busy));
+    if (!row()) return;
+    $("myTurn").hidden = $("chatTools").hidden = !t.ready;
+    $("readInstead").hidden = !ttsFailure;
+    $("chatNext").disabled = busy || !t.raw;
+    const mic = $("chatMic");
+    mic.disabled =
+      phase !== "listening" && (busy || !t.ready || !recognitionAPI());
+    mic.textContent =
+      phase === "listening"
+        ? "■ Dừng nói"
+        : t.raw || t.error
+          ? "🎙 Nói lại"
+          : "🎙 Bắt đầu nói";
+    if (t.ready && !busy && !recognitionAPI()) {
+      $("chatStatus").textContent +=
+        " Trình duyệt không hỗ trợ nhận diện. Hãy trả lời bằng văn bản.";
+      $("typeInstead").open = true;
+    }
+  }
+  function speak(index) {
+    if (active) return;
+    const current = index === run.done.length,
+      previous = phase,
+      s = (active = { tts: true });
+    const synth = window.speechSynthesis;
+    update(index === -1 ? "sample" : "playing");
+    function finish(ok) {
+      if (active !== s) return;
       clearTimeout(s.timer);
-      if (error)
-        try {
-          s.rec.abort();
-        } catch {}
-      try {
-        if (s.writer?.state === "recording") s.writer.stop();
-      } catch {}
-      $("oralRecord").disabled = false;
-      s.stream?.getTracks().forEach((t) => t.stop());
-      mic.textContent = "🎙 Nói lại";
-      mic.disabled = false;
-      $("oralListen").disabled = false;
+      active = null;
+      if (ok && current) {
+        root().querySelector('[data-play="' + index + '"]').textContent =
+          "🔊 Nghe lại";
+        return unlock();
+      }
+      if (!ok && current && !run.turn.ready) {
+        ttsFailure = true;
+        const button = root().querySelector('[data-play="' + index + '"]');
+        button.textContent = "🔊 Thử lại";
+        button.parentElement.querySelector("details").open = true;
+      }
+      update(
+        previous,
+        ok ? "" : "Không phát được trọn câu. Hãy thử lại hoặc đọc lời thoại.",
+      );
+    }
+    try {
+      const u = (s.utterance = new SpeechSynthesisUtterance(
+        index === -1 ? row().lucia.answer.cn : story.turns[index].ryan.line.cn,
+      ));
+      u.lang = "zh-CN";
+      u.rate = prefs.speed;
+      const voices = (synth.getVoices?.() || []).filter((v) =>
+        /^zh[-_](cn|hans)/i.test(v.lang),
+      );
+      const voice =
+        voices.find((v) =>
+          /yunxi|yunjian|kangkang|yunyang|tingting male|li-mu|男|\bmale\b/i.test(
+            v.name,
+          ),
+        ) || voices[0];
+      if (voice) u.voice = voice;
+      u.onend = () => finish(true);
+      u.onerror = () => finish(false);
+      // The watchdog reports failure only. Elapsed time never grants microphone access.
+      s.timer = setTimeout(() => {
+        if (active !== s) return;
+        finish(false);
+        synth.cancel();
+      }, 45000);
+      synth.speak(u);
+    } catch {
+      finish(false);
+    }
+  }
+  function listen() {
+    if (active || !run.turn.ready || !recognitionAPI()) return;
+    if (window.speechSynthesis?.speaking || window.speechSynthesis?.pending) {
+      update(phase, "Hãy chờ phát âm kết thúc.");
+      return;
+    }
+    const s = (active = {});
+    const t = run.turn;
+    $("chatAnswer").hidden = true;
+    $("chatFeedback").textContent = "";
+    function finish(error) {
+      if (active !== s) return;
+      active = null;
+      clearTimeout(s.timer);
       if (error || !voiceNorm(s.raw || "")) {
-        state.textContent =
-          (error === "no-speech" || !error
-            ? "Chưa nhận diện được lời nói."
-            : voiceErrors[error] || "Không thể nhận diện giọng nói.") +
-          " Không tính điểm. Hãy thử lại hoặc nhập văn bản.";
-        $("oralText").open = true;
+        try {
+          s.rec?.abort();
+        } catch {}
+        t.error = true;
+        persist();
+        if (t.raw) feedback();
+        const msg =
+          !error || error === "no-speech"
+            ? "Không nhận diện được lời nói."
+            : voiceErrors[error] || "Không mở được micro.";
+        update(
+          t.raw ? "result" : "ready",
+          "Lỗi nhận diện · " + msg + " Không tính điểm.",
+        );
+        $("typeInstead").open = true;
         return;
       }
-      state.textContent = "Đã nhận diện.";
-      respond(s.raw, "voice");
+      answer(s.raw, "voice");
     }
     function processing() {
-      if (session !== s || s.stopping) return;
+      if (active !== s || s.stopping) return;
       s.stopping = true;
-      mic.disabled = true;
-      state.textContent = "Đang xử lý…";
+      update("processing");
       clearTimeout(s.timer);
-      s.timer = setTimeout(() => finish(s.raw ? null : "timeout"), 6000);
+      s.timer = setTimeout(() => finish("timeout"), 8000);
     }
     s.stop = () => {
       processing();
@@ -411,10 +519,6 @@ const speaking = (() => {
         finish("aborted");
       }
     };
-    state.textContent = "Đang mở micro…";
-    mic.textContent = "■ Kết thúc lượt nói";
-    $("oralListen").disabled = true;
-    $("oralRecord").disabled = true;
     try {
       const API = recognitionAPI(),
         rec = (s.rec = new API());
@@ -422,70 +526,35 @@ const speaking = (() => {
       rec.continuous = false;
       rec.interimResults = false;
       rec.onstart = () => {
-        if (session !== s || s.stopping) return;
-        state.textContent = "Đang nghe…";
-        // Recording is optional. Never wait for it before starting recognition.
-        if (
-          $("oralRecord").checked &&
-          window.MediaRecorder &&
-          navigator.mediaDevices?.getUserMedia
-        ) {
-          navigator.mediaDevices
-            .getUserMedia({ audio: true })
-            .then((stream) => {
-              if (session !== s || s.stopping) {
-                stream.getTracks().forEach((t) => t.stop());
-                return;
-              }
-              s.stream = stream;
-              const writer = (s.writer = new MediaRecorder(stream));
-              writer.ondataavailable = (e) => {
-                if (e.data.size) chunks.push(e.data);
-              };
-              writer.onstop = () => {
-                if (
-                  !chunks.length ||
-                  !clip.isConnected ||
-                  session ||
-                  clip.dataset.take !== s.take
-                )
-                  return;
-                url = URL.createObjectURL(
-                  new Blob(chunks, { type: chunks[0].type || writer.mimeType }),
-                );
-                audio.src = url;
-                clip.hidden = false;
-              };
-              writer.start();
-            })
-            .catch(() => s.stream?.getTracks().forEach((t) => t.stop()));
-        }
+        if (active === s && !s.stopping) update("listening");
       };
-      s.take = clip.dataset.take = String(++take);
       rec.onspeechend = processing;
       rec.onresult = (e) => {
-        if (session !== s) return;
+        if (active !== s) return;
         s.raw = Array.from(e.results)
-          .filter((r) => r.isFinal !== false)
-          .map((r) => r[0]?.transcript || "")
+          .filter((x) => x.isFinal !== false)
+          .map((x) => x[0]?.transcript || "")
           .join("");
         if (s.raw) processing();
       };
       rec.onerror = (e) => finish(e.error || "aborted");
       rec.onend = () => finish();
+      update("listening", "Đang mở micro…");
       s.timer = setTimeout(s.stop, 30000);
       rec.start();
     } catch (e) {
       finish(e.name);
     }
   }
-  window.addEventListener("pagehide", () => {
-    if (owner != null) {
-      render();
-    }
-  });
+  function interrupt() {
+    if (!active) return;
+    const l = lesson;
+    close();
+    open(l);
+  }
+  window.addEventListener("pagehide", interrupt);
   document.addEventListener("visibilitychange", () => {
-    if (document.hidden && session) session.stop();
+    if (document.hidden) interrupt();
   });
-  return { open, close, questions, evaluate };
+  return { open, close, validate, evaluate };
 })();

@@ -57,7 +57,7 @@ function checkShape(value, rule = lessonSchema, path = "Bài") {
     );
   if (actual === "array") {
     check(
-      value.length >= rule.minItems,
+      value.length >= rule.minItems && (!rule.maxItems || value.length <= rule.maxItems),
       path + ": cần ít nhất " + rule.minItems + " mục",
     );
     value.forEach((item, i) =>
@@ -122,6 +122,7 @@ async function loadCatalog() {
           level: doc.level || doc.source.pages,
           source: doc.source,
           name: doc.name,
+          dialogues: doc.dialogues,
           words: rows,
           exercises,
         };

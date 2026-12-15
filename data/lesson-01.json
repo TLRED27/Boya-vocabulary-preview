@@ -278,11 +278,6 @@
           "cn": "也",
           "pinyin": "yě",
           "vi": "cũng"
-        },
-        {
-          "cn": "不仅如此",
-          "pinyin": "bùjǐn rúcǐ",
-          "vi": "không chỉ có vậy"
         }
       ],
       "comparisons": [
@@ -2670,17 +2665,7 @@
           "pinyin": "shēntǐ hěn hǎo",
           "vi": "sức khỏe rất tốt"
         }
-      ],
-      "speaking": {
-        "prompt": "Bạn bè cho rằng ăn chay hằng ngày dễ làm người ta yếu đi. Hãy kể về một người đàn ông ngày nào cũng ăn chay mà sức khỏe vẫn rất tốt.",
-        "alternatives": [
-          {
-            "cn": "虽然他每天吃素，但是身体很好。",
-            "pinyin": "Suīrán tā měitiān chī sù, dànshì shēntǐ hěn hǎo.",
-            "vi": "Tuy anh ấy ăn chay mỗi ngày nhưng sức khỏe rất tốt."
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "boya-01-q005",
@@ -2718,10 +2703,730 @@
           "pinyin": "Zuótiān wǒ gěi bàba māma fā le yìxiē wǒ gāng pāi de zhàopiàn.",
           "vi": "Hôm qua tôi đã gửi cho bố mẹ một ít ảnh tôi vừa chụp."
         }
-      ],
-      "speaking": {
-        "prompt": "Bạn đang kể chuyện gia đình. Hãy nói rằng hôm qua bạn đã gửi cho bố mẹ một số bức ảnh mình vừa chụp."
-      }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "boya-01-chat01",
+      "title": "Một bữa tối bất ngờ",
+      "context": "Ryan và Lucia bí mật chuẩn bị bữa tối kỷ niệm ngày cưới cho bố mẹ Lucia.",
+      "turns": [
+        {
+          "ryan": {
+            "id": "boya-01-chat01-01r",
+            "line": {
+              "cn": "周六晚上你有安排吗？",
+              "pinyin": "zhōu liù wǎn shang nǐ yǒu ān pái ma?",
+              "vi": "Tối thứ Bảy cậu có kế hoạch gì chưa?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-01l",
+            "prompt": "Cậu đoán xem, thứ Bảy là kỷ niệm 30 năm ngày cưới bố mẹ mình đấy!",
+            "answer": {
+              "cn": "你猜猜，周六是我爸妈结婚三十周年纪念日！",
+              "pinyin": "nǐ cāi cai, zhōu liù shì wǒ bà mā jié hūn sān shí zhōu nián jì niàn rì!",
+              "vi": "Cậu đoán xem, thứ Bảy là kỷ niệm 30 năm ngày cưới bố mẹ mình đấy!"
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w022",
+              "boya-01-w011"
+            ],
+            "hints": [
+              {
+                "cn": "猜",
+                "pinyin": "cāi",
+                "vi": "đoán"
+              },
+              {
+                "cn": "结婚",
+                "pinyin": "jié hūn",
+                "vi": "kết hôn, cưới"
+              }
+            ],
+            "explanation": "Lặp động từ đoán để mời bạn tham gia câu chuyện. Đặt số năm trước từ chỉ lễ kỷ niệm."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-02r",
+            "line": {
+              "cn": "这么重要的日子，你想怎么过？",
+              "pinyin": "zhè me zhòng yào de rì zi, nǐ xiǎng zěn me guò?",
+              "vi": "Ngày quan trọng thế, cậu muốn tổ chức thế nào?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-02l",
+            "prompt": "Mình muốn mời bố mẹ đến trung tâm thương mại mới ăn tối.",
+            "answer": {
+              "cn": "我想请他们去新商场吃晚饭。",
+              "pinyin": "wǒ xiǎng qǐng tā men qù xīn shāng chǎng chī wǎn fàn.",
+              "vi": "Mình muốn mời bố mẹ đến trung tâm thương mại mới ăn tối."
+            },
+            "alternatives": [
+              {
+                "cn": "我想带他们去新商场吃晚饭。",
+                "pinyin": "wǒ xiǎng dài tā men qù xīn shāng chǎng chī wǎn fàn.",
+                "vi": "Mình muốn mời bố mẹ đến trung tâm thương mại mới ăn tối."
+              }
+            ],
+            "related": [
+              "boya-01-w001"
+            ],
+            "hints": [
+              {
+                "cn": "商场",
+                "pinyin": "shāngchǎng",
+                "vi": "trung tâm thương mại, cửa hàng bách hóa"
+              }
+            ],
+            "explanation": "Sau động từ mời là người được mời, rồi đến địa điểm và hoạt động."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-03r",
+            "line": {
+              "cn": "那儿有家烤鸭店，怎么样？",
+              "pinyin": "nàr yǒu jiā kǎo yā diàn, zěn me yàng?",
+              "vi": "Ở đó có quán vịt quay, thấy sao?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-03l",
+            "prompt": "Cậu còn nhớ không? Mẹ mình ăn chay được hai năm rồi.",
+            "answer": {
+              "cn": "你还记得吗？我妈已经吃素两年了。",
+              "pinyin": "nǐ hái jì de ma? wǒ mā yǐ jīng chī sù liǎng nián le.",
+              "vi": "Cậu còn nhớ không? Mẹ mình ăn chay được hai năm rồi."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w023",
+              "boya-01-w002"
+            ],
+            "hints": [
+              {
+                "cn": "记得",
+                "pinyin": "jìde",
+                "vi": "nhớ (còn nhớ)"
+              },
+              {
+                "cn": "吃素",
+                "pinyin": "chī sù",
+                "vi": "ăn chay"
+              }
+            ],
+            "explanation": "Thời lượng theo sau hoạt động. Trợ từ cuối câu cho biết thói quen vẫn tiếp diễn."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-04r",
+            "line": {
+              "cn": "对了！叔叔最近身体怎么样？",
+              "pinyin": "duì le! shū shu zuì jìn shēn tǐ zěn me yàng?",
+              "vi": "À đúng rồi! Dạo này sức khỏe bác trai thế nào?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-04l",
+            "prompt": "Sau khi ốm bố mình gầy đi khá nhiều, vẫn chưa hồi phục hoàn toàn.",
+            "answer": {
+              "cn": "他病后瘦了不少，还没完全恢复。",
+              "pinyin": "tā bìng hòu shòu le bù shǎo, hái méi wán quán huī fù.",
+              "vi": "Sau khi ốm bố mình gầy đi khá nhiều, vẫn chưa hồi phục hoàn toàn."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w026",
+              "boya-01-w009"
+            ],
+            "hints": [
+              {
+                "cn": "瘦",
+                "pinyin": "shòu",
+                "vi": "gầy, ốm"
+              },
+              {
+                "cn": "恢复",
+                "pinyin": "huīfù",
+                "vi": "hồi phục, khôi phục"
+              }
+            ],
+            "explanation": "Nêu sự thay đổi về vóc dáng trước rồi nói tình trạng hồi phục hiện tại."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-05r",
+            "line": {
+              "cn": "医生说吃饭要注意什么？",
+              "pinyin": "yī shēng shuō chī fàn yào zhù yì shén me?",
+              "vi": "Bác sĩ dặn ăn uống cần chú ý gì?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-05l",
+            "prompt": "Huyết áp của bố hơi cao, phải cho ít muối vào thức ăn.",
+            "answer": {
+              "cn": "他的血压有点儿高，菜里得少放盐。",
+              "pinyin": "tā de xuè yā yǒu diǎnr gāo, cài lǐ děi shǎo fàng yán.",
+              "vi": "Huyết áp của bố hơi cao, phải cho ít muối vào thức ăn."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w010"
+            ],
+            "hints": [
+              {
+                "cn": "血压",
+                "pinyin": "xuèyā",
+                "vi": "huyết áp"
+              }
+            ],
+            "explanation": "Dùng cách nói hơi cao để giảm nhẹ mức độ. Đặt từ chỉ lượng ít trước động từ cho vào."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-06r",
+            "line": {
+              "cn": "要不咱们在家做吧？",
+              "pinyin": "yào bù zán men zài jiā zuò ba?",
+              "vi": "Hay mình nấu ở nhà đi?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-06l",
+            "prompt": "Hay đấy, mình đang lo đồ ăn ngoài hàng mặn quá.",
+            "answer": {
+              "cn": "好啊，我正担心外面的菜太咸呢。",
+              "pinyin": "hǎo a, wǒ zhèng dān xīn wài miàn de cài tài xián ne.",
+              "vi": "Hay đấy, mình đang lo đồ ăn ngoài hàng mặn quá."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w017"
+            ],
+            "hints": [
+              {
+                "cn": "担心",
+                "pinyin": "dān xīn",
+                "vi": "lo lắng"
+              }
+            ],
+            "explanation": "Cặp phó từ và trợ từ chỉ sự tiếp diễn giúp lời đồng tình nghe tự nhiên."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-07r",
+            "line": {
+              "cn": "你打算做几道菜？",
+              "pinyin": "nǐ dǎ suàn zuò jǐ dào cài?",
+              "vi": "Cậu định làm mấy món?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-07l",
+            "prompt": "Mình định làm ba món chay rồi nấu thêm canh.",
+            "answer": {
+              "cn": "我打算做三道素菜，再煮个汤。",
+              "pinyin": "wǒ dǎ suàn zuò sān dào sù cài, zài zhǔ gè tāng.",
+              "vi": "Mình định làm ba món chay rồi nấu thêm canh."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w004"
+            ],
+            "hints": [
+              {
+                "cn": "素菜",
+                "pinyin": "sùcài",
+                "vi": "món chay, món rau"
+              }
+            ],
+            "explanation": "Dùng lượng từ dành cho món ăn sau số ba, rồi thêm một hành động nữa."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-08r",
+            "line": {
+              "cn": "阿姨最爱吃哪一道？",
+              "pinyin": "ā yí zuì ài chī nǎ yí dào?",
+              "vi": "Bác gái thích món nào nhất?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-08l",
+            "prompt": "Mẹ thích cà tím nhất, mình vừa học được một cách chế biến mới.",
+            "answer": {
+              "cn": "她最爱吃茄子，我刚学了一种新做法。",
+              "pinyin": "tā zuì ài chī qié zi, wǒ gāng xué le yì zhǒng xīn zuò fǎ.",
+              "vi": "Mẹ thích cà tím nhất, mình vừa học được một cách chế biến mới."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w006",
+              "boya-01-w005"
+            ],
+            "hints": [
+              {
+                "cn": "茄子",
+                "pinyin": "qiézi",
+                "vi": "cà tím"
+              },
+              {
+                "cn": "做法",
+                "pinyin": "zuòfǎ",
+                "vi": "cách làm, cách chế biến"
+              }
+            ],
+            "explanation": "Dùng từ chỉ loại để đếm các cách chế biến, đặt tính từ mới trước danh từ."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-09r",
+            "line": {
+              "cn": "你跟谁学的？",
+              "pinyin": "nǐ gēn shuí xué de?",
+              "vi": "Cậu học của ai vậy?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-09l",
+            "prompt": "Chủ quán tầng dưới dạy mình. Chú ấy không chỉ nấu giỏi mà còn biết cách dạy người khác.",
+            "answer": {
+              "cn": "楼下饭馆的老板教我的，他不仅会做菜，还会教人。",
+              "pinyin": "lóu xià fàn guǎn de lǎo bǎn jiāo wǒ de, tā bù jǐn huì zuò cài, hái huì jiāo rén.",
+              "vi": "Chủ quán tầng dưới dạy mình. Chú ấy không chỉ nấu giỏi mà còn biết cách dạy người khác."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w012",
+              "boya-01-w003"
+            ],
+            "hints": [
+              {
+                "cn": "老板",
+                "pinyin": "lǎobǎn",
+                "vi": "ông chủ, sếp"
+              },
+              {
+                "cn": "不仅",
+                "pinyin": "bùjǐn",
+                "vi": "không những, không chỉ"
+              }
+            ],
+            "explanation": "Khi hai tài năng cùng thuộc một người, nêu chủ thể trước cặp liên từ tăng tiến."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-10r",
+            "line": {
+              "cn": "你试过那个做法了吗？",
+              "pinyin": "nǐ shì guò nà ge zuò fǎ le ma?",
+              "vi": "Cậu đã thử cách làm đó chưa?"
+            },
+            "related": [
+              "boya-01-w005"
+            ]
+          },
+          "lucia": {
+            "id": "boya-01-chat01-10l",
+            "prompt": "Mình làm liền ba lần, đến lần thứ ba mới thành công.",
+            "answer": {
+              "cn": "我一连做了三次，第三次才成功。",
+              "pinyin": "wǒ yì lián zuò le sān cì, dì sān cì cái chéng gōng.",
+              "vi": "Mình làm liền ba lần, đến lần thứ ba mới thành công."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w007"
+            ],
+            "hints": [
+              {
+                "cn": "一连",
+                "pinyin": "yīlián",
+                "vi": "liền một mạch, liên tục"
+              }
+            ],
+            "explanation": "Đặt từ chỉ sự liên tiếp trước động từ. Nhấn mạnh phải đến lần thứ ba mới đạt kết quả."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-11r",
+            "line": {
+              "cn": "我能帮上什么忙？",
+              "pinyin": "wǒ néng bāng shàng shén me máng?",
+              "vi": "Mình giúp gì được không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-11l",
+            "prompt": "Thứ Sáu cậu có rảnh đi mua thức ăn cùng mình không?",
+            "answer": {
+              "cn": "你周五有空儿陪我去买菜吗？",
+              "pinyin": "nǐ zhōu wǔ yǒu kòngr péi wǒ qù mǎi cài ma?",
+              "vi": "Thứ Sáu cậu có rảnh đi mua thức ăn cùng mình không?"
+            },
+            "alternatives": [
+              {
+                "cn": "周五你有空儿陪我去买菜吗？",
+                "pinyin": "zhōu wǔ nǐ yǒu kòngr péi wǒ qù mǎi cài ma?",
+                "vi": "Thứ Sáu cậu có rảnh đi mua thức ăn cùng mình không?"
+              }
+            ],
+            "related": [
+              "boya-01-w008"
+            ],
+            "hints": [
+              {
+                "cn": "空儿",
+                "pinyin": "kòngr",
+                "vi": "thời gian rảnh rỗi"
+              }
+            ],
+            "explanation": "Hỏi về thời gian rảnh trước khi đề nghị bạn đi cùng."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-12r",
+            "line": {
+              "cn": "下午可以。你弟弟也来吗？",
+              "pinyin": "xià wǔ kě yǐ. nǐ dì di yě lái ma?",
+              "vi": "Chiều thì được. Em trai cậu cũng đến chứ?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-12l",
+            "prompt": "Em mình mới tốt nghiệp, đang làm ở một công ty quảng cáo.",
+            "answer": {
+              "cn": "他刚毕业，在一家广告公司上班。",
+              "pinyin": "tā gāng bì yè, zài yì jiā guǎng gào gōng sī shàng bān.",
+              "vi": "Em mình mới tốt nghiệp, đang làm ở một công ty quảng cáo."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w024",
+              "boya-01-w015"
+            ],
+            "hints": [
+              {
+                "cn": "毕业",
+                "pinyin": "bì yè",
+                "vi": "tốt nghiệp"
+              },
+              {
+                "cn": "公司",
+                "pinyin": "gōngsī",
+                "vi": "công ty"
+              }
+            ],
+            "explanation": "Đặt nơi làm việc trước động từ đi làm. Dùng lượng từ dành cho doanh nghiệp."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-13r",
+            "line": {
+              "cn": "那就请他做张请柬吧！",
+              "pinyin": "nà jiù qǐng tā zuò zhāng qǐng jiǎn ba!",
+              "vi": "Vậy nhờ em ấy làm thiệp mời đi!"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-13l",
+            "prompt": "Mình đã nhờ em thiết kế một tấm áp phích dùng ảnh cả nhà rồi.",
+            "answer": {
+              "cn": "我已经请他设计了一张全家福海报。",
+              "pinyin": "wǒ yǐ jīng qǐng tā shè jì le yì zhāng quán jiā fú hǎi bào.",
+              "vi": "Mình đã nhờ em thiết kế một tấm áp phích dùng ảnh cả nhà rồi."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w025"
+            ],
+            "hints": [
+              {
+                "cn": "设计",
+                "pinyin": "shèjì",
+                "vi": "thiết kế"
+              }
+            ],
+            "explanation": "Nêu người được nhờ giữa hai động từ, rồi dùng lượng từ cho vật phẳng."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-14r",
+            "line": {
+              "cn": "你们俩这回意见一致吗？",
+              "pinyin": "nǐ men liǎ zhè huí yì jiàn yí zhì ma?",
+              "vi": "Lần này hai chị em thống nhất ý kiến chứ?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-14l",
+            "prompt": "Hôm qua hai chị em cãi nhau vì chuyện chọn tấm ảnh nào.",
+            "answer": {
+              "cn": "昨天我们为选哪张照片吵架了。",
+              "pinyin": "zuó tiān wǒ men wèi xuǎn nǎ zhāng zhào piān chǎo jià le.",
+              "vi": "Hôm qua hai chị em cãi nhau vì chuyện chọn tấm ảnh nào."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w013"
+            ],
+            "hints": [
+              {
+                "cn": "吵架",
+                "pinyin": "chǎo jià",
+                "vi": "cãi nhau"
+              }
+            ],
+            "explanation": "Đưa nguyên nhân tranh cãi lên trước động từ chỉ hành động của cả hai."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-15r",
+            "line": {
+              "cn": "他现在还不理你吗？",
+              "pinyin": "tā xiàn zài hái bù lǐ nǐ ma?",
+              "vi": "Bây giờ em ấy vẫn không nói chuyện với cậu à?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-15l",
+            "prompt": "Em hết giận từ lâu rồi, vừa nãy còn gửi mình hai bức ảnh.",
+            "answer": {
+              "cn": "他早就不生气了，刚才还给我发了两张照片。",
+              "pinyin": "tā zǎo jiù bù shēng qì le, gāng cái hái gěi wǒ fā le liǎng zhāng zhào piān.",
+              "vi": "Em hết giận từ lâu rồi, vừa nãy còn gửi mình hai bức ảnh."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w014",
+              "boya-01-w020"
+            ],
+            "hints": [
+              {
+                "cn": "生气",
+                "pinyin": "shēng qì",
+                "vi": "tức giận, giận dỗi"
+              },
+              {
+                "cn": "发",
+                "pinyin": "fā",
+                "vi": "gửi (thư, tin nhắn, ảnh)"
+              }
+            ],
+            "explanation": "Nhấn mạnh sự thay đổi đã xảy ra từ lâu rồi nêu bằng chứng mới nhất."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-16r",
+            "line": {
+              "cn": "你选好了吗？",
+              "pinyin": "nǐ xuǎn hǎo le ma?",
+              "vi": "Cậu chọn xong chưa?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-16l",
+            "prompt": "Mình phải xem trên máy tính trước rồi mới trả lời em ấy.",
+            "answer": {
+              "cn": "我得先用电脑看看，再回复他。",
+              "pinyin": "wǒ děi xiān yòng diàn nǎo kàn kan, zài huí fù tā.",
+              "vi": "Mình phải xem trên máy tính trước rồi mới trả lời em ấy."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w018",
+              "boya-01-w019"
+            ],
+            "hints": [
+              {
+                "cn": "电脑",
+                "pinyin": "diànnǎo",
+                "vi": "máy vi tính"
+              },
+              {
+                "cn": "回复",
+                "pinyin": "huífù",
+                "vi": "trả lời, hồi âm (thư, tin nhắn, đơn)"
+              }
+            ],
+            "explanation": "Nêu công cụ trước hành động xem. Cặp từ trước và sau sắp xếp hai việc theo thứ tự."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-17r",
+            "line": {
+              "cn": "海报只印一张就够了吗？",
+              "pinyin": "hǎi bào zhǐ yìn yì zhāng jiù gòu le ma?",
+              "vi": "Chỉ in một tấm áp phích có đủ không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-17l",
+            "prompt": "Mình in thêm hai bản nhỏ tặng ông bà nội nhé.",
+            "answer": {
+              "cn": "咱们再印两份小的，送给爷爷奶奶。",
+              "pinyin": "zán men zài yìn liǎng fèn xiǎo de, sòng gěi yé ye nǎi nai.",
+              "vi": "Mình in thêm hai bản nhỏ tặng ông bà nội nhé."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w016"
+            ],
+            "hints": [
+              {
+                "cn": "份",
+                "pinyin": "fèn",
+                "vi": "phần, bản, suất (dùng cho công việc, quà, báo)"
+              }
+            ],
+            "explanation": "Sau số lượng bản in có thể lược danh từ đã biết, chỉ giữ phần miêu tả kích thước."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-18r",
+            "line": {
+              "cn": "这么多人，厨房里坐得下吗？",
+              "pinyin": "zhè me duō rén, chú fáng lǐ zuò de xià ma?",
+              "vi": "Đông thế, nhà bếp đủ chỗ ngồi không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-18l",
+            "prompt": "Phòng khách chắc chắn đủ chỗ, mình sẽ chuyển bàn lớn ra đó.",
+            "answer": {
+              "cn": "客厅肯定坐得下，我把大桌子搬过去。",
+              "pinyin": "kè tīng kěn dìng zuò de xià, wǒ bǎ dà zhuō zi bān guò qù.",
+              "vi": "Phòng khách chắc chắn đủ chỗ, mình sẽ chuyển bàn lớn ra đó."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w021"
+            ],
+            "hints": [
+              {
+                "cn": "肯定",
+                "pinyin": "kěndìng",
+                "vi": "chắc chắn, khẳng định"
+              }
+            ],
+            "explanation": "Bổ ngữ khả năng sau động từ ngồi cho biết không gian có đủ sức chứa hay không."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-19r",
+            "line": {
+              "cn": "那我带花来，几点到？",
+              "pinyin": "nà wǒ dài huā lái, jǐ diǎn dào?",
+              "vi": "Vậy mình mang hoa đến, mấy giờ tới nhỉ?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-19l",
+            "prompt": "Nhớ đến trước năm giờ, đừng để bố mẹ mình thấy hoa.",
+            "answer": {
+              "cn": "记得五点以前到，别让他们看见花。",
+              "pinyin": "jì de wǔ diǎn yǐ qián dào, bié ràng tā men kàn jiàn huā.",
+              "vi": "Nhớ đến trước năm giờ, đừng để bố mẹ mình thấy hoa."
+            },
+            "alternatives": [
+              {
+                "cn": "五点以前记得来，别让他们看见花。",
+                "pinyin": "wǔ diǎn yǐ qián jì de lái, bié ràng tā men kàn jiàn huā.",
+                "vi": "Nhớ đến trước năm giờ, đừng để bố mẹ mình thấy hoa."
+              }
+            ],
+            "related": [
+              "boya-01-w023"
+            ],
+            "hints": [
+              {
+                "cn": "记得",
+                "pinyin": "jìde",
+                "vi": "nhớ (còn nhớ)"
+              }
+            ],
+            "explanation": "Dùng lời nhắc nhẹ trước mốc giờ rồi thêm điều cần giữ bí mật."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-01-chat01-20r",
+            "line": {
+              "cn": "好，周五下午咱们在哪儿见？",
+              "pinyin": "hǎo, zhōu wǔ xià wǔ zán men zài nǎr jiàn?",
+              "vi": "Được, chiều thứ Sáu mình gặp nhau ở đâu?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-01-chat01-20l",
+            "prompt": "Gặp ở cửa nam trung tâm thương mại nhé! Lát nữa mình gửi địa chỉ cho cậu.",
+            "answer": {
+              "cn": "商场南门见！我一会儿把地址发给你。",
+              "pinyin": "shāng chǎng nán mén jiàn! wǒ yí huìr bǎ dì zhǐ fā gěi nǐ.",
+              "vi": "Gặp ở cửa nam trung tâm thương mại nhé! Lát nữa mình gửi địa chỉ cho cậu."
+            },
+            "alternatives": [],
+            "related": [
+              "boya-01-w001",
+              "boya-01-w020"
+            ],
+            "hints": [
+              {
+                "cn": "商场",
+                "pinyin": "shāngchǎng",
+                "vi": "trung tâm thương mại, cửa hàng bách hóa"
+              },
+              {
+                "cn": "发",
+                "pinyin": "fā",
+                "vi": "gửi (thư, tin nhắn, ảnh)"
+              }
+            ],
+            "explanation": "Có thể lược chủ ngữ khi hẹn chỗ gặp. Đưa địa chỉ lên trước cụm động từ gửi cho."
+          }
+        }
+      ]
     }
   ]
 }

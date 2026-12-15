@@ -596,103 +596,160 @@ main {
   font-size: 1rem;
 }
 
-.oral {
-  overflow-wrap: anywhere;
+#dialogue {
   line-height: 1.55;
+  overflow-wrap: anywhere;
+  font-size: 0.94rem;
 }
-.oralSettings,
-.oralActions,
-.oral form {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
-  align-items: end;
+#dialogue [hidden] {
+  display: none !important;
 }
-.oral label {
-  max-width: 100%;
-}
-.oralSettings label {
-  display: grid;
-  gap: 0.2rem;
-  font-size: 0.875rem;
-}
-.oral button,
-.oral select,
-.oral form input {
+#dialogue button,
+#dialogue select,
+#dialogue form input {
+  color: inherit;
   max-width: 100%;
   min-height: 44px;
-  border: 1px solid #8493a6;
+  padding: 0.46rem 0.75rem;
+  border: 1px solid #8295a9;
   border-radius: 0.85rem;
-  padding: 0.55rem 0.8rem;
-  color: inherit;
   background: transparent;
   font-weight: 600;
 }
-.oral select option {
+#dialogue button:disabled {
+  opacity: 0.53;
+  cursor: not-allowed;
+}
+#dialogue select option {
   background: white;
-  color: #172033;
+  color: #18212c;
 }
-.oral button:hover {
-  background: #94a3b825;
+#dialogue p,
+#dialogue h3,
+#dialogue details {
+  margin: 0.5rem 0;
 }
-.oral button:disabled {
-  opacity: 0.6;
-}
-.oral h3 {
-  font-size: 1.2rem;
+#dialogue h3,
+#storyList {
+  font-size: 1.08rem;
   font-weight: 650;
-  margin: 1rem 0;
 }
-.oral progress,
-.oral audio {
+#dialogue progress,
+#storyList,
+#chatMic,
+#chatNext {
   width: 100%;
-  max-width: 100%;
-  accent-color: #dc2626;
+  accent-color: #d62832;
 }
-.oral progress {
+#dialogue progress {
   height: 0.5rem;
+  display: block;
+  margin: 0.5rem 0;
 }
-.oralMeta,
-.oral p,
-.oral summary,
-.oralActions,
-.oral ul {
-  margin: 0.85rem 0;
+.chatLine,
+#dialogue form {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  align-items: center;
 }
-.oral summary {
+#dialogue label {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 40px;
+}
+#dialogue input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+#dialogue fieldset {
+  font-size: 0.855rem;
+  margin: 0.6rem 0;
+  border-top: 1px solid #8493a650;
+  min-width: 0;
+}
+#dialogue legend {
+  font-weight: bold;
+  padding-right: 0.6rem;
+}
+#dialogue summary {
   cursor: pointer;
-  padding: 0.55rem 0;
+  font-weight: 600;
 }
-#oralMic,
-#oralNext {
+#chatLog {
+  max-height: min(48vh, 30rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding-right: 0.25rem;
+}
+#dialogue article {
+  width: fit-content;
+  max-width: 94%;
+  padding: 0.85rem 1rem;
+  margin: 0.65rem 0;
+  border-radius: 1.2rem;
+  border: 1px solid #8898ab42;
+}
+#dialogue .ryan {
+  background: #edf3fb;
+  border-top-left-radius: 0.15rem;
+}
+#dialogue .lucia {
+  margin-left: auto;
+  background: #dbf5ec;
+  border-top-right-radius: 0.15rem;
+}
+.dark #dialogue .ryan {
+  background: #263750;
+}
+.dark #dialogue .lucia {
+  background: #123f39;
+}
+#dialogue .person {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-right: 0.5rem;
+}
+#dialogue .person span {
+  background: #ffffffad;
+  border-radius: 50%;
+  font-size: 1.35rem;
+  padding: 0.18rem;
+}
+#dialogue [data-support="cn"],
+#chatFeedback strong {
+  font-size: 1.22rem;
+}
+#dialogue [data-support="pinyin"] {
+  color: #ae1823;
+}
+.dark #dialogue [data-support="pinyin"] {
+  color: #ffb1ae;
+}
+#chatMic,
+#chatNext {
+  background: #bf202d !important;
+  color: white !important;
+  min-height: 54px !important;
+  margin: 0.45rem 0;
+}
+#dialogue[data-phase="listening"] #chatMic {
+  background: #086650 !important;
+}
+#dialogue small {
   display: block;
-  background: #c12128;
-  color: white;
-  border: none;
+  margin: 0.5rem 0;
 }
-#oralMic {
-  margin: 1rem auto 0.4rem;
-  border-radius: 2rem;
-  min-height: 64px;
-  min-width: min(100%, 220px);
-  font-size: 1.15rem;
-}
-#oralState,
-.oral small {
-  display: block;
-  text-align: center;
-}
-#oralNext {
-  width: 100%;
-  margin-top: 1rem;
-}
-#oralFeedback:not(:empty),
-#oralModel {
-  padding: 0.9rem;
-  background: #8493a619;
+#chatAnswer,
+#chatFeedback:not(:empty) {
+  padding: 0.8rem;
   border-radius: 1rem;
-  margin-top: 0.75rem;
+  margin: 0.6rem 0;
+  background: #8093ac20;
 }
-#oralFeedback strong {
-  font-size: 1.15rem;
+#chatRound {
+  scroll-margin-top: 9rem;
 }

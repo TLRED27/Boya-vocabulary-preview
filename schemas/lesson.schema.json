@@ -69,6 +69,13 @@
         ]
       },
       "description": "Câu biên soạn sẵn thuộc 11 dạng. Ứng dụng còn có thể tự tạo câu từ dữ liệu từ vựng."
+    },
+    "dialogues": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "$ref": "#/$defs/dialogue"
+      }
     }
   },
   "required": [
@@ -452,7 +459,7 @@
             "prompt"
           ],
           "additionalProperties": false,
-          "description": "Tình huống tiếng Việt cho Dạng 5 trên câu translation. Các phương án bổ sung chỉ dùng khi nói."
+          "description": "Chỉ để đọc và sao lưu bài cũ của Preview. Dạng 5 dùng dialogues."
         }
       },
       "required": [
@@ -572,6 +579,126 @@
         "answer",
         "explanation",
         "parts"
+      ],
+      "additionalProperties": false
+    },
+    "exchange": {
+      "type": "object",
+      "properties": {
+        "ryan": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+            },
+            "line": {
+              "$ref": "#/$defs/triple"
+            },
+            "related": {
+              "type": "array",
+              "minItems": 0,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+              }
+            }
+          },
+          "required": [
+            "id",
+            "line",
+            "related"
+          ],
+          "additionalProperties": false
+        },
+        "lucia": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+            },
+            "prompt": {
+              "type": "string",
+              "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+            },
+            "answer": {
+              "$ref": "#/$defs/triple"
+            },
+            "alternatives": {
+              "type": "array",
+              "minItems": 0,
+              "items": {
+                "$ref": "#/$defs/triple"
+              }
+            },
+            "related": {
+              "type": "array",
+              "minItems": 0,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+              }
+            },
+            "hints": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/triple"
+              }
+            },
+            "explanation": {
+              "type": "string",
+              "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+            }
+          },
+          "required": [
+            "id",
+            "prompt",
+            "answer",
+            "alternatives",
+            "related",
+            "hints",
+            "explanation"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "ryan",
+        "lucia"
+      ],
+      "additionalProperties": false
+    },
+    "dialogue": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+        },
+        "title": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "context": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "turns": {
+          "type": "array",
+          "minItems": 20,
+          "items": {
+            "$ref": "#/$defs/exchange"
+          },
+          "maxItems": 20
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "context",
+        "turns"
       ],
       "additionalProperties": false
     }
