@@ -30,6 +30,7 @@ function voiceInfo() {
   ].join("\n");
 }
 function voiceMessage(text) {
+  $("voiceMatch").hidden = true;
   $("pronResult").classList.remove("hidden");
   $("pronResult").textContent = text;
   voiceInfo();
@@ -112,8 +113,10 @@ function deadline(s, ms, fn = () => voiceFailure(s, "timeout")) {
 }
 function voiceFailure(s, code) {
   if (voiceSession !== s) return;
-  if (s.kind === "recognize") recognitionState = "lỗi " + code;
-  else micState = "lỗi " + code;
+  if (s.kind === "recognize") {
+    finishRecognition(s, code);
+    return;
+  } else micState = "lỗi " + code;
   endVoice(
     s,
     (voiceErrors[code] || "Nhận diện hoặc thu âm thất bại. Vui lòng thử lại.") +
@@ -139,9 +142,60 @@ function voiceNorm(text) {
     (c) => variants[c] || c,
   ).join("");
 }
+// Normalized Levenshtein similarity, as in 5fe09a1, using one DP row.
+function textMatch(target, transcript) {
+  const a = Array.from(voiceNorm(target)),
+    b = Array.from(voiceNorm(transcript));
+  if (!a.length || !b.length) return null;
+  const row = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    let diagonal = row[0];
+    row[0] = i;
+    for (let j = 1; j <= b.length; j++) {
+      const previous = row[j];
+      row[j] = Math.min(
+        previous + 1,
+        row[j - 1] + 1,
+        diagonal + Number(a[i - 1] !== b[j - 1]),
+      );
+      diagonal = previous;
+    }
+  }
+  return row[b.length] === 0
+    ? 100
+    : Math.min(
+        99,
+        Math.round(100 * (1 - row[b.length] / Math.max(a.length, b.length))),
+      );
+}
+function displayMatch(s) {
+  const groups = s.partial || s.final;
+  const raw = groups.map((g) => g[0]).join("");
+  const target = pronTxt(),
+    percent = textMatch(target, raw);
+  if (percent === null) return;
+  const panel = $("voiceMatch");
+  panel.hidden = false;
+  const ring = $("matchRing");
+  ring.style.setProperty("--amount", percent + "%");
+  ring.setAttribute("aria-valuenow", percent);
+  $("matchPercent").textContent = percent + "%";
+  $("matchLabel").textContent = s.partial ? "Kết quả tạm" : "Khớp văn bản";
+  panel.dataset.level =
+    percent === 100 ? "good" : percent >= 50 ? "near" : "low";
+  const py = $("pronPinyin").textContent;
+  const label = (v, p) => (p ? v + " (" + p + ")" : v);
+  $("matchTarget").textContent = label(target, py);
+  $("matchHeard").textContent = label(raw, percent === 100 ? py : "");
+  $("matchNote").textContent = voiceFeedback(target, groups);
+  $("matchOther").textContent = groups.some((g) => g.length > 1)
+    ? "Các phương án do trình duyệt trả về · " +
+      groups.map((g) => g.join(" / ")).join(" · ")
+    : "";
+}
 function voiceFeedback(target, groups) {
   const goal = voiceNorm(target);
-  const heard = groups.map((group) => group.join(" / ")).join(" · ");
+
   // Track prefix offsets across successive segments, including alternatives.
   let offsets = new Set([0]);
   for (const group of groups) {
@@ -159,8 +213,10 @@ function voiceFeedback(target, groups) {
     ? first === goal
       ? "Văn bản khớp. Chưa đánh giá thanh điệu."
       : "Có phương án khớp. Hãy nghe lại để đối chiếu."
-    : "Chưa khớp văn bản. Có thể là từ đồng âm. Hãy thử câu ví dụ.";
-  return "Máy nghe được · " + heard + "\n" + note;
+    : goal.length > 1
+      ? "Văn bản chưa khớp. Đối chiếu từng chữ rồi nghe mẫu và thử lại."
+      : "Chưa khớp văn bản. Có thể là từ đồng âm. Hãy nghe mẫu và thử lại.";
+  return note;
 }
 function pronRecord() {
   if (voiceSession) {
@@ -172,7 +228,7 @@ function pronRecord() {
     if (s.stopping) return;
     s.stopping = true;
     voiceMessage("Đang xử lý kết quả…");
-    deadline(s, 4000, () => finishRecognition(s));
+    deadline(s, 8000, () => finishRecognition(s));
     try {
       s.rec.stop();
     } catch {
@@ -203,41 +259,57 @@ function pronRecord() {
       if (!s.stopping) voiceMessage("Micro đã sẵn sàng. Mời bạn phát âm.");
     });
     rec.onaudiostart = active(() => {
+      s.audio = true;
       micState = "đã mở kênh âm thanh";
       if (!s.stopping) {
         deadline(s, 25000);
         voiceMessage("Đang lắng nghe, mời bạn phát âm.");
       }
     });
+    rec.onsoundstart = active(() => {
+      s.sound = true;
+      micState = "đã phát hiện âm thanh";
+      voiceInfo();
+    });
     rec.onspeechstart = active(() => {
+      s.speech = true;
       micState = "đã nhận được giọng nói";
       voiceMessage("Đã nhận được giọng nói.");
     });
     rec.onspeechend = active(() => {
-      if (!s.final) voiceMessage("Đang xử lý kết quả…");
+      if (!s.final) {
+        voiceMessage(
+          "Đang xử lý kết quả…" +
+            (s.partial ? " " + s.partial.map((g) => g[0]).join("") : ""),
+        );
+        if (!s.stopping) deadline(s, 12000);
+      }
     });
     rec.onresult = active((e) => {
-      const rows = Array.from(e.results);
-      const groups = rows.map((r) =>
-        Array.from(r, (a) => a.transcript?.trim()).filter(
-          (t) => t && voiceNorm(t),
+      s.received = true;
+      // Web Speech sends a snapshot. A blank interim tail must not discard a final word.
+      const rows = Array.from(e.results || [], (r) => ({
+        final: r.isFinal === true,
+        group: Array.from(r, (a) => a.transcript?.trim()).filter(
+          (t) => t && /[\p{L}\p{N}]/u.test(t),
         ),
-      );
-      if (!groups.length || groups.some((g) => !g.length)) return;
-      s.partial = groups.map((g) => g[0]).join("");
-      if (rows.some((r) => !r.isFinal)) {
+      })).filter((r) => r.group.length);
+      if (!rows.length) return;
+      const finals = rows.filter((r) => r.final).map((r) => r.group);
+      if (finals.length) s.final = finals;
+      if (rows.some((r) => !r.final)) {
+        s.partial = rows.map((r) => r.group);
         recognitionState = "có kết quả tạm";
-        voiceMessage("Tạm nghe được · " + s.partial);
+        voiceMessage("Tạm nghe được · " + s.partial.map((g) => g[0]).join(""));
         return;
       }
+      s.partial = null;
       recognitionState = "đã trả văn bản";
-      s.final = voiceFeedback(pronTxt(), groups);
-      voiceMessage(s.final);
-      deadline(s, 1800, () => finishRecognition(s));
+      voiceMessage("Đã có kết quả.");
+      displayMatch(s);
+      deadline(s, 4000, () => finishRecognition(s));
     });
-    rec.onerror = active((e) =>
-      s.final ? finishRecognition(s) : voiceFailure(s, e.error),
-    );
+    rec.onerror = active((e) => finishRecognition(s, e.error));
     rec.onend = active(() => {
       s.ended = true;
       finishRecognition(s);
@@ -247,16 +319,51 @@ function pronRecord() {
     voiceFailure(s, e.name);
   }
 }
-function finishRecognition(s) {
-  if (!s.final)
-    recognitionState = s.partial ? "chỉ có kết quả tạm" : "không có văn bản";
-  endVoice(
-    s,
-    s.final ||
-      (s.partial
-        ? "Chỉ nghe tạm · " + s.partial + ". Hãy thử lại."
-        : voiceErrors["no-speech"]),
-  );
+function finishRecognition(s, code) {
+  if (voiceSession !== s) return;
+  recognitionState =
+    (s.partial
+      ? "có kết quả tạm"
+      : s.final
+        ? "đã trả văn bản"
+        : s.received
+          ? "kết quả rỗng hoặc chỉ có dấu câu"
+          : "không trả văn bản") + (code ? " (" + code + ")" : "");
+  const reason = s.received
+    ? "Trình duyệt trả kết quả trống hoặc không có chữ hay số."
+    : s.speech || s.sound
+      ? "Đã phát hiện âm thanh nhưng dịch vụ không trả văn bản."
+      : s.audio
+        ? "Kênh micro đã mở nhưng dịch vụ không trả văn bản."
+        : "";
+  const error = code
+    ? (voiceErrors[code] || "Nhận diện thất bại, vui lòng thử lại.") +
+      " (" +
+      code +
+      ")"
+    : "";
+  if (s.final || s.partial) {
+    endVoice(
+      s,
+      [
+        s.partial
+          ? "Kết quả còn tạm thời. Tỷ lệ có thể thay đổi khi thử lại."
+          : "",
+        error,
+      ]
+        .filter(Boolean)
+        .join(" ") || "Đã nhận được văn bản.",
+    );
+    displayMatch(s);
+  } else
+    endVoice(
+      s,
+      [
+        reason,
+        error || voiceErrors["no-speech"],
+        "Từ ngắn có thể không được trình duyệt nhận ra.",
+      ].join(" "),
+    );
 }
 async function captureVoice(record) {
   if (voiceSession) {

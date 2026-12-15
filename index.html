@@ -125,6 +125,14 @@ header{top:env(safe-area-inset-top,0px)}
  <p id="pronText" class="cn text-3xl font-bold text-slate-900 leading-snug"></p><p id="pronPinyin" class="text-sm font-semibold text-brand-600 mt-1"></p><p id="pronMeaning" class="text-xs text-slate-500 mt-1"></p>
  <div class="flex justify-center gap-2 mt-5"><button onclick="pronListen()" class="px-4 py-2.5 bg-slate-100 hover:bg-slate-200 rounded-xl text-sm font-semibold">🔊 Nghe mẫu</button><button id="pronMic" onclick="pronRecord()" class="px-4 py-2.5 bg-brand-600 hover:bg-brand-700 text-white rounded-xl text-sm font-semibold">🎤 Bấm để nói</button></div>
  <p id="pronResult" role="status" aria-live="polite" class="hidden"></p>
+<section id="voiceMatch" hidden aria-live="polite">
+ <div>Tỷ lệ khớp nội dung nhận diện</div>
+ <div id="matchRing" role="progressbar" aria-label="Khớp nội dung" aria-valuemin="0" aria-valuemax="100"><strong id="matchPercent"></strong><small id="matchLabel"></small></div>
+ <div class="matchRow">Cần đọc <b id="matchTarget"></b></div>
+ <div class="matchRow">Nhận diện chính <b id="matchHeard"></b></div>
+ <p id="matchOther"></p><strong id="matchNote"></strong>
+ <small>So sánh văn bản chính, không chấm thanh điệu hay chất lượng phát âm.</small>
+</section>
 <div id="voiceTools">
 <button id="voiceCheck" onclick="captureVoice(false)">Kiểm tra micro</button>
 <button id="voiceRecord" onclick="captureVoice(true)">Ghi để nghe lại</button>
@@ -254,7 +262,7 @@ let pronWord=null,pronTarget='w';
 function openPron(b){pronWord=lessons.flatMap(l=>l.words).find(w=>stripW(w.word)===b);if(!pronWord)return;setPronTarget('w');const m=$('pronModal');m.classList.remove('hidden');m.classList.add('flex')}
 function closePron(){resetVoice();const m=$('pronModal');m.classList.add('hidden');m.classList.remove('flex')}
 function pronTxt(){return pronTarget==='w'?stripW(pronWord.word):pronWord.exampleCn}
-function setPronTarget(t){resetVoice();pronTarget=t;const on='flex-1 py-2 rounded-lg text-sm font-semibold bg-white text-brand-700 shadow-sm',off='flex-1 py-2 rounded-lg text-sm font-semibold text-slate-600';$('pronTabW').className=t==='w'?on:off;$('pronTabS').className=t==='s'?on:off;$('pronText').textContent=pronTxt();$('pronPinyin').textContent=t==='w'?pronWord.pinyin:(pronWord.examplePinyin||'');$('pronMeaning').textContent=t==='w'?pronWord.meaning:pronWord.exampleVi;$('pronResult').classList.add('hidden')}
+function setPronTarget(t){resetVoice();$("voiceMatch").hidden=true;pronTarget=t;const on='flex-1 py-2 rounded-lg text-sm font-semibold bg-white text-brand-700 shadow-sm',off='flex-1 py-2 rounded-lg text-sm font-semibold text-slate-600';$('pronTabW').className=t==='w'?on:off;$('pronTabS').className=t==='s'?on:off;$('pronText').textContent=pronTxt();$('pronPinyin').textContent=t==='w'?pronWord.pinyin:(pronWord.examplePinyin||'');$('pronMeaning').textContent=t==='w'?pronWord.meaning:pronWord.exampleVi;$('pronResult').classList.add('hidden')}
 function pronListen(){if(!voiceSession){$("voiceClip").pause();speakChinese(pronTxt())}}
 function cur(){const p=getAvailableExercises();return[p,p[currentQuestionIndex%p.length]]}
 const NEXT=`<button onclick="nextQuestion()" class="px-4 py-2.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold rounded-xl">Tiếp theo →</button>`;
@@ -290,10 +298,10 @@ function renderQuestion(){
 function checkMultipleChoice(sel){
  const[,q]=cur(),ch=q.options[sel],fb=$('feedbackBox');
  if(fb.textContent)return;
- q.options.forEach((o,i)=>{const b=$('optBtn_'+i);if(o.correct)b.className="w-full text-left p-4 rounded-2xl border-2 border-jade-600 bg-jade-50 flex items-center justify-between";else if(i===sel)b.className="w-full text-left p-4 rounded-2xl border-2 border-red-500 bg-red-50 flex items-center justify-between"});
- fb.classList.remove('hidden');
- if(ch.correct){fb.className="mt-5 p-4 rounded-2xl text-sm leading-relaxed bg-jade-50 border border-jade-200 text-jade-900";fb.innerHTML=`<strong>✅ Chính xác!</strong> ${ch.feedback}`}
- else{fb.className="mt-5 p-4 rounded-2xl text-sm leading-relaxed bg-red-50 border border-red-200 text-red-900";fb.innerHTML=`<strong>❌ Chưa chuẩn xác:</strong> ${ch.feedback}`}
+ q.options.forEach((o,i)=>{const b=$('optBtn_'+i);b.disabled=true;b.lastElementChild.textContent='';markChoice(b,o.correct,i===sel)});
+ const right=q.options.find(o=>o.correct);
+ fb.className="reviewAnswer";
+ fb.innerHTML=reviewHeading(ch.correct)+reviewLine("Bạn chọn",ch.text)+reviewLine("Đáp án đúng",right.text)+reviewLine("",ch.feedback||'');
  finishExercise(q,ch.correct,fb)
 }
 function addSentenceWord(w){if(!selectedSentenceWords.includes(w)){selectedSentenceWords.push(w);renderPracticeExercise()}}
@@ -303,6 +311,7 @@ function checkSentenceOrder(){
  const[,q]=cur(),fb=$('sentenceFeedback');fb.classList.remove('hidden');
  if(selectedSentenceWords.join('')===q.answer){fb.className="mb-4 p-4 rounded-2xl text-sm bg-jade-50 border border-jade-200 text-jade-900";fb.innerHTML=`<strong>🎉 Tuyệt vời!</strong> Câu hoàn chỉnh: <span class="cn font-bold">${q.answer}</span>`}
  else{fb.className="mb-4 p-4 rounded-2xl text-sm bg-amber-50 border border-amber-200 text-amber-900";fb.innerHTML=`<strong>💡 Gợi ý:</strong> Trật tự chưa khớp lắm. Đáp án chuẩn trong sách: <span class="cn font-bold">${q.answer}</span>`}
+ fb.innerHTML=reviewLine("Bạn xếp",selectedSentenceWords.join("")||"Chưa xếp từ")+fb.innerHTML+reviewLine("Đáp án", [q.answer,q.samplePinyin,q.translation].filter(Boolean).join(" · "));
  finishExercise(q,selectedSentenceWords.join('')===q.answer,fb)
 }
 const norm=s=>(s||'').trim().replace(/\s+/g,'').replace(/[。，！？；：、“”‘’,.!?;:'"]/g,'');
@@ -313,6 +322,7 @@ function checkTranslationAnswer(){
  const ok=(q.answers||[q.sampleCn]).some(a=>norm(a)===norm(raw));fb.classList.remove('hidden');
  if(ok){fb.className="mb-4 p-4 rounded-2xl text-sm bg-jade-50 border border-jade-200 text-jade-900";fb.innerHTML=transBox(q,'','🎉 Chính xác và tự nhiên!','text-jade-700')}
  else{fb.className="mb-4 p-4 rounded-2xl text-sm bg-amber-50 border border-amber-200 text-amber-900";fb.innerHTML=transBox(q,'','💡 Đối chiếu với câu chuẩn giáo trình:','text-amber-800')}
+ fb.innerHTML=reviewLine("Bạn nhập",raw)+fb.innerHTML+reviewLine("Nghĩa",q.vietnamese)+reviewLine("Cách dịch khác",(q.alternatives||[]).map(showTriple).join(" / "));
  finishExercise(q,ok,fb)
 }
 function revealSampleTranslation(){const[,q]=cur(),fb=$('translationFeedback');maskExercise(true);fb.dataset.scored='true';fb.classList.remove('hidden');fb.className="mb-4 p-4 rounded-2xl text-sm bg-slate-50 border border-slate-200 text-slate-800";fb.innerHTML=transBox(q,'','📖 Đáp án mẫu:','text-brand-600')}

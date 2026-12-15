@@ -212,6 +212,7 @@ function generateDrills(l, type) {
       let wrong = sh(
         distractors.filter((v) => v.word !== w.word && v.meaning !== w.meaning),
       ).map(asTerm);
+      if (type === "meaning") q.question = "Từ này có nghĩa là gì?";
       if (type === "context") {
         if (!use) continue;
         q.question = "Chọn từ phù hợp. " + use.context;
@@ -237,7 +238,7 @@ function generateDrills(l, type) {
       for (const t of wrong) {
         if (choices.every((c) => c.cn !== t.cn && c.vi !== t.vi))
           choices.push(t);
-        if (choices.length === 3) break;
+        if (choices.length === 4) break;
       }
       if (choices.length < 2) continue;
       q.options = sh(choices);
@@ -272,6 +273,38 @@ function matchText(text, type) {
   return type === "zh_vi"
     ? value.replace(/[.!?]+$/, "").replace(/\s+/g, " ")
     : norm(value);
+}
+function markChoice(el, correct, chosen) {
+  if (correct || chosen) el.dataset.verdict = correct ? "right" : "wrong";
+}
+function reviewHeading(ok) {
+  return (
+    '<strong class="verdict ' +
+    (ok ? "success" : "failure") +
+    '">' +
+    (ok ? "Chính xác!" : "Bạn trả lời chưa chính xác theo đáp án mẫu.") +
+    "</strong>"
+  );
+}
+function reviewLine(label, value) {
+  return value
+    ? '<div class="reviewLine">' +
+        (label ? "<b>" + escapeHTML(label) + " · </b>" : "") +
+        escapeHTML(value) +
+        "</div>"
+    : "";
+}
+function reviewExample(ex) {
+  if (!ex) return "";
+  return (
+    '<div class="reviewExample"><b>' +
+    escapeHTML(ex.cn) +
+    "</b><span>" +
+    escapeHTML(ex.pinyin) +
+    "</span>" +
+    escapeHTML(ex.vi) +
+    "</div>"
+  );
 }
 function openDrills() {
   panel(
@@ -311,18 +344,10 @@ function openDrills() {
         sentence: a.vi,
       }[t] ||
         "");
-    box.innerHTML =
-      "<p>" +
-      (index + 1) +
-      " / " +
-      queue.length +
-      " · " +
-      (q.id.startsWith("auto-") ? "Tự tạo" : "Soạn sẵn") +
-      "</p><b>" +
-      escapeHTML(q.question) +
-      "</b><article>" +
-      escapeHTML(cue) +
-      "</article><div id='drillInput'></div><div id='drillResult'></div>";
+    box.innerHTML = `<div class="drillMeta"><span>Câu ${index + 1}/${queue.length}</span><span>${escapeHTML(drillNames[t])} · ${q.id.startsWith("auto-") ? "Tự tạo" : "Soạn sẵn"}</span></div>
+    <progress aria-label="Tiến trình" value="${index + 1}" max="${queue.length}"></progress>
+    <article>${escapeHTML(cue)}</article><div class="drillQuestion">${escapeHTML(q.question)}</div>
+    <div id="drillInput"></div><div id="drillResult" aria-live="polite"></div>`;
     if (q.hints?.length) {
       const hints = document.createElement("details");
       hints.innerHTML =
@@ -346,30 +371,52 @@ function openDrills() {
       $("status").textContent = "";
       for (const el of input.querySelectorAll("button,textarea"))
         el.disabled = true;
-      const feedback = [
-        ok ? "Chính xác" : "Chưa khớp đáp án mẫu",
-        showTriple(a),
-        option?.feedback,
-        q.explanation,
-        q.prompt && showTriple(q.prompt),
-        ...(q.hints || []).map(showTriple),
-        ...(q.alternatives || []).map(showTriple),
-        ...(q.parts || q.options || []).map(showTriple),
-      ].filter(Boolean);
-      $("drillResult").innerHTML =
-        "<p>" +
-        feedback.map(escapeHTML).join("\n") +
-        "</p>" +
-        button("advance", "Tiếp theo", true);
+      const valid = [a, ...(q.alternatives || [])];
+      q.options?.forEach((o, i) =>
+        markChoice(
+          $("choice" + i),
+          valid.some((v) => showTriple(v) === showTriple(o)),
+          o === option,
+        ),
+      );
+      const phrase = w.uses?.[0]?.phrase;
+      const example =
+        phrase && phrase.cn !== a.cn ? phrase : w.uses?.[0]?.examples[0];
+      const detail = [...(q.hints || []), ...(q.parts || q.options || [])];
+      const result = $("drillResult");
+      result.innerHTML =
+        reviewHeading(ok) +
+        reviewLine("Bạn trả lời", option ? showTriple(option) : text) +
+        reviewLine(
+          ["translation", "zh_vi"].includes(t) ? "Đáp án mẫu" : "Đáp án đúng",
+          a.cn + " (" + a.pinyin + ") — " + a.vi,
+        ) +
+        reviewLine("Đáp án khác", valid.slice(1).map(showTriple).join(" / ")) +
+        reviewLine("", option?.feedback) +
+        reviewLine("", q.explanation) +
+        reviewLine("", q.prompt && showTriple(q.prompt)) +
+        reviewExample(example?.cn !== a.cn ? example : null) +
+        (detail.length
+          ? "<details><summary>Đối chiếu các cụm và lựa chọn</summary>" +
+            detail.map((o) => reviewLine("", showTriple(o))).join("") +
+            "</details>"
+          : "") +
+        button("advance", "Câu tiếp theo", true);
       bind("advance", () => {
         index++;
         render();
+        $("panel").scrollTop = 0;
       });
     }
     if (q.options) {
       input.innerHTML = q.options
         .map((o, i) =>
-          button("choice" + i, escapeHTML(t === "meaning" ? o.vi : o.cn)),
+          button(
+            "choice" + i,
+            String.fromCharCode(65 + i) +
+              ". " +
+              escapeHTML(t === "meaning" ? o.vi : o.cn),
+          ),
         )
         .join("");
       q.options.forEach((o, i) => bind("choice" + i, () => submit(o.cn, o)));

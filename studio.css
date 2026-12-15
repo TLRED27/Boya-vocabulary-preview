@@ -330,3 +330,224 @@ main {
 #pronModal button:disabled {
   opacity: 0.5;
 }
+
+/* Answer review and speech comparison share the same contrast palette. */
+#pronModal,
+#drillTask,
+#exerciseContainer {
+  --inset: #f1f5f9;
+  --ok: #047047;
+  --miss: #b42334;
+  --muted: #475569;
+  --accent: #be123c;
+  --positive: #ecfdf5;
+  --negative: #fff1f2;
+}
+.dark :is(#pronModal, #drillTask, #exerciseContainer) {
+  --inset: #101b2b;
+  --ok: #4ade80;
+  --miss: #ff858c;
+  --muted: #d1dae6;
+  --accent: #fda4af;
+  --positive: #163b32;
+  --negative: #49212a;
+}
+#pronModal > div {
+  max-width: 45rem;
+  padding: 1rem;
+}
+#pronModal .justify-center.gap-2 button {
+  flex: 1;
+  min-height: 46px;
+}
+#pronModal #pronMic {
+  background: #dc2626;
+  color: white;
+}
+#pronModal [id^="pronTab"].bg-white {
+  background: #e2e8f0;
+  color: #be123c;
+}
+.dark #pronModal [id^="pronTab"].bg-white {
+  background: #344459;
+  color: #fda4af;
+}
+#voiceMatch,
+.reviewExample {
+  margin: 0.7rem 0;
+  padding: 1rem;
+  border-radius: 0.7rem;
+  background: var(--inset);
+  font-size: 0.88rem;
+  overflow-wrap: anywhere;
+}
+#voiceMatch {
+  --score: var(--miss);
+}
+#voiceMatch[data-level="good"] {
+  --score: var(--ok);
+}
+#voiceMatch[data-level="near"] {
+  --score: var(--accent);
+}
+#matchRing {
+  width: 7.25rem;
+  height: 7.25rem;
+  margin: 1rem auto;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(closest-side, var(--inset) 83%, transparent 84%),
+    conic-gradient(var(--score) var(--amount), #94a3b84d 0);
+}
+#matchPercent {
+  font-size: 1.6rem;
+  color: var(--score);
+}
+.matchRow,
+.drillMeta {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  text-align: left;
+  margin: 0.65rem 0;
+}
+.matchRow b {
+  text-align: right;
+  max-width: 68%;
+}
+#matchHeard,
+#matchNote {
+  color: var(--score);
+}
+#voiceMatch small,
+#matchOther {
+  display: block;
+  color: var(--muted);
+  margin-top: 0.25rem;
+}
+#matchRing small {
+  font-size: 0.66rem;
+  margin: 0;
+}
+#voiceTools button {
+  width: 46%;
+  min-height: 44px;
+}
+.drillMeta {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+#drillTask progress {
+  display: block;
+  width: 100%;
+  height: 0.45rem;
+  accent-color: #60a5fa;
+  margin-bottom: 1.2rem;
+}
+#drillTask article {
+  font-weight: 750;
+  font-size: 1.45rem;
+  text-align: center;
+}
+.drillQuestion {
+  text-align: center;
+  margin: 0.28rem 0 1.2rem;
+  font-size: 0.95rem;
+}
+#drillInput [id^="choice"] {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  text-align: left;
+  margin: 0.55rem 0;
+}
+#drillTask button:disabled {
+  opacity: 1;
+}
+:is(#drillTask, #exerciseContainer) button[data-verdict] {
+  border: 1px solid currentColor;
+  opacity: 1;
+}
+:is(#drillTask, #exerciseContainer) [data-verdict="right"] {
+  background: var(--positive);
+  color: var(--ok);
+}
+:is(#drillTask, #exerciseContainer) [data-verdict="wrong"] {
+  background: var(--negative);
+  color: var(--miss);
+}
+[data-verdict]::after {
+  float: right;
+  font-weight: bold;
+  margin-left: 0.5rem;
+}
+[data-verdict="right"]::after {
+  content: "✓";
+}
+[data-verdict="wrong"]::after {
+  content: "✕";
+}
+#drillResult:not(:empty),
+.reviewAnswer {
+  border-top: 1px solid #94a3b866;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+.verdict.success {
+  color: var(--ok);
+}
+.verdict.failure {
+  color: var(--miss);
+}
+.reviewLine {
+  margin: 0.58rem 0;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.reviewExample b,
+.reviewExample span {
+  display: block;
+}
+.reviewExample span {
+  color: var(--accent);
+}
+#drillResult summary {
+  cursor: pointer;
+  color: var(--muted);
+}
+#drillResult #advance {
+  width: 100%;
+  margin: 1rem 0 0;
+  min-height: 44px;
+}
+#drillTask progress {
+  appearance: none;
+  border: 0;
+  border-radius: 1rem;
+  overflow: hidden;
+  background: #94a3b844;
+}
+#drillTask progress::-webkit-progress-bar {
+  background: transparent;
+}
+#drillTask progress::-webkit-progress-value {
+  background: #60a5fa;
+  border-radius: 1rem;
+}
+#drillTask progress::-moz-progress-bar {
+  background: #60a5fa;
+}
+#content #drillTask article {
+  background: transparent;
+  padding: 0;
+  margin: 0 0 0.25rem;
+}
+#exerciseContainer button[data-verdict] span:first-child {
+  color: inherit;
+}
