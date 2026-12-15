@@ -1,0 +1,341 @@
+{
+  "format": "boya-3",
+  "lessonId": "sample-01",
+  "title": "Tự học • Ghi chép",
+  "name": {
+    "cn": "日记",
+    "pinyin": "rìjì",
+    "vi": "Nhật ký"
+  },
+  "source": {
+    "book": "Ví dụ tự soạn",
+    "lesson": 1,
+    "pages": "Không áp dụng"
+  },
+  "words": [
+    {
+      "id": "sample-01-w001",
+      "order": 1,
+      "word": "日记",
+      "pinyin": "rìjì",
+      "pos": "Danh từ",
+      "meaning": "nhật ký",
+      "core": "Bản ghi những điều xảy ra và cảm nghĩ trong ngày.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "写日记",
+            "pinyin": "xiě rìjì",
+            "vi": "viết nhật ký"
+          },
+          "context": "Kể về thói quen ghi lại những việc trong ngày.",
+          "examples": [
+            {
+              "cn": "我每天写日记。",
+              "pinyin": "Wǒ měitiān xiě rìjì.",
+              "vi": "Tôi viết nhật ký mỗi ngày."
+            },
+            {
+              "cn": "她喜欢用中文写日记。",
+              "pinyin": "Tā xǐhuan yòng Zhōngwén xiě rìjì.",
+              "vi": "Cô ấy thích viết nhật ký bằng tiếng Trung."
+            }
+          ]
+        }
+      ],
+      "collocations": [
+        {
+          "cn": "写日记",
+          "pinyin": "xiě rìjì",
+          "vi": "viết nhật ký"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "笔记",
+            "pinyin": "bǐjì",
+            "vi": "ghi chép nói chung, thường trong học tập."
+          },
+          "difference": "Nhật ký gắn với sự việc từng ngày, còn ghi chép có thể theo chủ đề."
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "用…写日记",
+            "pinyin": "yòng…xiě rìjì",
+            "vi": "viết nhật ký bằng…"
+          },
+          "explanation": "Nêu công cụ hoặc ngôn ngữ trước hành động."
+        }
+      ],
+      "notes": [
+        "Đếm từng bài nhật ký theo đơn vị bài viết."
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "一本日记。",
+            "pinyin": "Yì běn rìjì.",
+            "vi": "Một cuốn nhật ký."
+          },
+          "correction": {
+            "cn": "一篇日记。",
+            "pinyin": "Yì piān rìjì.",
+            "vi": "Một bài nhật ký."
+          },
+          "explanation": "Khi đếm từng bài viết, không dùng đơn vị đếm cả cuốn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "sample-01-q001",
+      "type": "translation",
+      "related": [
+        "sample-01-w001"
+      ],
+      "question": "Dịch câu sau sang tiếng Trung.",
+      "explanation": "Đưa thời gian lên đầu câu và đặt động từ chỉ ý muốn trước hành động viết.",
+      "answer": {
+        "cn": "今晚我想写日记。",
+        "pinyin": "Jīnwǎn wǒ xiǎng xiě rìjì.",
+        "vi": "Tối nay tôi muốn viết nhật ký."
+      }
+    },
+    {
+      "id": "sample-01-q002",
+      "type": "context",
+      "related": [
+        "sample-01-w001"
+      ],
+      "question": "Từ nào chỉ nhật ký?",
+      "explanation": "Dấu hiệu phân biệt là nội dung cá nhân được ghi theo ngày.",
+      "options": [
+        {
+          "cn": "日记",
+          "pinyin": "rìjì",
+          "vi": "nhật ký",
+          "feedback": "Đúng, đây là ghi chép theo ngày."
+        },
+        {
+          "cn": "笔记",
+          "pinyin": "bǐjì",
+          "vi": "ghi chép",
+          "feedback": "Đây là ghi chép nói chung."
+        }
+      ],
+      "answer": {
+        "cn": "日记",
+        "pinyin": "rìjì",
+        "vi": "nhật ký"
+      }
+    },
+    {
+      "id": "sample-01-q003",
+      "type": "collocation",
+      "related": [
+        "sample-01-w001"
+      ],
+      "question": "Chọn động từ trong cụm viết nhật ký.",
+      "explanation": "Khi ghi nhật ký, dùng động từ chỉ hành động viết.",
+      "options": [
+        {
+          "cn": "写",
+          "pinyin": "xiě",
+          "vi": "viết",
+          "feedback": "Đúng động từ chỉ hành động viết."
+        },
+        {
+          "cn": "读",
+          "pinyin": "dú",
+          "vi": "đọc",
+          "feedback": "Đây là hành động đọc."
+        }
+      ],
+      "answer": {
+        "cn": "写",
+        "pinyin": "xiě",
+        "vi": "viết"
+      }
+    },
+    {
+      "id": "sample-01-q004",
+      "type": "sentence",
+      "related": [
+        "sample-01-w001"
+      ],
+      "question": "Sắp xếp thành câu hoàn chỉnh.",
+      "explanation": "Theo thứ tự chủ ngữ, động từ rồi tân ngữ.",
+      "answer": {
+        "cn": "我写日记。",
+        "pinyin": "Wǒ xiě rìjì.",
+        "vi": "Tôi viết nhật ký."
+      },
+      "parts": [
+        {
+          "cn": "我",
+          "pinyin": "wǒ",
+          "vi": "tôi"
+        },
+        {
+          "cn": "写",
+          "pinyin": "xiě",
+          "vi": "viết"
+        },
+        {
+          "cn": "日记",
+          "pinyin": "rìjì",
+          "vi": "nhật ký"
+        }
+      ]
+    },
+    {
+      "type": "meaning",
+      "id": "sample-01-q005",
+      "related": [
+        "sample-01-w001"
+      ],
+      "question": "Chọn nghĩa của từ.",
+      "answer": {
+        "cn": "日记",
+        "pinyin": "rìjì",
+        "vi": "nhật ký"
+      },
+      "explanation": "Nhật ký ghi lại việc xảy ra từng ngày.",
+      "options": [
+        {
+          "cn": "日记",
+          "pinyin": "rìjì",
+          "vi": "nhật ký",
+          "feedback": "Đúng, đây là ghi chép theo ngày."
+        },
+        {
+          "cn": "笔记",
+          "pinyin": "bǐjì",
+          "vi": "ghi chép",
+          "feedback": "Đây là ghi chép nói chung."
+        }
+      ]
+    },
+    {
+      "type": "hanzi",
+      "id": "sample-01-q006",
+      "related": [
+        "sample-01-w001"
+      ],
+      "question": "Chọn chữ Hán phù hợp.",
+      "answer": {
+        "cn": "日记",
+        "pinyin": "rìjì",
+        "vi": "nhật ký"
+      },
+      "explanation": "Nhật ký ghi lại việc xảy ra từng ngày.",
+      "options": [
+        {
+          "cn": "日记",
+          "pinyin": "rìjì",
+          "vi": "nhật ký",
+          "feedback": "Đúng, đây là ghi chép theo ngày."
+        },
+        {
+          "cn": "笔记",
+          "pinyin": "bǐjì",
+          "vi": "ghi chép",
+          "feedback": "Đây là ghi chép nói chung."
+        }
+      ]
+    },
+    {
+      "type": "pinyin",
+      "id": "sample-01-q007",
+      "related": [
+        "sample-01-w001"
+      ],
+      "question": "Nhập Pinyin có dấu.",
+      "answer": {
+        "cn": "日记",
+        "pinyin": "rìjì",
+        "vi": "nhật ký"
+      },
+      "explanation": "Nhật ký ghi lại việc xảy ra từng ngày."
+    },
+    {
+      "type": "gap",
+      "id": "sample-01-q008",
+      "related": [
+        "sample-01-w001"
+      ],
+      "question": "Điền từ còn thiếu.",
+      "answer": {
+        "cn": "日记",
+        "pinyin": "rìjì",
+        "vi": "nhật ký"
+      },
+      "explanation": "Nhật ký ghi lại việc xảy ra từng ngày.",
+      "prompt": {
+        "cn": "我每天写___。",
+        "pinyin": "Wǒ měitiān xiě ___.",
+        "vi": "Tôi viết ___ mỗi ngày."
+      }
+    },
+    {
+      "type": "confusion",
+      "id": "sample-01-q009",
+      "related": [
+        "sample-01-w001"
+      ],
+      "question": "Từ nào chỉ bản ghi cá nhân theo ngày, khác ghi chép bài giảng?",
+      "answer": {
+        "cn": "日记",
+        "pinyin": "rìjì",
+        "vi": "nhật ký"
+      },
+      "explanation": "Nhật ký ghi lại việc xảy ra từng ngày.",
+      "options": [
+        {
+          "cn": "日记",
+          "pinyin": "rìjì",
+          "vi": "nhật ký",
+          "feedback": "Đúng, đây là ghi chép theo ngày."
+        },
+        {
+          "cn": "笔记",
+          "pinyin": "bǐjì",
+          "vi": "ghi chép",
+          "feedback": "Đây là ghi chép nói chung."
+        }
+      ]
+    },
+    {
+      "type": "zh_vi",
+      "id": "sample-01-q010",
+      "related": [
+        "sample-01-w001"
+      ],
+      "question": "Dịch sang tiếng Việt.",
+      "answer": {
+        "cn": "我每天写日记。",
+        "pinyin": "Wǒ měitiān xiě rìjì.",
+        "vi": "Tôi viết nhật ký mỗi ngày."
+      },
+      "explanation": "Nhật ký ghi lại việc xảy ra từng ngày."
+    },
+    {
+      "type": "dictation",
+      "id": "sample-01-q011",
+      "related": [
+        "sample-01-w001"
+      ],
+      "question": "Nghe và viết lại bằng chữ Hán.",
+      "answer": {
+        "cn": "我每天写日记。",
+        "pinyin": "Wǒ měitiān xiě rìjì.",
+        "vi": "Tôi viết nhật ký mỗi ngày."
+      },
+      "explanation": "Nhật ký ghi lại việc xảy ra từng ngày."
+    }
+  ]
+}

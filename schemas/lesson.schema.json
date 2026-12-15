@@ -1,0 +1,548 @@
+{
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "boya-3"
+    },
+    "lessonId": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+    },
+    "title": {
+      "type": "string",
+      "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+    },
+    "name": {
+      "$ref": "#/$defs/triple"
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "book": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "lesson": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "pages": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        }
+      },
+      "required": [
+        "book",
+        "lesson",
+        "pages"
+      ],
+      "additionalProperties": false
+    },
+    "level": {
+      "type": "string",
+      "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+    },
+    "words": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/word"
+      }
+    },
+    "exercises": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/$defs/choice"
+          },
+          {
+            "$ref": "#/$defs/written"
+          },
+          {
+            "$ref": "#/$defs/gap"
+          },
+          {
+            "$ref": "#/$defs/sentence"
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "format",
+    "lessonId",
+    "title",
+    "source",
+    "words"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Boya Vocab Studio 2.0 · boya-3",
+  "$defs": {
+    "triple": {
+      "type": "object",
+      "properties": {
+        "cn": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*[㐀-鿿])[^<]*$"
+        },
+        "pinyin": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜĀÁǍÀĒÉĚÈĪÍǏÌŌÓǑÒŪÚǓÙǕǗǙǛ])[^<㐀-鿿]*$"
+        },
+        "vi": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        }
+      },
+      "required": [
+        "cn",
+        "pinyin",
+        "vi"
+      ],
+      "additionalProperties": false
+    },
+    "use": {
+      "type": "object",
+      "properties": {
+        "phrase": {
+          "$ref": "#/$defs/triple"
+        },
+        "context": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "examples": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/triple"
+          }
+        }
+      },
+      "required": [
+        "phrase",
+        "context",
+        "examples"
+      ],
+      "additionalProperties": false
+    },
+    "mistake": {
+      "type": "object",
+      "properties": {
+        "wrong": {
+          "$ref": "#/$defs/triple"
+        },
+        "correction": {
+          "$ref": "#/$defs/triple"
+        },
+        "explanation": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        }
+      },
+      "required": [
+        "wrong",
+        "correction",
+        "explanation"
+      ],
+      "additionalProperties": false
+    },
+    "comparison": {
+      "type": "object",
+      "properties": {
+        "term": {
+          "$ref": "#/$defs/triple"
+        },
+        "difference": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        }
+      },
+      "required": [
+        "term",
+        "difference"
+      ],
+      "additionalProperties": false
+    },
+    "grammar": {
+      "type": "object",
+      "properties": {
+        "pattern": {
+          "$ref": "#/$defs/triple"
+        },
+        "explanation": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        }
+      },
+      "required": [
+        "pattern",
+        "explanation"
+      ],
+      "additionalProperties": false
+    },
+    "word": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "word": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*[㐀-鿿])[^<]*$"
+        },
+        "pinyin": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜĀÁǍÀĒÉĚÈĪÍǏÌŌÓǑÒŪÚǓÙǕǗǙǛ])[^<㐀-鿿]*$"
+        },
+        "pos": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "meaning": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "core": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "uses": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/use"
+          }
+        },
+        "collocations": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/triple"
+          }
+        },
+        "grammar": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/grammar"
+          }
+        },
+        "comparisons": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/comparison"
+          }
+        },
+        "mistakes": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/mistake"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "type": "string",
+            "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+          }
+        },
+        "example": {
+          "$ref": "#/$defs/triple"
+        },
+        "emoji": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "naturalUsage": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        }
+      },
+      "required": [
+        "id",
+        "order",
+        "word",
+        "pinyin",
+        "pos",
+        "meaning",
+        "core",
+        "uses",
+        "collocations",
+        "grammar",
+        "comparisons",
+        "mistakes"
+      ],
+      "additionalProperties": false
+    },
+    "choice": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+        },
+        "type": {
+          "enum": [
+            "meaning",
+            "hanzi",
+            "collocation",
+            "confusion",
+            "context"
+          ]
+        },
+        "question": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "related": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+          }
+        },
+        "answer": {
+          "$ref": "#/$defs/triple"
+        },
+        "explanation": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "options": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "properties": {
+              "cn": {
+                "type": "string",
+                "pattern": "^(?=[\\s\\S]*[㐀-鿿])[^<]*$"
+              },
+              "pinyin": {
+                "type": "string",
+                "pattern": "^(?=[\\s\\S]*[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜĀÁǍÀĒÉĚÈĪÍǏÌŌÓǑÒŪÚǓÙǕǗǙǛ])[^<㐀-鿿]*$"
+              },
+              "vi": {
+                "type": "string",
+                "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+              },
+              "feedback": {
+                "type": "string",
+                "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+              }
+            },
+            "required": [
+              "cn",
+              "pinyin",
+              "vi",
+              "feedback"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "prompt": {
+          "$ref": "#/$defs/triple"
+        },
+        "hints": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/triple"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "question",
+        "related",
+        "answer",
+        "explanation",
+        "options"
+      ],
+      "additionalProperties": false
+    },
+    "written": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+        },
+        "type": {
+          "enum": [
+            "pinyin",
+            "zh_vi",
+            "translation",
+            "dictation"
+          ]
+        },
+        "question": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "related": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+          }
+        },
+        "answer": {
+          "$ref": "#/$defs/triple"
+        },
+        "explanation": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "alternatives": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/triple"
+          }
+        },
+        "hints": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/triple"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "question",
+        "related",
+        "answer",
+        "explanation"
+      ],
+      "additionalProperties": false
+    },
+    "gap": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+        },
+        "type": {
+          "enum": [
+            "gap"
+          ]
+        },
+        "question": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "related": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+          }
+        },
+        "answer": {
+          "$ref": "#/$defs/triple"
+        },
+        "explanation": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "prompt": {
+          "$ref": "#/$defs/triple"
+        },
+        "hints": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/triple"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "question",
+        "related",
+        "answer",
+        "explanation",
+        "prompt"
+      ],
+      "additionalProperties": false
+    },
+    "sentence": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+        },
+        "type": {
+          "enum": [
+            "sentence"
+          ]
+        },
+        "question": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "related": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+          }
+        },
+        "answer": {
+          "$ref": "#/$defs/triple"
+        },
+        "explanation": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/triple"
+          }
+        },
+        "hints": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/triple"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "question",
+        "related",
+        "answer",
+        "explanation",
+        "parts"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

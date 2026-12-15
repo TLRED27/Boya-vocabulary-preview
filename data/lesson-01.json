@@ -1,0 +1,2683 @@
+{
+  "format": "boya-3",
+  "lessonId": "boya-01",
+  "title": "Bài 1 · Ba bức thư điện tử",
+  "name": {
+    "cn": "三封 E-mail",
+    "pinyin": "Sān fēng E-mail",
+    "vi": "Ba bức thư điện tử"
+  },
+  "source": {
+    "book": "Boya Tiền trung cấp tăng tốc I",
+    "lesson": 1,
+    "pages": "Trang in 2–3"
+  },
+  "words": [
+    {
+      "id": "boya-01-w001",
+      "order": 1,
+      "word": "商场",
+      "pinyin": "shāngchǎng",
+      "pos": "Danh từ",
+      "meaning": "trung tâm thương mại, cửa hàng bách hóa",
+      "core": "Địa điểm tập trung nhiều quầy bán hàng.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "逛商场",
+            "pinyin": "guàng shāngchǎng",
+            "vi": "dạo trung tâm thương mại"
+          },
+          "context": "Khi đi xem hàng để giải trí, có thể chưa định mua gì.",
+          "examples": [
+            {
+              "cn": "我们去逛商场吧。",
+              "pinyin": "wǒmen qù guàng shāngchǎng ba.",
+              "vi": "Mình đi dạo trung tâm thương mại nhé."
+            },
+            {
+              "cn": "她逛了两家商场。",
+              "pinyin": "tā guàng le liǎng jiā shāngchǎng.",
+              "vi": "Cô ấy đã đi xem hai trung tâm thương mại."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "在商场里",
+            "pinyin": "zài shāngchǎng lǐ",
+            "vi": "trong trung tâm thương mại"
+          },
+          "context": "Dùng làm mốc hẹn hoặc chỉ nơi diễn ra hoạt động.",
+          "examples": [
+            {
+              "cn": "我在商场里等你。",
+              "pinyin": "wǒ zài shāngchǎng lǐ děng nǐ.",
+              "vi": "Tôi đợi bạn trong trung tâm thương mại."
+            },
+            {
+              "cn": "商场门口有家银行。",
+              "pinyin": "shāngchǎng ménkǒu yǒu jiā yínháng.",
+              "vi": "Ở cửa trung tâm thương mại có một ngân hàng."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Khi đi xem hàng để giải trí, có thể chưa định mua gì. Dùng làm mốc hẹn hoặc chỉ nơi diễn ra hoạt động.",
+      "example": {
+        "cn": "她周末喜欢去逛商场，周末商场里的人特别多。",
+        "pinyin": "Tā zhōumò xǐhuan qù guàng shāngchǎng, zhōumò shāngchǎng lǐ de rén tèbié duō.",
+        "vi": "Cuối tuần cô ấy thích đi dạo trung tâm thương mại, cuối tuần người ở đó cực kỳ đông."
+      },
+      "collocations": [
+        {
+          "cn": "逛商场",
+          "pinyin": "guàng shāngchǎng",
+          "vi": "đi dạo mua sắm"
+        },
+        {
+          "cn": "一家商场",
+          "pinyin": "yì jiā shāngchǎng",
+          "vi": "một trung tâm thương mại"
+        },
+        {
+          "cn": "大商场",
+          "pinyin": "dà shāngchǎng",
+          "vi": "trung tâm thương mại lớn"
+        },
+        {
+          "cn": "百货商场",
+          "pinyin": "bǎihuò shāngchǎng",
+          "vi": "cửa hàng bách hóa"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "商店",
+            "pinyin": "shāngdiàn",
+            "vi": "cửa hàng, thường nhỏ hơn"
+          },
+          "difference": "Trung tâm thương mại thường gồm nhiều quầy, còn cửa hàng có thể chỉ bán một nhóm sản phẩm."
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "一家商场",
+            "pinyin": "yì jiā shāngchǎng",
+            "vi": "một trung tâm thương mại"
+          },
+          "explanation": "Dùng lượng từ chỉ cơ sở kinh doanh, không dùng lượng từ cho từng món đồ."
+        }
+      ],
+      "notes": [
+        "Dùng lượng từ chỉ cơ sở kinh doanh, không dùng lượng từ cho từng món đồ."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w002",
+      "order": 2,
+      "word": "吃素",
+      "pinyin": "chī sù",
+      "pos": "Động từ ly hợp",
+      "meaning": "ăn chay",
+      "core": "Ăn theo chế độ chay.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "一直吃素",
+            "pinyin": "yìzhí chīsù",
+            "vi": "ăn chay lâu nay"
+          },
+          "context": "Nói về chế độ ăn thường xuyên khi chọn món chung.",
+          "examples": [
+            {
+              "cn": "我妈一直吃素。",
+              "pinyin": "wǒ mā yìzhí chīsù.",
+              "vi": "Mẹ tôi xưa nay ăn chay."
+            },
+            {
+              "cn": "他吃素三年了。",
+              "pinyin": "tā chīsù sān nián le.",
+              "vi": "Anh ấy ăn chay ba năm rồi."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "今天吃素",
+            "pinyin": "jīntiān chīsù",
+            "vi": "hôm nay ăn chay"
+          },
+          "context": "Giới hạn việc ăn chay vào một dịp cụ thể.",
+          "examples": [
+            {
+              "cn": "我今天吃素。",
+              "pinyin": "wǒ jīntiān chīsù.",
+              "vi": "Hôm nay tôi ăn chay."
+            },
+            {
+              "cn": "我们每周吃两天素。",
+              "pinyin": "wǒmen měi zhōu chī liǎng tiān sù.",
+              "vi": "Mỗi tuần chúng tôi ăn chay hai ngày."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Nói về chế độ ăn thường xuyên khi chọn món chung. Giới hạn việc ăn chay vào một dịp cụ thể.",
+      "example": {
+        "cn": "他天天吃素，身体却很好。",
+        "pinyin": "Tā tiāntiān chī sù, shēntǐ què hěn hǎo.",
+        "vi": "Anh ấy ngày nào cũng ăn chay mà sức khỏe vẫn rất tốt."
+      },
+      "collocations": [
+        {
+          "cn": "一直吃素",
+          "pinyin": "yìzhí chī sù",
+          "vi": "ăn chay suốt"
+        },
+        {
+          "cn": "吃过素",
+          "pinyin": "chī guo sù",
+          "vi": "từng ăn chay"
+        },
+        {
+          "cn": "吃了一年素",
+          "pinyin": "chī le yì nián sù",
+          "vi": "đã ăn chay một năm"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "素菜",
+            "pinyin": "sùcài",
+            "vi": "món chay, chỉ món ăn"
+          },
+          "difference": "Một bên chỉ cách ăn, bên kia là món được dọn lên."
+        }
+      ],
+      "grammar": [],
+      "notes": [
+        "Không dùng tên món thay cho hành động ăn chay."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w003",
+      "order": 3,
+      "word": "不仅",
+      "pinyin": "bùjǐn",
+      "pos": "Liên từ",
+      "meaning": "không những, không chỉ",
+      "core": "Nêu ý đầu rồi bổ sung ý mạnh hơn.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "不仅…而且…",
+            "pinyin": "bùjǐn…érqiě…",
+            "vi": "không những…mà còn…"
+          },
+          "context": "Cùng chủ ngữ thì đặt liên từ sau chủ ngữ để bổ sung đặc điểm.",
+          "examples": [
+            {
+              "cn": "她不仅聪明，而且努力。",
+              "pinyin": "tā bùjǐn cōngmíng, érqiě nǔlì.",
+              "vi": "Cô ấy không chỉ thông minh mà còn chăm chỉ."
+            },
+            {
+              "cn": "这家店不仅便宜，而且干净。",
+              "pinyin": "zhè jiā diàn bùjǐn piányi, érqiě gānjìng.",
+              "vi": "Quán này không những rẻ mà còn sạch."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "不仅…也…",
+            "pinyin": "bùjǐn…yě…",
+            "vi": "không chỉ…cũng…"
+          },
+          "context": "Hai chủ ngữ khác nhau thì đặt liên từ trước người thứ nhất.",
+          "examples": [
+            {
+              "cn": "不仅我去，他也去。",
+              "pinyin": "bùjǐn wǒ qù, tā yě qù.",
+              "vi": "Không chỉ tôi đi, anh ấy cũng đi."
+            },
+            {
+              "cn": "不仅学生喜欢，老师也喜欢。",
+              "pinyin": "bùjǐn xuéshēng xǐhuan, lǎoshī yě xǐhuan.",
+              "vi": "Không chỉ học sinh thích mà giáo viên cũng thích."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Cùng chủ ngữ thì đặt liên từ sau chủ ngữ để bổ sung đặc điểm. Hai chủ ngữ khác nhau thì đặt liên từ trước người thứ nhất.",
+      "example": {
+        "cn": "中国菜里不仅有很多种素菜，而且做法也特别多。",
+        "pinyin": "Zhōngguó cài lǐ bùjǐn yǒu hěn duō zhǒng sùcài, érqiě zuòfǎ yě tèbié duō.",
+        "vi": "Trong món ăn Trung Quốc không những có rất nhiều loại món chay, mà cách chế biến cũng đặc biệt phong phú."
+      },
+      "collocations": [
+        {
+          "cn": "不仅…而且…",
+          "pinyin": "bùjǐn…érqiě…",
+          "vi": "không những…mà còn…"
+        },
+        {
+          "cn": "还",
+          "pinyin": "hái",
+          "vi": "còn"
+        },
+        {
+          "cn": "也",
+          "pinyin": "yě",
+          "vi": "cũng"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "不但",
+            "pinyin": "búdàn",
+            "vi": "không chỉ, gần nghĩa"
+          },
+          "difference": "Hai liên từ đều mở đầu quan hệ tăng tiến. Vế sau thường bổ sung ý mạnh hơn."
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "不仅…而且…",
+            "pinyin": "bùjǐn…érqiě…",
+            "vi": "không những…mà còn…"
+          },
+          "explanation": "Cùng chủ ngữ thì đặt liên từ sau chủ ngữ để bổ sung đặc điểm."
+        },
+        {
+          "pattern": {
+            "cn": "不仅…也…",
+            "pinyin": "bùjǐn…yě…",
+            "vi": "không chỉ…cũng…"
+          },
+          "explanation": "Hai chủ ngữ khác nhau thì đặt liên từ trước người thứ nhất."
+        }
+      ],
+      "notes": [
+        "Hai vế khác chủ ngữ thì đặt liên từ trước chủ ngữ thứ nhất."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w004",
+      "order": 4,
+      "word": "素菜",
+      "pinyin": "sùcài",
+      "pos": "Danh từ",
+      "meaning": "món chay, món rau",
+      "core": "Món ăn không có thịt cá.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "点素菜",
+            "pinyin": "diǎn sùcài",
+            "vi": "gọi món chay"
+          },
+          "context": "Dùng khi chọn món không thịt trong nhà hàng.",
+          "examples": [
+            {
+              "cn": "我想点一道素菜。",
+              "pinyin": "wǒ xiǎng diǎn yí dào sùcài.",
+              "vi": "Tôi muốn gọi một món chay."
+            },
+            {
+              "cn": "你们有什么素菜？",
+              "pinyin": "nǐmen yǒu shénme sùcài?",
+              "vi": "Quán có những món chay nào?"
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "做素菜",
+            "pinyin": "zuò sùcài",
+            "vi": "nấu món chay"
+          },
+          "context": "Nói về việc chuẩn bị món ăn ở nhà.",
+          "examples": [
+            {
+              "cn": "爸爸会做素菜。",
+              "pinyin": "bàba huì zuò sùcài.",
+              "vi": "Bố biết nấu món chay."
+            },
+            {
+              "cn": "今晚我做了两道素菜。",
+              "pinyin": "jīnwǎn wǒ zuò le liǎng dào sùcài.",
+              "vi": "Tối nay tôi nấu hai món chay."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Dùng khi chọn món không thịt trong nhà hàng. Nói về việc chuẩn bị món ăn ở nhà.",
+      "example": {
+        "cn": "他点了两个素菜和一个汤。",
+        "pinyin": "Tā diǎn le liǎng ge sùcài hé yí ge tāng.",
+        "vi": "Anh ấy đã gọi hai món chay và một món canh."
+      },
+      "collocations": [
+        {
+          "cn": "一道素菜",
+          "pinyin": "yí dào sùcài",
+          "vi": "một món chay"
+        },
+        {
+          "cn": "点素菜",
+          "pinyin": "diǎn sùcài",
+          "vi": "gọi món chay"
+        },
+        {
+          "cn": "做素菜",
+          "pinyin": "zuò sùcài",
+          "vi": "nấu món chay"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "蔬菜",
+            "pinyin": "shūcài",
+            "vi": "rau củ, nguyên liệu"
+          },
+          "difference": "Rau là nguyên liệu. Món có rau nhưng nấu với thịt chưa phải món chay."
+        }
+      ],
+      "grammar": [],
+      "notes": [
+        "Rau xào với thịt không còn là món chay."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w005",
+      "order": 5,
+      "word": "做法",
+      "pinyin": "zuòfǎ",
+      "pos": "Danh từ",
+      "meaning": "cách làm, cách chế biến",
+      "core": "Cách thực hiện một việc.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "菜的做法",
+            "pinyin": "cài de zuòfǎ",
+            "vi": "cách nấu món ăn"
+          },
+          "context": "Hỏi hoặc chia sẻ công thức trong bếp.",
+          "examples": [
+            {
+              "cn": "这道菜的做法很简单。",
+              "pinyin": "zhè dào cài de zuòfǎ hěn jiǎndān.",
+              "vi": "Món này nấu rất đơn giản."
+            },
+            {
+              "cn": "你知道茄子的做法吗？",
+              "pinyin": "nǐ zhīdao qiézi de zuòfǎ ma?",
+              "vi": "Bạn biết cách chế biến cà tím không?"
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "这种做法",
+            "pinyin": "zhèzhǒng zuòfǎ",
+            "vi": "cách xử lý này"
+          },
+          "context": "Nhận xét hành vi hay cách giải quyết việc cụ thể.",
+          "examples": [
+            {
+              "cn": "我理解他的做法。",
+              "pinyin": "wǒ lǐjiě tā de zuòfǎ.",
+              "vi": "Tôi hiểu cách làm của anh ấy."
+            },
+            {
+              "cn": "这种做法很公平。",
+              "pinyin": "zhèzhǒng zuòfǎ hěn gōngpíng.",
+              "vi": "Cách xử lý này rất công bằng."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Hỏi hoặc chia sẻ công thức trong bếp. Nhận xét hành vi hay cách giải quyết việc cụ thể.",
+      "example": {
+        "cn": "这道菜的做法很简单，你很快就能学会。",
+        "pinyin": "Zhè dào cài de zuòfǎ hěn jiǎndān, nǐ hěn kuài jiù néng xuéhuì.",
+        "vi": "Cách làm món này rất đơn giản, bạn rất nhanh sẽ học được thôi."
+      },
+      "collocations": [
+        {
+          "cn": "家常做法",
+          "pinyin": "jiācháng zuòfǎ",
+          "vi": "cách nấu tại nhà"
+        },
+        {
+          "cn": "菜的做法",
+          "pinyin": "cài de zuòfǎ",
+          "vi": "cách nấu món ăn"
+        },
+        {
+          "cn": "这种做法很对。",
+          "pinyin": "Zhè zhǒng zuòfǎ hěn duì.",
+          "vi": "Cách làm này rất đúng."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "办法",
+            "pinyin": "bànfǎ",
+            "vi": "biện pháp giải quyết"
+          },
+          "difference": "Cách làm mô tả quy trình thực hiện, còn biện pháp thường nhằm giải quyết khó khăn."
+        }
+      ],
+      "grammar": [],
+      "notes": [
+        "Khi hỏi công thức món ăn, dùng từ chỉ cách làm, tránh hỏi biện pháp giải quyết."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w006",
+      "order": 6,
+      "word": "茄子",
+      "pinyin": "qiézi",
+      "pos": "Danh từ",
+      "meaning": "cà tím",
+      "core": "Quả cà tím dùng làm thực phẩm.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "买茄子",
+            "pinyin": "mǎi qiézi",
+            "vi": "mua cà tím"
+          },
+          "context": "Chỉ nguyên liệu khi mua bán hoặc chọn rau.",
+          "examples": [
+            {
+              "cn": "我买了三根茄子。",
+              "pinyin": "wǒ mǎi le sān gēn qiézi.",
+              "vi": "Tôi mua ba quả cà tím."
+            },
+            {
+              "cn": "今天的茄子很新鲜。",
+              "pinyin": "jīntiān de qiézi hěn xīnxiān.",
+              "vi": "Cà tím hôm nay rất tươi."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "烧茄子",
+            "pinyin": "shāo qiézi",
+            "vi": "cà tím om"
+          },
+          "context": "Gọi tên món ăn bằng cách nấu đi trước nguyên liệu.",
+          "examples": [
+            {
+              "cn": "请来一份烧茄子。",
+              "pinyin": "qǐng lái yí fèn shāo qiézi.",
+              "vi": "Cho một phần cà tím om."
+            },
+            {
+              "cn": "奶奶喜欢吃蒸茄子。",
+              "pinyin": "nǎinai xǐhuan chī zhēng qiézi.",
+              "vi": "Bà thích ăn cà tím hấp."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Chỉ nguyên liệu khi mua bán hoặc chọn rau. Gọi tên món ăn bằng cách nấu đi trước nguyên liệu.",
+      "example": {
+        "cn": "我一连吃了一个星期茄子，现在一点儿也不想吃了。",
+        "pinyin": "Wǒ yìlián chī le yí ge xīngqī qiézi, xiànzài yìdiǎnr yě bù xiǎng chī le.",
+        "vi": "Tôi đã ăn cà tím liền một tuần lễ, giờ chẳng muốn ăn cà tím chút nào nữa."
+      },
+      "collocations": [
+        {
+          "cn": "炒茄子",
+          "pinyin": "chǎo qiézi",
+          "vi": "cà tím xào"
+        },
+        {
+          "cn": "烧茄子",
+          "pinyin": "shāo qiézi",
+          "vi": "cà tím om"
+        },
+        {
+          "cn": "鱼香茄子",
+          "pinyin": "yúxiāng qiézi",
+          "vi": "cà tím sốt hương cá"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "番茄",
+            "pinyin": "fānqié",
+            "vi": "cà chua"
+          },
+          "difference": "Cà tím và cà chua là hai loại quả khác nhau dù tên gọi cùng có một chữ."
+        }
+      ],
+      "grammar": [],
+      "notes": [
+        "Âm tiết thứ hai đọc nhẹ, không nhấn thanh ba."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w007",
+      "order": 7,
+      "word": "一连",
+      "pinyin": "yīlián",
+      "pos": "Phó từ",
+      "meaning": "liền một mạch, liên tục",
+      "core": "Liên tục không ngắt quãng.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "一连三天",
+            "pinyin": "yìlián sān tiān",
+            "vi": "ba ngày liền"
+          },
+          "context": "Nhấn mạnh khoảng thời gian liên tiếp không gián đoạn.",
+          "examples": [
+            {
+              "cn": "一连三天都下雨。",
+              "pinyin": "yìlián sān tiān dōu xià yǔ.",
+              "vi": "Mưa suốt ba ngày liền."
+            },
+            {
+              "cn": "他一连工作了十个小时。",
+              "pinyin": "tā yìlián gōngzuò le shí gè xiǎoshí.",
+              "vi": "Anh ấy làm việc liên tục mười tiếng."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "一连…次",
+            "pinyin": "yìlián…cì",
+            "vi": "liền…lần"
+          },
+          "context": "Đếm số lần một hành động lặp lại sát nhau.",
+          "examples": [
+            {
+              "cn": "她一连问了三次。",
+              "pinyin": "tā yìlián wèn le sān cì.",
+              "vi": "Cô ấy hỏi liền ba lần."
+            },
+            {
+              "cn": "我一连打了五个电话。",
+              "pinyin": "wǒ yìlián dǎ le wǔ gè diànhuà.",
+              "vi": "Tôi gọi liền năm cuộc điện thoại."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Nhấn mạnh khoảng thời gian liên tiếp không gián đoạn. Đếm số lần một hành động lặp lại sát nhau.",
+      "example": {
+        "cn": "一连好几个星期，他都没有跟家里人联系。",
+        "pinyin": "Yìlián hǎo jǐ ge xīngqī, tā dōu méiyǒu gēn jiālǐrén liánxì.",
+        "vi": "Liên tiếp mấy tuần liền, cậu ấy đều không liên lạc với người nhà."
+      },
+      "collocations": [
+        {
+          "cn": "一连三天",
+          "pinyin": "yìlián sān tiān",
+          "vi": "ba ngày liền"
+        },
+        {
+          "cn": "一连吃了五碗",
+          "pinyin": "yìlián chī le wǔ wǎn",
+          "vi": "ăn liền năm bát"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "一直",
+            "pinyin": "yìzhí",
+            "vi": "suốt, nhấn mạnh sự kéo dài"
+          },
+          "difference": "Dùng cách nói liên tiếp để nhấn số lần hoặc quãng liên tục, dùng cách nói kéo dài để nhấn trạng thái suốt thời gian đó."
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "一连…次",
+            "pinyin": "yìlián…cì",
+            "vi": "liền…lần"
+          },
+          "explanation": "Đếm số lần một hành động lặp lại sát nhau."
+        }
+      ],
+      "notes": [
+        "Nên nêu rõ số lần hoặc thời lượng sau từ này."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w008",
+      "order": 8,
+      "word": "空儿",
+      "pinyin": "kòngr",
+      "pos": "Danh từ",
+      "meaning": "thời gian rảnh rỗi",
+      "core": "Khoảng thời gian rảnh.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "有空儿",
+            "pinyin": "yǒu kòngr",
+            "vi": "có thời gian rảnh"
+          },
+          "context": "Hỏi lịch rảnh trước khi hẹn trong khẩu ngữ miền Bắc.",
+          "examples": [
+            {
+              "cn": "今晚你有空儿吗？",
+              "pinyin": "jīnwǎn nǐ yǒu kòngr ma?",
+              "vi": "Tối nay bạn có rảnh không?"
+            },
+            {
+              "cn": "我下午没空儿。",
+              "pinyin": "wǒ xiàwǔ méi kòngr.",
+              "vi": "Chiều tôi không rảnh."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "抽空儿",
+            "pinyin": "chōu kòngr",
+            "vi": "tranh thủ thời gian"
+          },
+          "context": "Nhờ ai dành ra ít phút trong lịch bận.",
+          "examples": [
+            {
+              "cn": "请抽空儿看看。",
+              "pinyin": "qǐng chōu kòngr kànkan.",
+              "vi": "Xin tranh thủ xem qua."
+            },
+            {
+              "cn": "我会抽空儿去看你。",
+              "pinyin": "wǒ huì chōu kòngr qù kàn nǐ.",
+              "vi": "Tôi sẽ tranh thủ đến thăm bạn."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Hỏi lịch rảnh trước khi hẹn trong khẩu ngữ miền Bắc. Nhờ ai dành ra ít phút trong lịch bận.",
+      "example": {
+        "cn": "有空儿给我写E-mail吧！明天下午两点以后我有空儿。",
+        "pinyin": "Yǒu kòngr gěi wǒ xiě E-mail ba! Míngtiān xiàwǔ liǎng diǎn yǐhòu wǒ yǒu kòngr.",
+        "vi": "Có thời gian rảnh thì viết E-mail cho mình nhé! Chiều mai sau 2 giờ mình rảnh."
+      },
+      "collocations": [
+        {
+          "cn": "有空儿",
+          "pinyin": "yǒu kòngr",
+          "vi": "có thời gian rảnh"
+        },
+        {
+          "cn": "儿",
+          "pinyin": "ér",
+          "vi": "hậu tố uốn lưỡi"
+        },
+        {
+          "cn": "没空儿",
+          "pinyin": "méi kòngr",
+          "vi": "không rảnh"
+        },
+        {
+          "cn": "抽空儿",
+          "pinyin": "chōu kòngr",
+          "vi": "tranh thủ lúc rảnh"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "时间",
+            "pinyin": "shíjiān",
+            "vi": "thời gian nói chung"
+          },
+          "difference": "Thời gian có thể là bất kỳ khoảng nào. Thời gian rảnh là phần có thể dành cho việc khác."
+        }
+      ],
+      "grammar": [],
+      "notes": [
+        "Đọc kòngr, tránh đọc kōng (trống rỗng)."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w009",
+      "order": 9,
+      "word": "恢复",
+      "pinyin": "huīfù",
+      "pos": "Động từ",
+      "meaning": "hồi phục, khôi phục",
+      "core": "Trở lại trạng thái trước đó.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "恢复健康",
+            "pinyin": "huīfù jiànkāng",
+            "vi": "hồi phục sức khỏe"
+          },
+          "context": "Dùng sau khi ốm, mổ hoặc nghỉ dưỡng.",
+          "examples": [
+            {
+              "cn": "妈妈已经恢复健康了。",
+              "pinyin": "māma yǐjīng huīfù jiànkāng le.",
+              "vi": "Mẹ đã khỏe lại rồi."
+            },
+            {
+              "cn": "他手术后恢复得很快。",
+              "pinyin": "tā shǒushù hòu huīfù de hěn kuài.",
+              "vi": "Sau mổ anh ấy hồi phục nhanh."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "恢复正常",
+            "pinyin": "huīfù zhèngcháng",
+            "vi": "trở lại bình thường"
+          },
+          "context": "Nói về hoạt động được nối lại sau gián đoạn.",
+          "examples": [
+            {
+              "cn": "交通恢复正常了。",
+              "pinyin": "jiāotōng huīfù zhèngcháng le.",
+              "vi": "Giao thông đã trở lại bình thường."
+            },
+            {
+              "cn": "明天恢复上课。",
+              "pinyin": "míngtiān huīfù shàngkè.",
+              "vi": "Ngày mai học lại."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Dùng sau khi ốm, mổ hoặc nghỉ dưỡng. Nói về hoạt động được nối lại sau gián đoạn.",
+      "example": {
+        "cn": "你爸爸身体恢复得越来越好，睡觉很好，吃得也挺多。",
+        "pinyin": "Nǐ bàba shēntǐ huīfù de yuè lái yuè hǎo, shuìjiào hěn hǎo, chī de yě tǐng duō.",
+        "vi": "Sức khỏe của bố con hồi phục ngày càng tốt, ngủ ngon, ăn cũng khá nhiều."
+      },
+      "collocations": [
+        {
+          "cn": "恢复健康",
+          "pinyin": "huīfù jiànkāng",
+          "vi": "hồi phục sức khỏe"
+        },
+        {
+          "cn": "恢复得很好",
+          "pinyin": "huīfù de hěn hǎo",
+          "vi": "hồi phục rất tốt"
+        },
+        {
+          "cn": "恢复工作",
+          "pinyin": "huīfù gōngzuò",
+          "vi": "trở lại làm việc"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "回复",
+            "pinyin": "huífù",
+            "vi": "trả lời tin nhắn"
+          },
+          "difference": "Hai từ gần âm. Một từ nói việc trở lại trạng thái cũ, từ kia chỉ việc hồi âm."
+        }
+      ],
+      "grammar": [],
+      "notes": [
+        "Phân biệt thanh một và thanh hai của âm đầu khi nghe."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w010",
+      "order": 10,
+      "word": "血压",
+      "pinyin": "xuèyā",
+      "pos": "Danh từ",
+      "meaning": "huyết áp",
+      "core": "Áp lực của máu lên thành mạch.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "量血压",
+            "pinyin": "liáng xuèyā",
+            "vi": "đo huyết áp"
+          },
+          "context": "Dùng khi kiểm tra sức khỏe tại nhà hay phòng khám.",
+          "examples": [
+            {
+              "cn": "护士给我量血压。",
+              "pinyin": "hùshì gěi wǒ liáng xuèyā.",
+              "vi": "Y tá đo huyết áp cho tôi."
+            },
+            {
+              "cn": "您量过血压吗？",
+              "pinyin": "nín liáng guo xuèyā ma?",
+              "vi": "Bác đã đo huyết áp chưa?"
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "血压高",
+            "pinyin": "xuèyā gāo",
+            "vi": "huyết áp cao"
+          },
+          "context": "Mô tả chỉ số thay đổi hoặc so với mức bình thường.",
+          "examples": [
+            {
+              "cn": "我的血压有点儿高。",
+              "pinyin": "wǒ de xuèyā yǒudiǎnr gāo.",
+              "vi": "Huyết áp của tôi hơi cao."
+            },
+            {
+              "cn": "他的血压降下来了。",
+              "pinyin": "tā de xuèyā jiàng xiàlái le.",
+              "vi": "Huyết áp của anh ấy giảm rồi."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Dùng khi kiểm tra sức khỏe tại nhà hay phòng khám. Mô tả chỉ số thay đổi hoặc so với mức bình thường.",
+      "example": {
+        "cn": "我的血压现在没那么高了，不过我还是每天吃药。",
+        "pinyin": "Wǒ de xuèyā xiànzài méi nàme gāo le, búguò wǒ háishi měitiān chī yào.",
+        "vi": "Huyết áp của mẹ bây giờ không cao như vậy nữa rồi, nhưng mẹ vẫn uống thuốc mỗi ngày."
+      },
+      "collocations": [
+        {
+          "cn": "量血压",
+          "pinyin": "liáng xuèyā",
+          "vi": "đo huyết áp"
+        },
+        {
+          "cn": "高血压",
+          "pinyin": "gāo xuèyā",
+          "vi": "cao huyết áp"
+        },
+        {
+          "cn": "低血压",
+          "pinyin": "dī xuèyā",
+          "vi": "huyết áp thấp"
+        },
+        {
+          "cn": "血压太高",
+          "pinyin": "xuèyā tài gāo",
+          "vi": "huyết áp quá cao"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "血糖",
+            "pinyin": "xuètáng",
+            "vi": "đường huyết"
+          },
+          "difference": "Huyết áp đo áp lực lên thành mạch, còn đường huyết chỉ nồng độ đường trong máu."
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "血压高或低",
+            "pinyin": "xuèyā gāo huò dī",
+            "vi": "huyết áp cao hoặc thấp"
+          },
+          "explanation": "Dùng cao hoặc thấp để miêu tả chỉ số huyết áp, tránh dùng nhiều hoặc ít."
+        }
+      ],
+      "notes": [
+        "Dùng cao hoặc thấp để miêu tả chỉ số huyết áp, tránh dùng nhiều hoặc ít."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w011",
+      "order": 11,
+      "word": "结婚",
+      "pinyin": "jié hūn",
+      "pos": "Động từ ly hợp",
+      "meaning": "kết hôn, cưới",
+      "core": "Xác lập quan hệ vợ chồng.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "跟…结婚",
+            "pinyin": "gēn…jiéhūn",
+            "vi": "kết hôn với…"
+          },
+          "context": "Nêu người bạn đời trước động từ ly hợp.",
+          "examples": [
+            {
+              "cn": "她想跟他结婚。",
+              "pinyin": "tā xiǎng gēn tā jiéhūn.",
+              "vi": "Cô ấy muốn kết hôn với anh ấy."
+            },
+            {
+              "cn": "你和谁结婚了？",
+              "pinyin": "nǐ hé shéi jiéhūn le?",
+              "vi": "Bạn đã kết hôn với ai?"
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "结婚多久",
+            "pinyin": "jiéhūn duōjiǔ",
+            "vi": "kết hôn bao lâu"
+          },
+          "context": "Hỏi mốc thời gian hay thời lượng hôn nhân.",
+          "examples": [
+            {
+              "cn": "你们结婚多久了？",
+              "pinyin": "nǐmen jiéhūn duōjiǔ le?",
+              "vi": "Hai bạn kết hôn bao lâu rồi?"
+            },
+            {
+              "cn": "我们去年结的婚。",
+              "pinyin": "wǒmen qùnián jié de hūn.",
+              "vi": "Chúng tôi cưới năm ngoái."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Nêu người bạn đời trước động từ ly hợp. Hỏi mốc thời gian hay thời lượng hôn nhân.",
+      "example": {
+        "cn": "你大哥打算明年和丽丽结婚。",
+        "pinyin": "Nǐ dàgē dǎsuàn míngnián hé Lìli jié hūn.",
+        "vi": "Anh cả của con dự định năm sau kết hôn với Lệ Lệ."
+      },
+      "collocations": [
+        {
+          "cn": "跟他结婚",
+          "pinyin": "gēn tā jié hūn",
+          "vi": "kết hôn với anh ấy"
+        },
+        {
+          "cn": "和丽丽结婚",
+          "pinyin": "hé Lìli jié hūn",
+          "vi": "kết hôn với Lệ Lệ"
+        },
+        {
+          "cn": "结过婚",
+          "pinyin": "jié guo hūn",
+          "vi": "từng kết hôn"
+        },
+        {
+          "cn": "结了两次婚",
+          "pinyin": "jié le liǎng cì hūn",
+          "vi": "đã kết hôn hai lần"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "婚礼",
+            "pinyin": "hūnlǐ",
+            "vi": "lễ cưới"
+          },
+          "difference": "Kết hôn là hành động xác lập quan hệ. Lễ cưới là sự kiện được tổ chức."
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "跟…结婚",
+            "pinyin": "gēn…jié hūn",
+            "vi": "kết hôn với…"
+          },
+          "explanation": "Đặt người cùng kết hôn sau giới từ chỉ người đồng hành và trước động từ."
+        }
+      ],
+      "notes": [
+        "Đặt người cùng kết hôn sau giới từ chỉ người đồng hành và trước động từ."
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "我结婚丽丽。",
+            "pinyin": "Wǒ jiéhūn Lìli.",
+            "vi": "Ý muốn nói tôi kết hôn với Lệ Lệ."
+          },
+          "correction": {
+            "cn": "我和丽丽结婚。",
+            "pinyin": "Wǒ hé Lìli jié hūn.",
+            "vi": "Tôi kết hôn với Lệ Lệ."
+          },
+          "explanation": "Đặt người cùng kết hôn sau giới từ chỉ người đồng hành và trước động từ."
+        }
+      ]
+    },
+    {
+      "id": "boya-01-w012",
+      "order": 12,
+      "word": "老板",
+      "pinyin": "lǎobǎn",
+      "pos": "Danh từ",
+      "meaning": "ông chủ, sếp",
+      "core": "Người chủ hoặc người đứng đầu nơi làm việc.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "店老板",
+            "pinyin": "diàn lǎobǎn",
+            "vi": "chủ tiệm"
+          },
+          "context": "Gọi trực tiếp người bán ở quán nhỏ, giọng thân mật.",
+          "examples": [
+            {
+              "cn": "老板，多少钱？",
+              "pinyin": "lǎobǎn, duōshǎo qián?",
+              "vi": "Chủ quán ơi, bao nhiêu tiền?"
+            },
+            {
+              "cn": "老板，请再来一碗。",
+              "pinyin": "lǎobǎn, qǐng zài lái yì wǎn.",
+              "vi": "Chủ quán ơi, cho thêm một bát."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "我的老板",
+            "pinyin": "wǒ de lǎobǎn",
+            "vi": "sếp của tôi"
+          },
+          "context": "Nhắc đến người thuê hoặc quản lý mình trong trò chuyện.",
+          "examples": [
+            {
+              "cn": "我的老板出差了。",
+              "pinyin": "wǒ de lǎobǎn chūchāi le.",
+              "vi": "Sếp tôi đi công tác rồi."
+            },
+            {
+              "cn": "我得先问老板。",
+              "pinyin": "wǒ děi xiān wèn lǎobǎn.",
+              "vi": "Tôi phải hỏi sếp trước."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Gọi trực tiếp người bán ở quán nhỏ, giọng thân mật. Nhắc đến người thuê hoặc quản lý mình trong trò chuyện.",
+      "example": {
+        "cn": "他和原来的老板吵架了，一生气就离开了那家公司。",
+        "pinyin": "Tā hé yuánlái de lǎobǎn chǎo jià le, yì shēngqì jiù líkāi le nà jiā gōngsī.",
+        "vi": "Anh ấy cãi nhau với ông chủ cũ, vừa nổi giận liền nghỉ việc ở công ty đó."
+      },
+      "collocations": [
+        {
+          "cn": "公司老板",
+          "pinyin": "gōngsī lǎobǎn",
+          "vi": "chủ công ty"
+        },
+        {
+          "cn": "老板，多少钱？",
+          "pinyin": "Lǎobǎn, duōshao qián?",
+          "vi": "Ông chủ ơi, bao nhiêu tiền?"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "经理",
+            "pinyin": "jīnglǐ",
+            "vi": "quản lý, có thể là người được thuê"
+          },
+          "difference": "Chủ có quyền sở hữu cơ sở, trong khi quản lý có thể là người được thuê điều hành."
+        }
+      ],
+      "grammar": [],
+      "notes": [
+        "Không mặc định mọi quản lý đều là chủ doanh nghiệp."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w013",
+      "order": 13,
+      "word": "吵架",
+      "pinyin": "chǎo jià",
+      "pos": "Động từ ly hợp",
+      "meaning": "cãi nhau",
+      "core": "Hai bên tranh cãi to tiếng.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "跟…吵架",
+            "pinyin": "gēn…chǎojià",
+            "vi": "cãi nhau với…"
+          },
+          "context": "Nêu hai bên tranh cãi trong quan hệ cá nhân.",
+          "examples": [
+            {
+              "cn": "他跟哥哥吵架了。",
+              "pinyin": "tā gēn gēge chǎojià le.",
+              "vi": "Anh ấy cãi nhau với anh trai."
+            },
+            {
+              "cn": "别和同学吵架。",
+              "pinyin": "bié hé tóngxué chǎojià.",
+              "vi": "Đừng cãi nhau với bạn học."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "吵了一架",
+            "pinyin": "chǎo le yí jià",
+            "vi": "cãi một trận"
+          },
+          "context": "Tách động từ để kể số trận hoặc trải nghiệm đã xảy ra.",
+          "examples": [
+            {
+              "cn": "我们昨天吵了一架。",
+              "pinyin": "wǒmen zuótiān chǎo le yí jià.",
+              "vi": "Hôm qua chúng tôi cãi nhau một trận."
+            },
+            {
+              "cn": "他们从来没吵过架。",
+              "pinyin": "tāmen cónglái méi chǎo guo jià.",
+              "vi": "Họ chưa từng cãi nhau."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Nêu hai bên tranh cãi trong quan hệ cá nhân. Tách động từ để kể số trận hoặc trải nghiệm đã xảy ra.",
+      "example": {
+        "cn": "他们俩从来没有和老板吵过架。",
+        "pinyin": "Tāmen liǎ cónglái méiyǒu hé lǎobǎn chǎo guo jià.",
+        "vi": "Hai người họ chưa bao giờ cãi nhau với ông chủ."
+      },
+      "collocations": [
+        {
+          "cn": "跟朋友吵架",
+          "pinyin": "gēn péngyou chǎo jià",
+          "vi": "cãi nhau với bạn"
+        },
+        {
+          "cn": "和某人吵架",
+          "pinyin": "hé mǒurén chǎo jià",
+          "vi": "cãi nhau với ai"
+        },
+        {
+          "cn": "吵了一架",
+          "pinyin": "chǎo le yí jià",
+          "vi": "đã cãi nhau một trận"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "争论",
+            "pinyin": "zhēnglùn",
+            "vi": "tranh luận, có thể ôn hòa"
+          },
+          "difference": "Cãi nhau thường có cảm xúc tiêu cực, tranh luận có thể chỉ nhằm làm sáng tỏ ý kiến."
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "跟…吵架",
+            "pinyin": "gēn…chǎojià",
+            "vi": "cãi nhau với…"
+          },
+          "explanation": "Nêu hai bên tranh cãi trong quan hệ cá nhân."
+        }
+      ],
+      "notes": [
+        "Không đặt người cùng cãi trực tiếp sau động từ ly hợp."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w014",
+      "order": 14,
+      "word": "生气",
+      "pinyin": "shēng qì",
+      "pos": "Động từ ly hợp",
+      "meaning": "tức giận, giận dỗi",
+      "core": "Cảm thấy tức giận.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "很生气",
+            "pinyin": "hěn shēngqì",
+            "vi": "rất tức giận"
+          },
+          "context": "Chỉ cảm xúc, không cần nêu người gây ra.",
+          "examples": [
+            {
+              "cn": "她现在很生气。",
+              "pinyin": "tā xiànzài hěn shēngqì.",
+              "vi": "Cô ấy đang rất giận."
+            },
+            {
+              "cn": "别生气了。",
+              "pinyin": "bié shēngqì le.",
+              "vi": "Đừng giận nữa."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "生…的气",
+            "pinyin": "shēng…de qì",
+            "vi": "giận ai"
+          },
+          "context": "Đặt người gây giận vào giữa hai phần của động từ.",
+          "examples": [
+            {
+              "cn": "你生我的气吗？",
+              "pinyin": "nǐ shēng wǒ de qì ma?",
+              "vi": "Bạn giận tôi à?"
+            },
+            {
+              "cn": "他还在生弟弟的气。",
+              "pinyin": "tā hái zài shēng dìdi de qì.",
+              "vi": "Anh ấy vẫn giận em trai."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Chỉ cảm xúc, không cần nêu người gây ra. Đặt người gây giận vào giữa hai phần của động từ.",
+      "example": {
+        "cn": "哥哥很生老板的气，所以离开了公司。",
+        "pinyin": "Gēge hěn shēng lǎobǎn de qì, suǒyǐ líkāi le gōngsī.",
+        "vi": "Anh trai rất giận ông chủ, vì thế đã rời khỏi công ty."
+      },
+      "collocations": [
+        {
+          "cn": "生他的气",
+          "pinyin": "shēng tā de qì",
+          "vi": "giận anh ấy"
+        },
+        {
+          "cn": "生老板的气",
+          "pinyin": "shēng lǎobǎn de qì",
+          "vi": "giận sếp"
+        },
+        {
+          "cn": "跟老板生气",
+          "pinyin": "gēn lǎobǎn shēngqì",
+          "vi": "giận sếp"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "发火",
+            "pinyin": "fā huǒ",
+            "vi": "nổi nóng ra mặt"
+          },
+          "difference": "Giận là cảm xúc bên trong. Nổi nóng cho thấy cảm xúc đã biểu lộ ra ngoài."
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "生…的气",
+            "pinyin": "shēng…de qì",
+            "vi": "giận ai"
+          },
+          "explanation": "Đặt người gây giận vào giữa hai phần của động từ."
+        }
+      ],
+      "notes": [
+        "Đặt người khiến mình giận ở giữa hai thành tố như trong cụm trên."
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "我生气老板。",
+            "pinyin": "Wǒ shēngqì lǎobǎn.",
+            "vi": "Ý muốn nói tôi giận sếp."
+          },
+          "correction": {
+            "cn": "我生老板的气。",
+            "pinyin": "Wǒ shēng lǎobǎn de qì.",
+            "vi": "Tôi giận sếp."
+          },
+          "explanation": "Đặt người khiến mình giận ở giữa hai thành tố như trong cụm trên."
+        }
+      ]
+    },
+    {
+      "id": "boya-01-w015",
+      "order": 15,
+      "word": "公司",
+      "pinyin": "gōngsī",
+      "pos": "Danh từ",
+      "meaning": "công ty",
+      "core": "Tổ chức kinh doanh.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "在公司",
+            "pinyin": "zài gōngsī",
+            "vi": "ở công ty"
+          },
+          "context": "Nêu nơi làm việc hoặc địa điểm hẹn.",
+          "examples": [
+            {
+              "cn": "我在公司等你。",
+              "pinyin": "wǒ zài gōngsī děng nǐ.",
+              "vi": "Tôi chờ bạn ở công ty."
+            },
+            {
+              "cn": "她在一家公司上班。",
+              "pinyin": "tā zài yì jiā gōngsī shàngbān.",
+              "vi": "Cô ấy làm ở một công ty."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "开公司",
+            "pinyin": "kāi gōngsī",
+            "vi": "mở công ty"
+          },
+          "context": "Nói về thành lập hoặc điều hành doanh nghiệp.",
+          "examples": [
+            {
+              "cn": "他想自己开公司。",
+              "pinyin": "tā xiǎng zìjǐ kāi gōngsī.",
+              "vi": "Anh ấy muốn tự mở công ty."
+            },
+            {
+              "cn": "这家公司是谁开的？",
+              "pinyin": "zhè jiā gōngsī shì shéi kāi de?",
+              "vi": "Ai mở công ty này?"
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Nêu nơi làm việc hoặc địa điểm hẹn. Nói về thành lập hoặc điều hành doanh nghiệp.",
+      "example": {
+        "cn": "他在一家合资公司找到了一份工作。",
+        "pinyin": "Tā zài yì jiā hézī gōngsī zhǎodào le yí fèn gōngzuò.",
+        "vi": "Cậu ấy đã tìm được một công việc ở một công ty liên doanh."
+      },
+      "collocations": [
+        {
+          "cn": "一家公司",
+          "pinyin": "yì jiā gōngsī",
+          "vi": "một công ty"
+        },
+        {
+          "cn": "开公司",
+          "pinyin": "kāi gōngsī",
+          "vi": "mở công ty"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "办公室",
+            "pinyin": "bàngōngshì",
+            "vi": "văn phòng làm việc"
+          },
+          "difference": "Công ty là tổ chức, văn phòng là nơi người ta làm việc."
+        }
+      ],
+      "grammar": [],
+      "notes": [
+        "Đừng nhầm tổ chức với căn phòng làm việc."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w016",
+      "order": 16,
+      "word": "份",
+      "pinyin": "fèn",
+      "pos": "Lượng từ",
+      "meaning": "phần, bản, suất (dùng cho công việc, quà, báo)",
+      "core": "Đơn vị đếm phần, suất hoặc bản.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "一份饭",
+            "pinyin": "yí fèn fàn",
+            "vi": "một suất cơm"
+          },
+          "context": "Đếm khẩu phần khi gọi món.",
+          "examples": [
+            {
+              "cn": "请给我一份炒饭。",
+              "pinyin": "qǐng gěi wǒ yí fèn chǎofàn.",
+              "vi": "Cho tôi một suất cơm rang."
+            },
+            {
+              "cn": "我们点了两份面。",
+              "pinyin": "wǒmen diǎn le liǎng fèn miàn.",
+              "vi": "Chúng tôi gọi hai phần mì."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "一份合同",
+            "pinyin": "yí fèn hétóng",
+            "vi": "một bản hợp đồng"
+          },
+          "context": "Đếm tài liệu theo bản hoàn chỉnh, không theo số tờ.",
+          "examples": [
+            {
+              "cn": "请打印两份合同。",
+              "pinyin": "qǐng dǎyìn liǎng fèn hétóng.",
+              "vi": "Hãy in hai bản hợp đồng."
+            },
+            {
+              "cn": "我收到一份报告。",
+              "pinyin": "wǒ shōudào yí fèn bàogào.",
+              "vi": "Tôi nhận được một bản báo cáo."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Đếm khẩu phần khi gọi món. Đếm tài liệu theo bản hoàn chỉnh, không theo số tờ.",
+      "example": {
+        "cn": "他准备在国内找一份需要用汉语的工作。",
+        "pinyin": "Tā zhǔnbèi zài guónèi zhǎo yí fèn xūyào yòng Hànyǔ de gōngzuò.",
+        "vi": "Cậu ấy chuẩn bị tìm một công việc cần dùng tiếng Trung ở trong nước."
+      },
+      "collocations": [
+        {
+          "cn": "一份工作",
+          "pinyin": "yí fèn gōngzuò",
+          "vi": "một công việc"
+        },
+        {
+          "cn": "一份礼物",
+          "pinyin": "yí fèn lǐwù",
+          "vi": "một món quà"
+        },
+        {
+          "cn": "一份报纸",
+          "pinyin": "yí fèn bàozhǐ",
+          "vi": "một tờ báo"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "张",
+            "pinyin": "zhāng",
+            "vi": "lượng từ cho tờ, vật phẳng"
+          },
+          "difference": "Đếm cả bản tài liệu hoặc suất ăn khác với đếm từng tờ giấy."
+        }
+      ],
+      "grammar": [],
+      "notes": [
+        "Một bộ tài liệu có thể gồm nhiều tờ, cần chọn đúng đơn vị."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w017",
+      "order": 17,
+      "word": "担心",
+      "pinyin": "dān xīn",
+      "pos": "Động từ ly hợp",
+      "meaning": "lo lắng",
+      "core": "Lo điều không hay có thể xảy ra.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "担心…",
+            "pinyin": "dānxīn…",
+            "vi": "lo rằng…"
+          },
+          "context": "Nêu sự việc có thể xảy ra sau động từ.",
+          "examples": [
+            {
+              "cn": "我担心会迟到。",
+              "pinyin": "wǒ dānxīn huì chídào.",
+              "vi": "Tôi lo sẽ đến muộn."
+            },
+            {
+              "cn": "她担心明天下雨。",
+              "pinyin": "tā dānxīn míngtiān xià yǔ.",
+              "vi": "Cô ấy lo ngày mai mưa."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "为…担心",
+            "pinyin": "wèi…dānxīn",
+            "vi": "lo cho…"
+          },
+          "context": "Nhấn mạnh người mà mình lo lắng cho.",
+          "examples": [
+            {
+              "cn": "别为我担心。",
+              "pinyin": "bié wèi wǒ dānxīn.",
+              "vi": "Đừng lo cho tôi."
+            },
+            {
+              "cn": "父母很为他担心。",
+              "pinyin": "fùmǔ hěn wèi tā dānxīn.",
+              "vi": "Bố mẹ rất lo cho anh ấy."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Nêu sự việc có thể xảy ra sau động từ. Nhấn mạnh người mà mình lo lắng cho.",
+      "example": {
+        "cn": "我有点儿为他担心，我们为她担了半天心。",
+        "pinyin": "Wǒ yǒudiǎnr wèi tā dānxīn, wǒmen wèi tā dān le bàntiān xīn.",
+        "vi": "Mẹ hơi lo lắng cho anh ấy, chúng tôi lo cho cô ấy cả buổi trời."
+      },
+      "collocations": [
+        {
+          "cn": "担心孩子",
+          "pinyin": "dānxīn háizi",
+          "vi": "lo cho con"
+        },
+        {
+          "cn": "为某人担心",
+          "pinyin": "wèi mǒurén dānxīn",
+          "vi": "lo cho ai"
+        },
+        {
+          "cn": "担心他找不到工作",
+          "pinyin": "dānxīn tā zhǎo bu dào gōngzuò",
+          "vi": "lo anh ấy không tìm được việc"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "关心",
+            "pinyin": "guānxīn",
+            "vi": "quan tâm, không nhất thiết lo lắng"
+          },
+          "difference": "Lo lắng hàm ý e ngại điều xấu, còn quan tâm có thể chỉ là hỏi han."
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "担心…",
+            "pinyin": "dānxīn…",
+            "vi": "lo rằng…"
+          },
+          "explanation": "Nêu sự việc có thể xảy ra sau động từ."
+        },
+        {
+          "pattern": {
+            "cn": "为…担心",
+            "pinyin": "wèi…dānxīn",
+            "vi": "lo cho…"
+          },
+          "explanation": "Nhấn mạnh người mà mình lo lắng cho."
+        }
+      ],
+      "notes": [
+        "Khi chỉ muốn cảm ơn sự quan tâm, không nên mặc định người kia bất an."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w018",
+      "order": 18,
+      "word": "电脑",
+      "pinyin": "diànnǎo",
+      "pos": "Danh từ",
+      "meaning": "máy vi tính",
+      "core": "Thiết bị máy tính.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "用电脑",
+            "pinyin": "yòng diànnǎo",
+            "vi": "dùng máy tính"
+          },
+          "context": "Nói về công cụ để học hoặc làm việc.",
+          "examples": [
+            {
+              "cn": "我用电脑写作业。",
+              "pinyin": "wǒ yòng diànnǎo xiě zuòyè.",
+              "vi": "Tôi dùng máy tính làm bài tập."
+            },
+            {
+              "cn": "你会用电脑吗？",
+              "pinyin": "nǐ huì yòng diànnǎo ma?",
+              "vi": "Bạn biết dùng máy tính không?"
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "修电脑",
+            "pinyin": "xiū diànnǎo",
+            "vi": "sửa máy tính"
+          },
+          "context": "Nói về tình trạng thiết bị khi cần hỗ trợ.",
+          "examples": [
+            {
+              "cn": "我的电脑坏了。",
+              "pinyin": "wǒ de diànnǎo huài le.",
+              "vi": "Máy tính của tôi hỏng rồi."
+            },
+            {
+              "cn": "谁会修电脑？",
+              "pinyin": "shéi huì xiū diànnǎo?",
+              "vi": "Ai biết sửa máy tính?"
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Nói về công cụ để học hoặc làm việc. Nói về tình trạng thiết bị khi cần hỗ trợ.",
+      "example": {
+        "cn": "前一段时间我的电脑坏了，所以到现在才回复。",
+        "pinyin": "Qián yí duàn shíjiān wǒ de diànnǎo huài le, suǒyǐ dào xiànzài cái huífù.",
+        "vi": "Thời gian trước máy tính của mình bị hỏng, nên đến bây giờ mới trả lời được."
+      },
+      "collocations": [
+        {
+          "cn": "笔记本电脑",
+          "pinyin": "bǐjìběn diànnǎo",
+          "vi": "máy tính xách tay"
+        },
+        {
+          "cn": "一台电脑",
+          "pinyin": "yì tái diànnǎo",
+          "vi": "một máy tính"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "手机",
+            "pinyin": "shǒujī",
+            "vi": "điện thoại di động"
+          },
+          "difference": "Máy tính và điện thoại đều lên mạng được, nhưng tên hai thiết bị không dùng thay nhau."
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "一台电脑",
+            "pinyin": "yì tái diànnǎo",
+            "vi": "một chiếc máy tính"
+          },
+          "explanation": "Đếm theo đơn vị máy, không đếm theo số bộ phận."
+        }
+      ],
+      "notes": [
+        "Đếm theo đơn vị máy, không đếm theo số bộ phận."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w019",
+      "order": 19,
+      "word": "回复",
+      "pinyin": "huífù",
+      "pos": "Động từ",
+      "meaning": "trả lời, hồi âm (thư, tin nhắn, đơn)",
+      "core": "Phản hồi thông tin đã nhận.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "回复邮件",
+            "pinyin": "huífù yóujiàn",
+            "vi": "trả lời thư"
+          },
+          "context": "Nêu tin nhắn hoặc thư cần phản hồi.",
+          "examples": [
+            {
+              "cn": "我刚回复了邮件。",
+              "pinyin": "wǒ gāng huífù le yóujiàn.",
+              "vi": "Tôi vừa trả lời thư."
+            },
+            {
+              "cn": "请尽快回复消息。",
+              "pinyin": "qǐng jǐnkuài huífù xiāoxi.",
+              "vi": "Xin trả lời tin nhắn sớm."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "等回复",
+            "pinyin": "děng huífù",
+            "vi": "chờ hồi âm"
+          },
+          "context": "Dùng như danh từ khi chờ câu trả lời chính thức.",
+          "examples": [
+            {
+              "cn": "我在等您的回复。",
+              "pinyin": "wǒ zài děng nín de huífù.",
+              "vi": "Tôi đang chờ hồi âm của ông."
+            },
+            {
+              "cn": "谢谢您的回复。",
+              "pinyin": "xièxie nín de huífù.",
+              "vi": "Cảm ơn ông đã hồi âm."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Nêu tin nhắn hoặc thư cần phản hồi. Dùng như danh từ khi chờ câu trả lời chính thức.",
+      "example": {
+        "cn": "朋友给你发了E-mail，你多长时间以后回复他们？",
+        "pinyin": "Péngyou gěi nǐ fā le E-mail, nǐ duō cháng shíjiān yǐhòu huífù tāmen?",
+        "vi": "Bạn bè gửi E-mail cho bạn, bao lâu sau thì bạn hồi âm cho họ?"
+      },
+      "collocations": [
+        {
+          "cn": "回复邮件",
+          "pinyin": "huífù yóujiàn",
+          "vi": "trả lời thư điện tử"
+        },
+        {
+          "cn": "回复短信",
+          "pinyin": "huífù duǎnxìn",
+          "vi": "trả lời tin nhắn"
+        },
+        {
+          "cn": "回复申请",
+          "pinyin": "huífù shēnqǐng",
+          "vi": "trả lời đơn đề nghị"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "恢复",
+            "pinyin": "huīfù",
+            "vi": "khôi phục trạng thái"
+          },
+          "difference": "Hồi âm hướng tới người gửi tin. Khôi phục hướng tới trạng thái trước đó."
+        }
+      ],
+      "grammar": [],
+      "notes": [
+        "Chú ý thanh hai của huí khi nói về hồi âm."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w020",
+      "order": 20,
+      "word": "发",
+      "pinyin": "fā",
+      "pos": "Động từ",
+      "meaning": "gửi (thư, tin nhắn, ảnh)",
+      "core": "Gửi thông tin đến người khác.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "给…发",
+            "pinyin": "gěi…fā",
+            "vi": "gửi cho…"
+          },
+          "context": "Nêu người nhận trước hành động gửi thông tin.",
+          "examples": [
+            {
+              "cn": "我给你发照片。",
+              "pinyin": "wǒ gěi nǐ fā zhàopiàn.",
+              "vi": "Tôi gửi ảnh cho bạn."
+            },
+            {
+              "cn": "她给老师发了邮件。",
+              "pinyin": "tā gěi lǎoshī fā le yóujiàn.",
+              "vi": "Cô ấy đã gửi thư cho giáo viên."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "发通知",
+            "pinyin": "fā tōngzhī",
+            "vi": "đăng thông báo"
+          },
+          "context": "Gửi chung cho một nhóm hoặc công bố trên mạng.",
+          "examples": [
+            {
+              "cn": "学校发了通知。",
+              "pinyin": "xuéxiào fā le tōngzhī.",
+              "vi": "Trường đã ra thông báo."
+            },
+            {
+              "cn": "他在群里发了消息。",
+              "pinyin": "tā zài qún lǐ fā le xiāoxi.",
+              "vi": "Anh ấy đăng tin trong nhóm."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Nêu người nhận trước hành động gửi thông tin. Gửi chung cho một nhóm hoặc công bố trên mạng.",
+      "example": {
+        "cn": "我昨天给爸爸妈妈发了一些我刚拍的照片。",
+        "pinyin": "Wǒ zuótiān gěi bàba māma fā le yìxiē wǒ gāng pāi de zhàopiàn.",
+        "vi": "Hôm qua tôi đã gửi cho bố mẹ một ít ảnh tôi vừa chụp."
+      },
+      "collocations": [
+        {
+          "cn": "发消息",
+          "pinyin": "fā xiāoxi",
+          "vi": "gửi tin nhắn"
+        },
+        {
+          "cn": "给某人发",
+          "pinyin": "gěi mǒurén fā",
+          "vi": "gửi cho ai"
+        },
+        {
+          "cn": "短信",
+          "pinyin": "duǎnxìn",
+          "vi": "tin nhắn"
+        },
+        {
+          "cn": "照片",
+          "pinyin": "zhàopiàn",
+          "vi": "ảnh"
+        },
+        {
+          "cn": "微信",
+          "pinyin": "Wēixìn",
+          "vi": "WeChat"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "寄",
+            "pinyin": "jì",
+            "vi": "gửi qua bưu điện"
+          },
+          "difference": "Gửi tin điện tử thường dùng động từ đang học. Gửi thư giấy hoặc bưu kiện thường dùng động từ bên trên."
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "给…发…",
+            "pinyin": "gěi…fā…",
+            "vi": "gửi cho ai thứ gì"
+          },
+          "explanation": "Nêu người nhận trước động từ gửi rồi mới nêu vật được gửi."
+        }
+      ],
+      "notes": [
+        "Nêu người nhận trước động từ gửi rồi mới nêu vật được gửi."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w021",
+      "order": 21,
+      "word": "肯定",
+      "pinyin": "kěndìng",
+      "pos": "Phó từ",
+      "meaning": "chắc chắn, khẳng định",
+      "core": "Biểu đạt độ chắc chắn cao.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "肯定会",
+            "pinyin": "kěndìng huì",
+            "vi": "chắc chắn sẽ"
+          },
+          "context": "Đặt trước vị ngữ để nói dự đoán với độ tin cậy cao.",
+          "examples": [
+            {
+              "cn": "他肯定会来。",
+              "pinyin": "tā kěndìng huì lái.",
+              "vi": "Anh ấy chắc chắn sẽ đến."
+            },
+            {
+              "cn": "你肯定能行。",
+              "pinyin": "nǐ kěndìng néng xíng.",
+              "vi": "Bạn nhất định làm được."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "肯定的回答",
+            "pinyin": "kěndìng de huídá",
+            "vi": "câu trả lời khẳng định"
+          },
+          "context": "Dùng khi mô tả thái độ dứt khoát hoặc xác nhận.",
+          "examples": [
+            {
+              "cn": "他给了肯定的回答。",
+              "pinyin": "tā gěi le kěndìng de huídá.",
+              "vi": "Anh ấy đã trả lời khẳng định."
+            },
+            {
+              "cn": "她的语气很肯定。",
+              "pinyin": "tā de yǔqì hěn kěndìng.",
+              "vi": "Giọng cô ấy rất quả quyết."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Đặt trước vị ngữ để nói dự đoán với độ tin cậy cao. Dùng khi mô tả thái độ dứt khoát hoặc xác nhận.",
+      "example": {
+        "cn": "知道我们在中国见到谁了吗？你肯定猜不到，是毛毛。",
+        "pinyin": "Zhīdào wǒmen zài Zhōngguó jiàndào shéi le ma? Nǐ kěndìng cāi bu dào, shì Máomao.",
+        "vi": "Biết tụi mình gặp ai ở Trung Quốc không? Cậu chắc chắn đoán không ra đâu, là Mao Mao đấy."
+      },
+      "collocations": [
+        {
+          "cn": "肯定会来",
+          "pinyin": "kěndìng huì lái",
+          "vi": "chắc chắn sẽ đến"
+        },
+        {
+          "cn": "明天肯定下雨。",
+          "pinyin": "Míngtiān kěndìng xiàyǔ.",
+          "vi": "Ngày mai chắc chắn mưa."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "可能",
+            "pinyin": "kěnéng",
+            "vi": "có thể, độ chắc chắn thấp hơn"
+          },
+          "difference": "Khi tin chắc thì nói khẳng định. Nếu còn phân vân, chỉ nên nêu khả năng."
+        }
+      ],
+      "grammar": [],
+      "notes": [
+        "Khi phủ định dự đoán, đặt phó từ trước phần phủ định."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w022",
+      "order": 22,
+      "word": "猜",
+      "pinyin": "cāi",
+      "pos": "Động từ",
+      "meaning": "đoán",
+      "core": "Đoán khi chưa đủ thông tin.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "猜一猜",
+            "pinyin": "cāi yi cāi",
+            "vi": "thử đoán"
+          },
+          "context": "Mời ai đoán khi chơi hoặc muốn tạo bất ngờ.",
+          "examples": [
+            {
+              "cn": "你猜谁来了？",
+              "pinyin": "nǐ cāi shéi lái le?",
+              "vi": "Bạn đoán ai đến nào?"
+            },
+            {
+              "cn": "大家猜一猜。",
+              "pinyin": "dàjiā cāi yi cāi.",
+              "vi": "Mọi người thử đoán đi."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "猜对",
+            "pinyin": "cāi duì",
+            "vi": "đoán đúng"
+          },
+          "context": "Thêm bổ ngữ sau động từ để nói kết quả.",
+          "examples": [
+            {
+              "cn": "你猜对了。",
+              "pinyin": "nǐ cāi duì le.",
+              "vi": "Bạn đoán đúng rồi."
+            },
+            {
+              "cn": "这次我又猜错了。",
+              "pinyin": "zhècì wǒ yòu cāi cuò le.",
+              "vi": "Lần này tôi lại đoán sai."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Mời ai đoán khi chơi hoặc muốn tạo bất ngờ. Thêm bổ ngữ sau động từ để nói kết quả.",
+      "example": {
+        "cn": "你猜对了！这次我真的猜错了。",
+        "pinyin": "Nǐ cāi duì le! Zhè cì wǒ zhēn de cāi cuò le.",
+        "vi": "Bạn đoán đúng rồi! Lần này tôi đoán sai thật rồi."
+      },
+      "collocations": [
+        {
+          "cn": "猜一猜",
+          "pinyin": "cāi yi cāi",
+          "vi": "thử đoán"
+        },
+        {
+          "cn": "猜对了",
+          "pinyin": "cāi duì le",
+          "vi": "đoán đúng rồi"
+        },
+        {
+          "cn": "猜错了",
+          "pinyin": "cāi cuò le",
+          "vi": "đoán sai rồi"
+        },
+        {
+          "cn": "猜不到",
+          "pinyin": "cāi bu dào",
+          "vi": "không đoán ra"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "猜对",
+            "pinyin": "cāi duì",
+            "vi": "đoán đúng"
+          },
+          "difference": "Đoán là hành động. Thêm bổ ngữ chỉ đúng mới xác nhận kết quả."
+        }
+      ],
+      "grammar": [],
+      "notes": [
+        "Đoán không mặc nhiên là đoán đúng, cần bổ ngữ chỉ kết quả."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w023",
+      "order": 23,
+      "word": "记得",
+      "pinyin": "jìde",
+      "pos": "Động từ",
+      "meaning": "nhớ (còn nhớ)",
+      "core": "Vẫn nhớ hoặc nhắc ai nhớ làm việc gì.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "还记得",
+            "pinyin": "hái jìde",
+            "vi": "vẫn còn nhớ"
+          },
+          "context": "Hỏi về ký ức hoặc thông tin từng biết.",
+          "examples": [
+            {
+              "cn": "你还记得我吗？",
+              "pinyin": "nǐ hái jìde wǒ ma?",
+              "vi": "Bạn còn nhớ tôi không?"
+            },
+            {
+              "cn": "我记得那天下雨。",
+              "pinyin": "wǒ jìde nà tiān xià yǔ.",
+              "vi": "Tôi nhớ hôm đó trời mưa."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "记得要",
+            "pinyin": "jìde yào",
+            "vi": "nhớ phải"
+          },
+          "context": "Nhắc người nghe thực hiện một việc sắp tới.",
+          "examples": [
+            {
+              "cn": "记得带伞。",
+              "pinyin": "jìde dài sǎn.",
+              "vi": "Nhớ mang ô."
+            },
+            {
+              "cn": "到家记得给我打电话。",
+              "pinyin": "dào jiā jìde gěi wǒ dǎ diànhuà.",
+              "vi": "Về nhà nhớ gọi cho tôi."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Hỏi về ký ức hoặc thông tin từng biết. Nhắc người nghe thực hiện một việc sắp tới.",
+      "example": {
+        "cn": "还记得吗？我们一起上汉语课的时候，毛毛老睡觉。",
+        "pinyin": "Hái jìde ma? Wǒmen yìqǐ shàng Hànyǔ kè de shíhou, Máomao lǎo shuìjiào.",
+        "vi": "Còn nhớ không? Hồi tụi mình học lớp tiếng Trung cùng nhau, Mao Mao toàn ngủ gật."
+      },
+      "collocations": [
+        {
+          "cn": "记得带书",
+          "pinyin": "jìde dài shū",
+          "vi": "nhớ mang sách"
+        },
+        {
+          "cn": "不记得",
+          "pinyin": "bú jìde",
+          "vi": "không nhớ"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "记住",
+            "pinyin": "jìzhù",
+            "vi": "ghi nhớ cho kỹ"
+          },
+          "difference": "Còn nhớ là trạng thái. Ghi nhớ nhấn mạnh việc giữ điều gì đó trong trí nhớ."
+        }
+      ],
+      "grammar": [],
+      "notes": [
+        "Phân biệt ký ức còn lưu với yêu cầu ghi nhớ từ bây giờ."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w024",
+      "order": 24,
+      "word": "毕业",
+      "pinyin": "bì yè",
+      "pos": "Động từ ly hợp",
+      "meaning": "tốt nghiệp",
+      "core": "Hoàn tất chương trình học.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "从…毕业",
+            "pinyin": "cóng…bìyè",
+            "vi": "tốt nghiệp từ…"
+          },
+          "context": "Đưa tên trường lên trước động từ để nói nơi tốt nghiệp.",
+          "examples": [
+            {
+              "cn": "她从北京大学毕业。",
+              "pinyin": "tā cóng Běijīng Dàxué bìyè.",
+              "vi": "Cô ấy tốt nghiệp Đại học Bắc Kinh."
+            },
+            {
+              "cn": "你从哪所学校毕业的？",
+              "pinyin": "nǐ cóng nǎ suǒ xuéxiào bìyè de?",
+              "vi": "Bạn tốt nghiệp trường nào?"
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "毕业后",
+            "pinyin": "bìyè hòu",
+            "vi": "sau khi tốt nghiệp"
+          },
+          "context": "Lấy lúc hoàn thành chương trình làm mốc kế hoạch.",
+          "examples": [
+            {
+              "cn": "毕业后我想工作。",
+              "pinyin": "bìyè hòu wǒ xiǎng gōngzuò.",
+              "vi": "Sau khi tốt nghiệp tôi muốn đi làm."
+            },
+            {
+              "cn": "他毕业后去了上海。",
+              "pinyin": "tā bìyè hòu qù le Shànghǎi.",
+              "vi": "Sau tốt nghiệp anh ấy đến Thượng Hải."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Đưa tên trường lên trước động từ để nói nơi tốt nghiệp. Lấy lúc hoàn thành chương trình làm mốc kế hoạch.",
+      "example": {
+        "cn": "大学毕业后，他去了中国学习汉语。",
+        "pinyin": "Dàxué bìyè hòu, tā qù le Zhōngguó xuéxí Hànyǔ.",
+        "vi": "Sau khi tốt nghiệp đại học, cậu ấy đã sang Trung Quốc học tiếng Trung."
+      },
+      "collocations": [
+        {
+          "cn": "大学毕业",
+          "pinyin": "dàxué bìyè",
+          "vi": "tốt nghiệp đại học"
+        },
+        {
+          "cn": "从北京大学毕业",
+          "pinyin": "cóng Běijīng Dàxué bìyè",
+          "vi": "tốt nghiệp Đại học Bắc Kinh"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "结业",
+            "pinyin": "jiéyè",
+            "vi": "hoàn tất khóa đào tạo"
+          },
+          "difference": "Tốt nghiệp gắn với hoàn thành chương trình và đạt điều kiện. Kết thúc khóa học chưa hẳn là tốt nghiệp."
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "从…毕业",
+            "pinyin": "cóng…bìyè",
+            "vi": "tốt nghiệp từ…"
+          },
+          "explanation": "Đưa tên trường lên trước động từ để nói nơi tốt nghiệp."
+        }
+      ],
+      "notes": [
+        "Không đặt tên trường làm tân ngữ trực tiếp sau động từ."
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "我毕业大学。",
+            "pinyin": "Wǒ bìyè dàxué.",
+            "vi": "Ý muốn nói tôi đã tốt nghiệp đại học."
+          },
+          "correction": {
+            "cn": "我大学毕业了。",
+            "pinyin": "Wǒ dàxué bìyè le.",
+            "vi": "Tôi đã tốt nghiệp đại học."
+          },
+          "explanation": "Không đặt tên trường làm tân ngữ trực tiếp sau động từ."
+        }
+      ]
+    },
+    {
+      "id": "boya-01-w025",
+      "order": 25,
+      "word": "设计",
+      "pinyin": "shèjì",
+      "pos": "Động từ",
+      "meaning": "thiết kế",
+      "core": "Lập phương án về hình thức hay công năng.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "设计衣服",
+            "pinyin": "shèjì yīfu",
+            "vi": "thiết kế quần áo"
+          },
+          "context": "Dùng như động từ khi sáng tạo mẫu sản phẩm.",
+          "examples": [
+            {
+              "cn": "姐姐设计衣服。",
+              "pinyin": "jiějie shèjì yīfu.",
+              "vi": "Chị tôi thiết kế quần áo."
+            },
+            {
+              "cn": "谁设计了这座桥？",
+              "pinyin": "shéi shèjì le zhè zuò qiáo?",
+              "vi": "Ai thiết kế cây cầu này?"
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "这个设计",
+            "pinyin": "zhè gè shèjì",
+            "vi": "thiết kế này"
+          },
+          "context": "Dùng như danh từ để nhận xét phương án đã có.",
+          "examples": [
+            {
+              "cn": "我喜欢这个设计。",
+              "pinyin": "wǒ xǐhuan zhè gè shèjì.",
+              "vi": "Tôi thích thiết kế này."
+            },
+            {
+              "cn": "这款手机的设计很简单。",
+              "pinyin": "zhè kuǎn shǒujī de shèjì hěn jiǎndān.",
+              "vi": "Thiết kế của mẫu điện thoại này rất đơn giản."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Dùng như động từ khi sáng tạo mẫu sản phẩm. Dùng như danh từ để nhận xét phương án đã có.",
+      "example": {
+        "cn": "他在一家广告设计公司工作。",
+        "pinyin": "Tā zài yì jiā guǎnggào shèjì gōngsī gōngzuò.",
+        "vi": "Anh ấy làm việc tại một công ty thiết kế quảng cáo."
+      },
+      "collocations": [
+        {
+          "cn": "设计图",
+          "pinyin": "shèjìtú",
+          "vi": "bản vẽ thiết kế"
+        },
+        {
+          "cn": "设计服装",
+          "pinyin": "shèjì fúzhuāng",
+          "vi": "thiết kế trang phục"
+        },
+        {
+          "cn": "设计房屋",
+          "pinyin": "shèjì fángwū",
+          "vi": "thiết kế nhà ở"
+        },
+        {
+          "cn": "设计广告",
+          "pinyin": "shèjì guǎnggào",
+          "vi": "thiết kế quảng cáo"
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "计划",
+            "pinyin": "jìhuà",
+            "vi": "kế hoạch, thường nhấn mạnh tiến trình"
+          },
+          "difference": "Thiết kế nhấn hình thức, chức năng. Kế hoạch thường nêu công việc và tiến độ."
+        }
+      ],
+      "grammar": [],
+      "notes": [
+        "Khi nói lịch trình, không tự động dùng động từ thiết kế."
+      ],
+      "mistakes": []
+    },
+    {
+      "id": "boya-01-w026",
+      "order": 26,
+      "word": "瘦",
+      "pinyin": "shòu",
+      "pos": "Tính từ",
+      "meaning": "gầy, ốm",
+      "core": "Ít thịt hoặc trở nên gầy hơn.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "很瘦",
+            "pinyin": "hěn shòu",
+            "vi": "rất gầy"
+          },
+          "context": "Mô tả vóc dáng hiện tại, nên tế nhị khi nhận xét người khác.",
+          "examples": [
+            {
+              "cn": "他又高又瘦。",
+              "pinyin": "tā yòu gāo yòu shòu.",
+              "vi": "Anh ấy vừa cao vừa gầy."
+            },
+            {
+              "cn": "这只猫很瘦。",
+              "pinyin": "zhè zhī māo hěn shòu.",
+              "vi": "Con mèo này rất gầy."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "瘦了",
+            "pinyin": "shòu le",
+            "vi": "gầy đi"
+          },
+          "context": "Nhấn mạnh thay đổi so với trước, có thể thêm số cân.",
+          "examples": [
+            {
+              "cn": "我最近瘦了。",
+              "pinyin": "wǒ zuìjìn shòu le.",
+              "vi": "Gần đây tôi gầy đi."
+            },
+            {
+              "cn": "他瘦了两公斤。",
+              "pinyin": "tā shòu le liǎng gōngjīn.",
+              "vi": "Anh ấy giảm hai ký."
+            }
+          ]
+        }
+      ],
+      "naturalUsage": "Mô tả vóc dáng hiện tại, nên tế nhị khi nhận xét người khác. Nhấn mạnh thay đổi so với trước, có thể thêm số cân.",
+      "example": {
+        "cn": "他虽然吃得很多，不过还是很瘦。",
+        "pinyin": "Tā suīrán chī de hěn duō, bùguò háishì hěn shòu.",
+        "vi": "Cậu ấy tuy ăn rất nhiều, nhưng vẫn rất gầy."
+      },
+      "collocations": [
+        {
+          "cn": "瘦了",
+          "pinyin": "shòu le",
+          "vi": "đã gầy đi"
+        },
+        {
+          "cn": "他很瘦。",
+          "pinyin": "Tā hěn shòu.",
+          "vi": "Anh ấy rất gầy."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "薄",
+            "pinyin": "báo",
+            "vi": "mỏng, chỉ độ dày vật thể"
+          },
+          "difference": "Gầy nói về vóc dáng. Mỏng dùng cho độ dày của vật."
+        }
+      ],
+      "grammar": [],
+      "notes": [
+        "Không dùng tính từ chỉ dáng người để nói tờ giấy mỏng."
+      ],
+      "mistakes": []
+    }
+  ],
+  "exercises": [
+    {
+      "id": "boya-01-q001",
+      "type": "context",
+      "related": [
+        "boya-01-w014"
+      ],
+      "question": "Câu nào diễn đạt đúng ý “Anh trai tôi rất giận sếp”?",
+      "explanation": "Động từ ly hợp cần đặt người gây giận giữa hai thành tố.",
+      "options": [
+        {
+          "cn": "我哥哥很生老板的气。",
+          "pinyin": "Wǒ gēge hěn shēng lǎobǎn de qì.",
+          "vi": "Anh tôi rất giận sếp.",
+          "feedback": "Đúng vị trí của người khiến anh ấy giận."
+        },
+        {
+          "cn": "我哥哥很生气老板。",
+          "pinyin": "Wǒ gēge hěn shēngqì lǎobǎn.",
+          "vi": "Ý định nói anh tôi rất giận sếp, sai vị trí.",
+          "feedback": "Không đặt người sau cả động từ ly hợp."
+        },
+        {
+          "cn": "我哥哥老板很生气。",
+          "pinyin": "Wǒ gēge lǎobǎn hěn shēngqì.",
+          "vi": "Sếp của anh tôi rất giận.",
+          "feedback": "Câu này có thể bị hiểu thành sếp của anh ấy rất giận."
+        }
+      ],
+      "answer": {
+        "cn": "我哥哥很生老板的气。",
+        "pinyin": "Wǒ gēge hěn shēng lǎobǎn de qì.",
+        "vi": "Anh tôi rất giận sếp."
+      }
+    },
+    {
+      "id": "boya-01-q002",
+      "type": "collocation",
+      "related": [
+        "boya-01-w011"
+      ],
+      "question": "Chọn từ phù hợp với cuộc hội thoại.",
+      "explanation": "Đặt người kết hôn cùng trước động từ, sau giới từ chỉ sự đồng hành.",
+      "options": [
+        {
+          "cn": "结婚",
+          "pinyin": "jié hūn",
+          "vi": "kết hôn",
+          "feedback": "Hợp với việc cùng nhau chuẩn bị lễ cưới."
+        },
+        {
+          "cn": "恢复",
+          "pinyin": "huīfù",
+          "vi": "hồi phục",
+          "feedback": "Hồi phục không phù hợp ngữ cảnh."
+        },
+        {
+          "cn": "设计",
+          "pinyin": "shèjì",
+          "vi": "thiết kế",
+          "feedback": "Thiết kế cần có sản phẩm cụ thể."
+        }
+      ],
+      "answer": {
+        "cn": "结婚",
+        "pinyin": "jié hūn",
+        "vi": "kết hôn"
+      },
+      "prompt": {
+        "cn": "你大哥打算什么时候和丽丽___？明年春节以后，他们现在已经开始准备了。",
+        "pinyin": "Nǐ dàgē dǎsuàn shénme shíhou hé Lìli ___? Míngnián Chūnjié yǐhòu, tāmen xiànzài yǐjīng kāishǐ zhǔnbèi le.",
+        "vi": "Anh bạn định khi nào ___ với Lệ Lệ? Sau Tết năm tới, họ đã bắt đầu chuẩn bị rồi."
+      }
+    },
+    {
+      "id": "boya-01-q003",
+      "type": "sentence",
+      "related": [
+        "boya-01-w003"
+      ],
+      "question": "Sắp xếp thành câu hoàn chỉnh.",
+      "explanation": "Đặt vế bổ sung sau ý đầu tiên để diễn đạt quan hệ tăng tiến.",
+      "answer": {
+        "cn": "中国菜里不仅有很多种素菜而且做法也特别多",
+        "pinyin": "Zhōngguó cài lǐ bùjǐn yǒu hěn duō zhǒng sùcài, érqiě zuòfǎ yě tèbié duō.",
+        "vi": "Trong món ăn Trung Quốc không những có rất nhiều loại món chay mà cách làm cũng đặc biệt nhiều."
+      },
+      "parts": [
+        {
+          "cn": "中国菜里",
+          "pinyin": "Zhōngguó cài lǐ",
+          "vi": "trong ẩm thực Trung Quốc"
+        },
+        {
+          "cn": "不仅",
+          "pinyin": "bùjǐn",
+          "vi": "không chỉ"
+        },
+        {
+          "cn": "有很多种",
+          "pinyin": "yǒu hěn duō zhǒng",
+          "vi": "có nhiều loại"
+        },
+        {
+          "cn": "素菜",
+          "pinyin": "sùcài",
+          "vi": "món chay"
+        },
+        {
+          "cn": "而且",
+          "pinyin": "érqiě",
+          "vi": "mà còn"
+        },
+        {
+          "cn": "做法也特别多",
+          "pinyin": "zuòfǎ yě tèbié duō",
+          "vi": "cách chế biến cũng rất đa dạng"
+        }
+      ]
+    },
+    {
+      "id": "boya-01-q004",
+      "type": "translation",
+      "related": [
+        "boya-01-w002"
+      ],
+      "question": "Dịch câu sau sang tiếng Trung.",
+      "explanation": "Dùng trạng từ chỉ mỗi ngày và đặt từ chuyển ý trước vị ngữ ở vế sau.",
+      "answer": {
+        "cn": "他天天吃素，身体却很好。",
+        "pinyin": "Tā tiāntiān chī sù, shēntǐ què hěn hǎo.",
+        "vi": "Anh ấy ngày nào cũng ăn chay, nhưng sức khỏe lại rất tốt."
+      },
+      "hints": [
+        {
+          "cn": "天天",
+          "pinyin": "tiāntiān",
+          "vi": "mỗi ngày"
+        },
+        {
+          "cn": "吃素",
+          "pinyin": "chī sù",
+          "vi": "ăn chay"
+        },
+        {
+          "cn": "却",
+          "pinyin": "què",
+          "vi": "thế mà"
+        },
+        {
+          "cn": "身体很好",
+          "pinyin": "shēntǐ hěn hǎo",
+          "vi": "sức khỏe rất tốt"
+        }
+      ]
+    },
+    {
+      "id": "boya-01-q005",
+      "type": "translation",
+      "related": [
+        "boya-01-w020"
+      ],
+      "question": "Dịch câu sau sang tiếng Trung.",
+      "explanation": "Đặt người nhận sau giới từ chỉ người nhận và trước động từ gửi.",
+      "answer": {
+        "cn": "我昨天给爸爸妈妈发了一些我刚拍的照片。",
+        "pinyin": "Wǒ zuótiān gěi bàba māma fā le yīxiē wǒ gāng pāi de zhàopiàn.",
+        "vi": "Hôm qua tôi đã gửi cho bố mẹ một ít ảnh tôi vừa chụp."
+      },
+      "hints": [
+        {
+          "cn": "给……发",
+          "pinyin": "gěi…fā",
+          "vi": "gửi cho"
+        },
+        {
+          "cn": "刚",
+          "pinyin": "gāng",
+          "vi": "vừa mới"
+        },
+        {
+          "cn": "照片",
+          "pinyin": "zhàopiàn",
+          "vi": "ảnh"
+        }
+      ],
+      "alternatives": [
+        {
+          "cn": "昨天我给爸爸妈妈发了一些我刚拍的照片。",
+          "pinyin": "Zuótiān wǒ gěi bàba māma fā le yìxiē wǒ gāng pāi de zhàopiàn.",
+          "vi": "Hôm qua tôi đã gửi cho bố mẹ một ít ảnh tôi vừa chụp."
+        }
+      ]
+    }
+  ]
+}
