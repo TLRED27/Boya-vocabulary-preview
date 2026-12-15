@@ -2621,7 +2621,14 @@
         "cn": "头两天我很忙。",
         "pinyin": "tóu liǎng tiān wǒ hěn máng.",
         "vi": "Hai ngày đầu tôi rất bận."
-      }
+      },
+      "hints": [
+        {
+          "cn": "头两天",
+          "pinyin": "tóu liǎng tiān",
+          "vi": "hai ngày đầu"
+        }
+      ]
     },
     {
       "id": "boya-02-q002",
@@ -2635,7 +2642,19 @@
         "cn": "请先办入学手续。",
         "pinyin": "qǐng xiān bàn rùxué shǒuxù.",
         "vi": "Xin làm thủ tục nhập học trước."
-      }
+      },
+      "hints": [
+        {
+          "cn": "入学",
+          "pinyin": "rùxué",
+          "vi": "nhập học"
+        },
+        {
+          "cn": "办…手续",
+          "pinyin": "bàn…shǒuxù",
+          "vi": "làm thủ tục"
+        }
+      ]
     },
     {
       "id": "boya-02-q003",
@@ -2649,7 +2668,14 @@
         "cn": "这里的手续很简单。",
         "pinyin": "zhèlǐ de shǒuxù hěn jiǎndān.",
         "vi": "Thủ tục ở đây rất đơn giản."
-      }
+      },
+      "hints": [
+        {
+          "cn": "手续",
+          "pinyin": "shǒuxù",
+          "vi": "thủ tục"
+        }
+      ]
     },
     {
       "id": "boya-02-q004",
@@ -2663,7 +2689,19 @@
         "cn": "治疗的过程很痛苦。",
         "pinyin": "zhìliáo de guòchéng hěn tòngkǔ.",
         "vi": "Quá trình điều trị rất đau đớn."
-      }
+      },
+      "hints": [
+        {
+          "cn": "痛苦",
+          "pinyin": "tòngkǔ",
+          "vi": "đau đớn"
+        },
+        {
+          "cn": "治疗",
+          "pinyin": "zhìliáo",
+          "vi": "điều trị"
+        }
+      ]
     },
     {
       "id": "boya-02-q005",
@@ -2677,7 +2715,19 @@
         "cn": "我每天上课前都预习。",
         "pinyin": "wǒ měitiān shàngkè qián dōu yùxí.",
         "vi": "Ngày nào tôi cũng chuẩn bị bài trước khi lên lớp."
-      }
+      },
+      "hints": [
+        {
+          "cn": "预习",
+          "pinyin": "yùxí",
+          "vi": "chuẩn bị bài trước"
+        },
+        {
+          "cn": "上课前",
+          "pinyin": "shàngkè qián",
+          "vi": "trước giờ học"
+        }
+      ]
     },
     {
       "id": "boya-02-q006",
@@ -2691,7 +2741,19 @@
         "cn": "演讲能锻炼胆量。",
         "pinyin": "yǎnjiǎng néng duànliàn dǎnliàng.",
         "vi": "Diễn thuyết có thể rèn sự mạnh dạn."
-      }
+      },
+      "hints": [
+        {
+          "cn": "锻炼",
+          "pinyin": "duànliàn",
+          "vi": "rèn luyện"
+        },
+        {
+          "cn": "胆量",
+          "pinyin": "dǎnliàng",
+          "vi": "sự mạnh dạn"
+        }
+      ]
     },
     {
       "id": "boya-02-q007",
@@ -2705,7 +2767,14 @@
         "cn": "最大的收获是友谊。",
         "pinyin": "zuìdà de shōuhuò shì yǒuyì.",
         "vi": "Điều quý nhất thu được là tình bạn."
-      }
+      },
+      "hints": [
+        {
+          "cn": "收获",
+          "pinyin": "shōuhuò",
+          "vi": "điều thu nhận được"
+        }
+      ]
     },
     {
       "id": "boya-02-q008",
@@ -2719,7 +2788,14 @@
         "cn": "首先洗手，然后吃饭。",
         "pinyin": "shǒuxiān xǐ shǒu, ránhòu chī fàn.",
         "vi": "Đầu tiên rửa tay, sau đó ăn cơm."
-      }
+      },
+      "hints": [
+        {
+          "cn": "首先…然后…",
+          "pinyin": "shǒuxiān…ránhòu…",
+          "vi": "đầu tiên… sau đó…"
+        }
+      ]
     },
     {
       "id": "boya-02-q009",
@@ -2733,7 +2809,19 @@
         "cn": "她的发音很准确。",
         "pinyin": "tā de fāyīn hěn zhǔnquè.",
         "vi": "Phát âm của cô ấy rất chuẩn."
-      }
+      },
+      "hints": [
+        {
+          "cn": "准确",
+          "pinyin": "zhǔnquè",
+          "vi": "chính xác"
+        },
+        {
+          "cn": "发音",
+          "pinyin": "fāyīn",
+          "vi": "phát âm"
+        }
+      ]
     },
     {
       "id": "boya-02-q010",
@@ -2747,7 +2835,14 @@
         "cn": "你听明白了吗？",
         "pinyin": "nǐ tīng míngbai le ma?",
         "vi": "Bạn nghe hiểu chưa?"
-      }
+      },
+      "hints": [
+        {
+          "cn": "听明白",
+          "pinyin": "tīng míngbai",
+          "vi": "nghe hiểu"
+        }
+      ]
     },
     {
       "id": "boya-02-q011",
@@ -2761,7 +2856,14 @@
         "cn": "我每晚做题。",
         "pinyin": "wǒ měiwǎn zuò tí.",
         "vi": "Tối nào tôi cũng làm bài tập."
-      }
+      },
+      "hints": [
+        {
+          "cn": "做题",
+          "pinyin": "zuò tí",
+          "vi": "làm bài tập"
+        }
+      ]
     },
     {
       "id": "boya-02-q012",
@@ -2775,7 +2877,14 @@
         "cn": "我爱运动，尤其是游泳。",
         "pinyin": "wǒ ài yùndòng, yóuqí shì yóuyǒng.",
         "vi": "Tôi thích thể thao, nhất là bơi."
-      }
+      },
+      "hints": [
+        {
+          "cn": "尤其是",
+          "pinyin": "yóuqí shì",
+          "vi": "nhất là"
+        }
+      ]
     },
     {
       "id": "boya-02-q013",
@@ -2789,7 +2898,14 @@
         "cn": "他们用土填坑。",
         "pinyin": "tāmen yòng tǔ tián kēng.",
         "vi": "Họ dùng đất lấp hố."
-      }
+      },
+      "hints": [
+        {
+          "cn": "填坑",
+          "pinyin": "tián kēng",
+          "vi": "lấp hố"
+        }
+      ]
     },
     {
       "id": "boya-02-q014",
@@ -2803,7 +2919,14 @@
         "cn": "她的阅读能力很强。",
         "pinyin": "tā de yuèdú nénglì hěn qiáng.",
         "vi": "Kỹ năng đọc của cô ấy rất tốt."
-      }
+      },
+      "hints": [
+        {
+          "cn": "阅读能力",
+          "pinyin": "yuèdú nénglì",
+          "vi": "khả năng đọc"
+        }
+      ]
     },
     {
       "id": "boya-02-q015",
@@ -2817,7 +2940,14 @@
         "cn": "他老是迟到。",
         "pinyin": "tā lǎoshì chídào.",
         "vi": "Anh ấy cứ đi muộn."
-      }
+      },
+      "hints": [
+        {
+          "cn": "老是",
+          "pinyin": "lǎoshì",
+          "vi": "cứ mãi"
+        }
+      ]
     },
     {
       "id": "boya-02-q016",
@@ -2831,7 +2961,14 @@
         "cn": "你瘦了不少。",
         "pinyin": "nǐ shòu le bùshǎo.",
         "vi": "Bạn gầy đi khá nhiều."
-      }
+      },
+      "hints": [
+        {
+          "cn": "不少",
+          "pinyin": "bùshǎo",
+          "vi": "khá nhiều"
+        }
+      ]
     },
     {
       "id": "boya-02-q017",
@@ -2845,7 +2982,14 @@
         "cn": "她是老师，同时也是作家。",
         "pinyin": "tā shì lǎoshī, tóngshí yě shì zuòjiā.",
         "vi": "Cô ấy là giáo viên, đồng thời là nhà văn."
-      }
+      },
+      "hints": [
+        {
+          "cn": "同时也是",
+          "pinyin": "tóngshí yě shì",
+          "vi": "đồng thời cũng là"
+        }
+      ]
     },
     {
       "id": "boya-02-q018",
@@ -2859,7 +3003,14 @@
         "cn": "我对这个软件很熟悉。",
         "pinyin": "wǒ duì zhè gè ruǎnjiàn hěn shúxī.",
         "vi": "Tôi rất quen phần mềm này."
-      }
+      },
+      "hints": [
+        {
+          "cn": "对…熟悉",
+          "pinyin": "duì…shúxī",
+          "vi": "quen thuộc với…"
+        }
+      ]
     },
     {
       "id": "boya-02-q019",
@@ -2873,7 +3024,14 @@
         "cn": "我们要保护环境。",
         "pinyin": "wǒmen yào bǎohù huánjìng.",
         "vi": "Chúng ta cần bảo vệ môi trường."
-      }
+      },
+      "hints": [
+        {
+          "cn": "保护环境",
+          "pinyin": "bǎohù huánjìng",
+          "vi": "bảo vệ môi trường"
+        }
+      ]
     },
     {
       "id": "boya-02-q020",
@@ -2887,7 +3045,19 @@
         "cn": "你适应大学生活了吗？",
         "pinyin": "nǐ shìyìng dàxué shēnghuó le ma?",
         "vi": "Bạn đã quen cuộc sống đại học chưa?"
-      }
+      },
+      "hints": [
+        {
+          "cn": "适应",
+          "pinyin": "shìyìng",
+          "vi": "thích nghi với"
+        },
+        {
+          "cn": "大学生活",
+          "pinyin": "dàxué shēnghuó",
+          "vi": "cuộc sống đại học"
+        }
+      ]
     },
     {
       "id": "boya-02-q021",
@@ -2901,7 +3071,14 @@
         "cn": "考试比想象中容易。",
         "pinyin": "kǎoshì bǐ xiǎngxiàng zhōng róngyì.",
         "vi": "Bài thi dễ hơn tôi hình dung."
-      }
+      },
+      "hints": [
+        {
+          "cn": "比想象中…",
+          "pinyin": "bǐ xiǎngxiàng zhōng…",
+          "vi": "… hơn hình dung"
+        }
+      ]
     },
     {
       "id": "boya-02-q022",
@@ -2915,7 +3092,14 @@
         "cn": "我用手机上网。",
         "pinyin": "wǒ yòng shǒujī shàngwǎng.",
         "vi": "Tôi dùng điện thoại lên mạng."
-      }
+      },
+      "hints": [
+        {
+          "cn": "上网",
+          "pinyin": "shàngwǎng",
+          "vi": "lên mạng"
+        }
+      ]
     },
     {
       "id": "boya-02-q023",
@@ -2929,7 +3113,19 @@
         "cn": "请遵守交通规则。",
         "pinyin": "qǐng zūnshǒu jiāotōng guīzé.",
         "vi": "Hãy tuân thủ luật giao thông."
-      }
+      },
+      "hints": [
+        {
+          "cn": "交通规则",
+          "pinyin": "jiāotōng guīzé",
+          "vi": "luật giao thông"
+        },
+        {
+          "cn": "遵守",
+          "pinyin": "zūnshǒu",
+          "vi": "tuân thủ"
+        }
+      ]
     },
     {
       "id": "boya-02-q024",
@@ -2943,7 +3139,14 @@
         "cn": "爷爷每天逛公园。",
         "pinyin": "yéye měitiān guàng gōngyuán.",
         "vi": "Ông dạo công viên mỗi ngày."
-      }
+      },
+      "hints": [
+        {
+          "cn": "逛公园",
+          "pinyin": "guàng gōngyuán",
+          "vi": "đi dạo công viên"
+        }
+      ]
     },
     {
       "id": "boya-02-q025",
@@ -2957,7 +3160,14 @@
         "cn": "办法很多。例如，你可以坐车。",
         "pinyin": "bànfǎ hěn duō. lìrú, nǐ kěyǐ zuò chē.",
         "vi": "Có nhiều cách. Ví dụ, bạn có thể đi xe."
-      }
+      },
+      "hints": [
+        {
+          "cn": "例如",
+          "pinyin": "lìrú",
+          "vi": "ví dụ như"
+        }
+      ]
     },
     {
       "id": "boya-02-q026",
@@ -2971,7 +3181,14 @@
         "cn": "这里可以砍价吗？",
         "pinyin": "zhèlǐ kěyǐ kǎnjià ma?",
         "vi": "Ở đây có được mặc cả không?"
-      }
+      },
+      "hints": [
+        {
+          "cn": "砍价",
+          "pinyin": "kǎnjià",
+          "vi": "mặc cả"
+        }
+      ]
     },
     {
       "id": "boya-02-q027",
@@ -2985,7 +3202,19 @@
         "cn": "国际航班在哪里办手续？",
         "pinyin": "guójì hángbān zài nǎlǐ bàn shǒuxù?",
         "vi": "Làm thủ tục chuyến bay quốc tế ở đâu?"
-      }
+      },
+      "hints": [
+        {
+          "cn": "国际航班",
+          "pinyin": "guójì hángbān",
+          "vi": "chuyến bay quốc tế"
+        },
+        {
+          "cn": "办手续",
+          "pinyin": "bàn shǒuxù",
+          "vi": "làm thủ tục"
+        }
+      ]
     },
     {
       "id": "boya-02-q028",
@@ -2999,7 +3228,19 @@
         "cn": "请带上必要的证件。",
         "pinyin": "qǐng dài shàng bìyào de zhèngjiàn.",
         "vi": "Hãy mang theo giấy tờ cần thiết."
-      }
+      },
+      "hints": [
+        {
+          "cn": "必要的",
+          "pinyin": "bìyào de",
+          "vi": "cần thiết"
+        },
+        {
+          "cn": "证件",
+          "pinyin": "zhèngjiàn",
+          "vi": "giấy tờ"
+        }
+      ]
     },
     {
       "id": "boya-02-q029",
@@ -3013,7 +3254,19 @@
         "cn": "老师们在交流教学经验。",
         "pinyin": "lǎoshīmen zài jiāoliú jiàoxué jīngyàn.",
         "vi": "Các giáo viên đang trao đổi kinh nghiệm giảng dạy."
-      }
+      },
+      "hints": [
+        {
+          "cn": "交流",
+          "pinyin": "jiāoliú",
+          "vi": "trao đổi"
+        },
+        {
+          "cn": "教学经验",
+          "pinyin": "jiàoxué jīngyàn",
+          "vi": "kinh nghiệm giảng dạy"
+        }
+      ]
     },
     {
       "id": "boya-02-q030",
@@ -3027,7 +3280,14 @@
         "cn": "我哥是个电脑通。",
         "pinyin": "wǒ gē shì gè diànnǎotōng.",
         "vi": "Anh tôi rất rành máy tính."
-      }
+      },
+      "hints": [
+        {
+          "cn": "电脑通",
+          "pinyin": "diànnǎotōng",
+          "vi": "người am hiểu máy tính"
+        }
+      ]
     }
   ]
 }

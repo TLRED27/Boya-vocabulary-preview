@@ -8030,7 +8030,14 @@
         "vi": "Nếu ngày mai mưa, chúng tôi sẽ ở nhà."
       },
       "explanation": "Dùng từ trọng tâm rúguǒ theo cấu trúc đã học. Dùng khi nêu kế hoạch hoặc kết quả phụ thuộc vào một điều kiện; thường có từ nối chỉ kết quả ở vế sau.",
-      "alternatives": []
+      "alternatives": [],
+      "hints": [
+        {
+          "cn": "如果…就…",
+          "pinyin": "rúguǒ…jiù…",
+          "vi": "nếu… thì…"
+        }
+      ]
     },
     {
       "id": "boya-03-q182",
@@ -8050,6 +8057,18 @@
           "cn": "请把你的电话号码告诉我。",
           "pinyin": "Qǐng bǎ nǐ de diànhuà hàomǎ gàosu wǒ.",
           "vi": "Hãy cho tôi biết số điện thoại của bạn."
+        }
+      ],
+      "hints": [
+        {
+          "cn": "告诉",
+          "pinyin": "gàosu",
+          "vi": "cho biết"
+        },
+        {
+          "cn": "电话号码",
+          "pinyin": "diànhuà hàomǎ",
+          "vi": "số điện thoại"
         }
       ]
     },
@@ -8072,6 +8091,18 @@
           "pinyin": "Wǒ wǎnshang jīngcháng gēn shìyǒu liáo tiānr.",
           "vi": "Buổi tối tôi thường trò chuyện với bạn cùng phòng."
         }
+      ],
+      "hints": [
+        {
+          "cn": "跟…聊天儿",
+          "pinyin": "gēn…liáo tiānr",
+          "vi": "trò chuyện với…"
+        },
+        {
+          "cn": "室友",
+          "pinyin": "shìyǒu",
+          "vi": "bạn cùng phòng"
+        }
       ]
     },
     {
@@ -8087,7 +8118,19 @@
         "vi": "Hãy làm động tác theo giáo viên."
       },
       "explanation": "Dùng từ trọng tâm dòngzuò theo cấu trúc đã học. Dùng trong học thể dục, biểu diễn và luyện tập động tác.",
-      "alternatives": []
+      "alternatives": [],
+      "hints": [
+        {
+          "cn": "做动作",
+          "pinyin": "zuò dòngzuò",
+          "vi": "làm động tác"
+        },
+        {
+          "cn": "跟着",
+          "pinyin": "gēnzhe",
+          "vi": "làm theo"
+        }
+      ]
     },
     {
       "id": "boya-03-q185",
@@ -8107,6 +8150,13 @@
           "cn": "对不起，请再重复一遍。",
           "pinyin": "Duìbuqǐ, qǐng zài chóngfù yí biàn.",
           "vi": "Xin lỗi, hãy nhắc lại một lần nữa."
+        }
+      ],
+      "hints": [
+        {
+          "cn": "重复一遍",
+          "pinyin": "chóngfù yí biàn",
+          "vi": "nhắc lại một lần"
         }
       ]
     },
@@ -8129,6 +8179,13 @@
           "pinyin": "Māma qīngqīng mō le mō háizi de tóu.",
           "vi": "Mẹ xoa nhẹ đầu đứa trẻ."
         }
+      ],
+      "hints": [
+        {
+          "cn": "摸了摸",
+          "pinyin": "mō le mō",
+          "vi": "xoa nhẹ một chút"
+        }
       ]
     },
     {
@@ -8144,7 +8201,14 @@
         "vi": "Thưa thầy cô, xin giải thích giúp em từ này."
       },
       "explanation": "Dùng từ trọng tâm jiěshì theo cấu trúc đã học. Dùng khi lịch sự đề nghị làm rõ điều chưa hiểu.",
-      "alternatives": []
+      "alternatives": [],
+      "hints": [
+        {
+          "cn": "解释一下",
+          "pinyin": "jiěshì yíxià",
+          "vi": "giải thích một chút"
+        }
+      ]
     },
     {
       "id": "boya-03-q188",
@@ -8165,6 +8229,18 @@
           "pinyin": "Wǒ jīntiān méiyǒu kòng, nǐ néng tì wǒ qù ma?",
           "vi": "Hôm nay tôi không rảnh, bạn có thể đi thay tôi không?"
         }
+      ],
+      "hints": [
+        {
+          "cn": "替我",
+          "pinyin": "tì wǒ",
+          "vi": "thay tôi"
+        },
+        {
+          "cn": "没空",
+          "pinyin": "méi kòng",
+          "vi": "không rảnh"
+        }
       ]
     },
     {
@@ -8180,7 +8256,14 @@
         "vi": "Mẹ đang xào thức ăn trong bếp."
       },
       "explanation": "Dùng từ trọng tâm chǎo theo cấu trúc đã học. Dùng khi nấu các món xào từ rau, thịt hoặc nguyên liệu khác.",
-      "alternatives": []
+      "alternatives": [],
+      "hints": [
+        {
+          "cn": "炒菜",
+          "pinyin": "chǎo cài",
+          "vi": "xào thức ăn"
+        }
+      ]
     },
     {
       "id": "boya-03-q190",
@@ -8200,6 +8283,18 @@
           "cn": "老师教给我们一个有用的方法。",
           "pinyin": "Lǎoshī jiāo gěi wǒmen yí ge yǒuyòng de fāngfǎ.",
           "vi": "Giáo viên dạy chúng tôi một phương pháp hữu ích."
+        }
+      ],
+      "hints": [
+        {
+          "cn": "有用的",
+          "pinyin": "yǒuyòng de",
+          "vi": "hữu ích"
+        },
+        {
+          "cn": "方法",
+          "pinyin": "fāngfǎ",
+          "vi": "phương pháp"
         }
       ]
     },
@@ -8222,6 +8317,18 @@
           "pinyin": "Wǒ fēicháng gǎnjī nǐ yìzhí bāngzhù wǒ.",
           "vi": "Tôi vô cùng biết ơn vì bạn luôn giúp đỡ tôi."
         }
+      ],
+      "hints": [
+        {
+          "cn": "感激",
+          "pinyin": "gǎnjī",
+          "vi": "biết ơn"
+        },
+        {
+          "cn": "一直",
+          "pinyin": "yìzhí",
+          "vi": "luôn luôn"
+        }
       ]
     },
     {
@@ -8242,6 +8349,13 @@
           "cn": "你可以帮我一个忙吗？",
           "pinyin": "Nǐ kěyǐ bāng wǒ yí ge máng ma?",
           "vi": "Bạn có thể giúp tôi một việc không?"
+        }
+      ],
+      "hints": [
+        {
+          "cn": "帮…一个忙",
+          "pinyin": "bāng…yí ge máng",
+          "vi": "giúp… một việc"
         }
       ]
     },
@@ -8264,6 +8378,18 @@
           "pinyin": "Shàngkè shí, wǒmen dōu shuō pǔtōnghuà.",
           "vi": "Trong giờ học chúng tôi đều nói tiếng Phổ thông."
         }
+      ],
+      "hints": [
+        {
+          "cn": "普通话",
+          "pinyin": "pǔtōnghuà",
+          "vi": "tiếng Phổ thông"
+        },
+        {
+          "cn": "上课的时候",
+          "pinyin": "shàngkè de shíhou",
+          "vi": "trong giờ học"
+        }
       ]
     },
     {
@@ -8279,7 +8405,19 @@
         "vi": "Tôi đã từng đến Bắc Kinh hai lần."
       },
       "explanation": "Dùng từ trọng tâm céngjīng theo cấu trúc đã học. Dùng khi kể trải nghiệm trong quá khứ, thường đi với trợ từ kinh nghiệm.",
-      "alternatives": []
+      "alternatives": [],
+      "hints": [
+        {
+          "cn": "曾经…过",
+          "pinyin": "céngjīng…guo",
+          "vi": "đã từng…"
+        },
+        {
+          "cn": "两次",
+          "pinyin": "liǎng cì",
+          "vi": "hai lần"
+        }
+      ]
     },
     {
       "id": "boya-03-q195",
@@ -8294,7 +8432,14 @@
         "vi": "Học sinh này rất ham học."
       },
       "explanation": "Dùng từ trọng tâm hào theo cấu trúc đã học. Dùng nhận xét tích cực về người thích học hỏi; đây không phải nghĩa tốt của âm đọc thanh ba.",
-      "alternatives": []
+      "alternatives": [],
+      "hints": [
+        {
+          "cn": "好学",
+          "pinyin": "hàoxué",
+          "vi": "ham học"
+        }
+      ]
     },
     {
       "id": "boya-03-q196",
@@ -8314,6 +8459,18 @@
           "cn": "由于下了大雨，比赛取消了。",
           "pinyin": "Yóuyú xià le dà yǔ, bǐsài qǔxiāo le.",
           "vi": "Do trời mưa lớn nên trận đấu bị hủy."
+        }
+      ],
+      "hints": [
+        {
+          "cn": "由于",
+          "pinyin": "yóuyú",
+          "vi": "do, bởi vì"
+        },
+        {
+          "cn": "取消",
+          "pinyin": "qǔxiāo",
+          "vi": "hủy bỏ"
         }
       ]
     },
@@ -8336,6 +8493,13 @@
           "pinyin": "Wǒmen yǒu zúgòu de shíjiān lái zhǔnbèi kǎoshì.",
           "vi": "Chúng ta có đủ thời gian để chuẩn bị kỳ thi."
         }
+      ],
+      "hints": [
+        {
+          "cn": "足够的时间",
+          "pinyin": "zúgòu de shíjiān",
+          "vi": "đủ thời gian"
+        }
       ]
     },
     {
@@ -8356,6 +8520,18 @@
           "cn": "经理主持明天的会议。",
           "pinyin": "Jīnglǐ zhǔchí míngtiān de huìyì.",
           "vi": "Quản lý chủ trì cuộc họp ngày mai."
+        }
+      ],
+      "hints": [
+        {
+          "cn": "由…主持",
+          "pinyin": "yóu…zhǔchí",
+          "vi": "do… chủ trì"
+        },
+        {
+          "cn": "经理",
+          "pinyin": "jīnglǐ",
+          "vi": "quản lý"
         }
       ]
     },
@@ -8378,6 +8554,18 @@
           "pinyin": "Wǒmen lái yì pán gǔlǎoròu ba.",
           "vi": "Chúng ta gọi một đĩa thịt heo chua ngọt nhé."
         }
+      ],
+      "hints": [
+        {
+          "cn": "古老肉",
+          "pinyin": "gǔlǎoròu",
+          "vi": "thịt heo xào chua ngọt"
+        },
+        {
+          "cn": "一盘",
+          "pinyin": "yì pán",
+          "vi": "một đĩa"
+        }
       ]
     },
     {
@@ -8398,6 +8586,13 @@
           "cn": "请来一盘西红柿炒鸡蛋。",
           "pinyin": "Qǐng lái yì pán xīhóngshì chǎo jīdàn.",
           "vi": "Cho chúng tôi một đĩa trứng xào cà chua."
+        }
+      ],
+      "hints": [
+        {
+          "cn": "西红柿炒鸡蛋",
+          "pinyin": "xīhóngshì chǎo jīdàn",
+          "vi": "trứng xào cà chua"
         }
       ]
     },

@@ -42,6 +42,26 @@
               "vi": "Cô ấy thích viết nhật ký bằng tiếng Trung."
             }
           ]
+        },
+        {
+          "phrase": {
+            "cn": "记日记",
+            "pinyin": "jì rìjì",
+            "vi": "ghi nhật ký"
+          },
+          "context": "Dùng khi kể về việc đều đặn ghi lại trải nghiệm, kể cả trong chuyến đi.",
+          "examples": [
+            {
+              "cn": "旅行时，我每天晚上都记日记。",
+              "pinyin": "Lǚxíng shí, wǒ měitiān wǎnshang dōu jì rìjì.",
+              "vi": "Khi đi du lịch, tối nào tôi cũng ghi nhật ký."
+            },
+            {
+              "cn": "她从小学就开始记日记了。",
+              "pinyin": "Tā cóng xiǎoxué jiù kāishǐ jì rìjì le.",
+              "vi": "Cô ấy bắt đầu ghi nhật ký từ hồi tiểu học."
+            }
+          ]
         }
       ],
       "collocations": [
@@ -49,6 +69,11 @@
           "cn": "写日记",
           "pinyin": "xiě rìjì",
           "vi": "viết nhật ký"
+        },
+        {
+          "cn": "记日记",
+          "pinyin": "jì rìjì",
+          "vi": "ghi nhật ký"
         }
       ],
       "comparisons": [
@@ -86,9 +111,14 @@
             "pinyin": "Yì piān rìjì.",
             "vi": "Một bài nhật ký."
           },
-          "explanation": "Khi đếm từng bài viết, không dùng đơn vị đếm cả cuốn."
+          "explanation": "Cụm đầu đúng khi nói về một cuốn sổ. Nếu muốn đếm một bài viết trong nhật ký, dùng lượng từ đếm bài văn như ở bản sửa."
         }
-      ]
+      ],
+      "example": {
+        "cn": "我每天写日记。",
+        "pinyin": "Wǒ měitiān xiě rìjì.",
+        "vi": "Tôi viết nhật ký mỗi ngày."
+      }
     }
   ],
   "exercises": [
@@ -104,7 +134,26 @@
         "cn": "今晚我想写日记。",
         "pinyin": "Jīnwǎn wǒ xiǎng xiě rìjì.",
         "vi": "Tối nay tôi muốn viết nhật ký."
-      }
+      },
+      "alternatives": [
+        {
+          "cn": "我今晚想写日记。",
+          "pinyin": "Wǒ jīnwǎn xiǎng xiě rìjì.",
+          "vi": "Tối nay tôi muốn viết nhật ký."
+        }
+      ],
+      "hints": [
+        {
+          "cn": "写日记",
+          "pinyin": "xiě rìjì",
+          "vi": "viết nhật ký"
+        },
+        {
+          "cn": "今晚",
+          "pinyin": "jīnwǎn",
+          "vi": "tối nay"
+        }
+      ]
     },
     {
       "id": "sample-01-q002",

@@ -551,3 +551,47 @@ main {
 #exerciseContainer button[data-verdict] span:first-child {
   color: inherit;
 }
+
+#otherMasks[hidden],
+.translationHelp [hidden] {
+  display: none !important;
+}
+.translationHelp {
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.hintControls,
+.hintTerms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+}
+.hintControls label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+.hintControls input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+.hintTerms {
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+.hintTerm {
+  display: grid;
+  gap: 0.125rem;
+  background: rgba(100, 116, 139, 0.13);
+  border-radius: 0.6rem;
+  padding: 0.4rem 0.75rem;
+  max-width: 100%;
+}
+.hintTerm strong {
+  font-size: 1rem;
+}

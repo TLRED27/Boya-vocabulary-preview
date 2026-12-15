@@ -67,7 +67,8 @@
             "$ref": "#/$defs/sentence"
           }
         ]
-      }
+      },
+      "description": "Câu biên soạn sẵn thuộc 11 dạng. Ứng dụng còn có thể tự tạo câu từ dữ liệu từ vựng."
     }
   },
   "required": [
@@ -189,7 +190,8 @@
       "properties": {
         "id": {
           "type": "string",
-          "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+          "pattern": "^[a-z][a-z0-9_-]{1,79}$",
+          "description": "ID duy nhất theo bài, không đổi khi sửa nghĩa hoặc thứ tự."
         },
         "order": {
           "type": "integer",
@@ -220,7 +222,8 @@
           "minItems": 1,
           "items": {
             "$ref": "#/$defs/use"
-          }
+          },
+          "description": "Mỗi cách dùng có ngữ cảnh, một cụm minh họa và ít nhất hai ví dụ riêng, đủ cn, pinyin và vi."
         },
         "collocations": {
           "type": "array",
@@ -264,7 +267,12 @@
         "emoji": {
           "description": "Một emoji minh họa nghĩa trong ngữ cảnh. Bỏ trường nếu chưa xác định.",
           "type": "string",
-          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$",
+          "examples": [
+            "📔",
+            "🏬",
+            "🎯"
+          ]
         },
         "naturalUsage": {
           "type": "string",
@@ -418,6 +426,7 @@
           }
         },
         "hints": {
+          "description": "Với translation, cung cấp từ hoặc cấu trúc trọng tâm theo ngữ cảnh, đủ cn, pinyin có dấu và vi. Không chép cả đáp án.",
           "type": "array",
           "minItems": 0,
           "items": {
@@ -545,5 +554,6 @@
       ],
       "additionalProperties": false
     }
-  }
+  },
+  "description": "Một bài học JSON UTF-8. Giữ ID ổn định khi cập nhật. Không đưa dữ liệu học tập cá nhân vào bài."
 }

@@ -181,11 +181,132 @@ function classicExercise(l, q) {
     vietnamese: q.answer.vi,
     sampleCn: q.answer.cn,
     samplePinyin: q.answer.pinyin,
-    hints: (q.hints || []).map((t) => t.cn),
     answers: [q.answer, ...(q.alternatives || [])].map((a) => a.cn),
   };
 }
 const asTerm = (w) => ({ cn: w.word, pinyin: w.pinyin, vi: w.meaning });
+function translationTerms(q, words = current().words) {
+  const han = (s) => (s || "").replace(/[^\p{Script=Han}]/gu, "");
+  const target = han(q.sampleCn || q.answer?.cn);
+  const answers = [
+    target,
+    ...(q.answers || []).map(han),
+    ...(q.alternatives || []).map((a) => han(a.cn)),
+  ].filter(Boolean);
+  const full = (t) => t?.cn && t.pinyin && t.vi;
+  // Allow separable verbs and discontinuous patterns in authored hints.
+  function fits(t) {
+    if (!full(t)) return false;
+    const key = han(t.cn);
+    if (!key || answers.some((a) => key.includes(a))) return false;
+    let pos = 0;
+    for (const ch of key) {
+      pos = target.indexOf(ch, pos);
+      if (pos < 0) return false;
+      pos++;
+    }
+    return true;
+  }
+  const focus = (q.related || [])
+    .map((id) => words.find((w) => w.id === id))
+    .filter(Boolean);
+  if (!focus.length && q.focus)
+    focus.push(...words.filter((w) => w.word === q.focus));
+  const terms = (w) => [
+    asTerm(w),
+    ...(w.collocations || []),
+    ...(w.uses || []).map((u) => u.phrase),
+  ];
+  const explicit = (q.hints || [])
+    .map((h) =>
+      typeof h === "string"
+        ? words
+            .flatMap(terms)
+            .find((t) => full(t) && (t.cn === h || t.pinyin === h))
+        : h,
+    )
+    .filter(fits);
+  if (explicit.length) return explicit;
+  const result = [];
+  for (const w of focus) {
+    const key = han(w.word);
+    if (!key) continue;
+    if (key === target) {
+      // A word-only question needs context without printing the solution.
+      const phrase = [...terms(w), w.example].find(
+        (t) => full(t) && t.cn.includes(key) && han(t.cn) !== key,
+      );
+      if (phrase)
+        result.push({ ...phrase, cn: phrase.cn.replaceAll(key, "___") });
+      else if (key.length > 1 && full(asTerm(w)))
+        result.push({ ...asTerm(w), cn: key.slice(0, -1) + "___" });
+    } else {
+      const term = terms(w).find(fits);
+      if (term) result.push(term);
+    }
+  }
+  if (!result.length) {
+    const match = words
+      .map(asTerm)
+      .filter((t) => fits(t) && target.includes(han(t.cn)))
+      .sort((a, b) => b.cn.length - a.cn.length)[0];
+    if (match) result.push(match);
+  }
+  return result;
+}
+
+const hintLabels = {
+  pinyin: "Ẩn phiên âm Pinyin",
+  vi: "Ẩn nghĩa tiếng Việt",
+  all: "Ẩn toàn bộ từ gợi ý",
+};
+let hiddenHints;
+function translationHelp(q) {
+  if (!hiddenHints) {
+    try {
+      hiddenHints = JSON.parse(localStorage.getItem(KEY + "_translationHints"));
+    } catch {}
+    if (
+      !hiddenHints ||
+      typeof hiddenHints !== "object" ||
+      Array.isArray(hiddenHints)
+    )
+      hiddenHints = {};
+  }
+  const controls = Object.entries(hintLabels)
+    .map(
+      ([k, label]) =>
+        `<label><input type="checkbox" data-mask="${k}" ${hiddenHints[k] ? "checked" : ""}> ${label}</label>`,
+    )
+    .join("");
+  const hints = translationTerms(q)
+    .map(
+      (t) =>
+        `<span class="hintTerm"><strong class="cn">${escapeHTML(t.cn)}</strong>${["pinyin", "vi"].map((k) => `<span data-part="${k}" ${hiddenHints[k] ? "hidden" : ""}>${escapeHTML(t[k])}</span>`).join("")}</span>`,
+    )
+    .join("");
+  return `<section class="translationHelp"><div class="hintControls">${controls}</div>
+ <div data-part="all" ${hiddenHints.all ? "hidden" : ""}><b>Từ/cấu trúc gợi ý</b><div class="hintTerms">${hints || "Chưa có gợi ý phù hợp."}</div></div></section>`;
+}
+document.addEventListener("change", ({ target }) => {
+  if (!target.matches(".translationHelp input[data-mask]")) return;
+  hiddenHints[target.dataset.mask] = target.checked;
+  try {
+    localStorage.setItem(
+      KEY + "_translationHints",
+      JSON.stringify(hiddenHints),
+    );
+  } catch {}
+  for (const section of document.querySelectorAll(".translationHelp")) {
+    section
+      .querySelectorAll("[data-mask]")
+      .forEach((el) => (el.checked = !!hiddenHints[el.dataset.mask]));
+    section
+      .querySelectorAll("[data-part]")
+      .forEach((el) => (el.hidden = !!hiddenHints[el.dataset.part]));
+  }
+});
+
 function generateDrills(l, type) {
   const distractors = lessons
     .slice(0, lessons.indexOf(l) + 1)
@@ -348,7 +469,11 @@ function openDrills() {
     <progress aria-label="Tiến trình" value="${index + 1}" max="${queue.length}"></progress>
     <article>${escapeHTML(cue)}</article><div class="drillQuestion">${escapeHTML(q.question)}</div>
     <div id="drillInput"></div><div id="drillResult" aria-live="polite"></div>`;
-    if (q.hints?.length) {
+    if (t === "translation") {
+      box
+        .querySelector(".drillQuestion")
+        .insertAdjacentHTML("afterend", translationHelp(q));
+    } else if (q.hints?.length) {
       const hints = document.createElement("details");
       hints.innerHTML =
         "<summary>Gợi ý</summary>" +
@@ -382,7 +507,10 @@ function openDrills() {
       const phrase = w.uses?.[0]?.phrase;
       const example =
         phrase && phrase.cn !== a.cn ? phrase : w.uses?.[0]?.examples[0];
-      const detail = [...(q.hints || []), ...(q.parts || q.options || [])];
+      const detail = [
+        ...(t === "translation" ? [] : q.hints || []),
+        ...(q.parts || q.options || []),
+      ];
       const result = $("drillResult");
       result.innerHTML =
         reviewHeading(ok) +

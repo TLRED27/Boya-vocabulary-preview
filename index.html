@@ -78,7 +78,7 @@ header{top:env(safe-area-inset-top,0px)}
  <section id="practiceView" class="hidden">
   <div class="max-w-3xl mx-auto">
    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6" id="exTypeBar"></div>
-   <div class="flex flex-wrap gap-4 mb-3 text-sm">
+   <div id="otherMasks" class="flex flex-wrap gap-4 mb-3 text-sm">
     <label><input type="checkbox" id="maskPin" onchange="maskExercise()"> Ẩn gợi ý Pinyin</label>
     <label><input type="checkbox" id="maskVi" onchange="maskExercise()"> Ẩn gợi ý nghĩa</label>
    </div>
@@ -249,8 +249,8 @@ function buildPool(i,type){
   }else if(type==='sentence'){
    const c=chunk(w);if(!c)continue;
    q={type,question:'Sắp xếp các cụm sau thành câu hoàn chỉnh:',words:sh(c),answer:c.join(''),translation:w.exampleVi};
-  }else if(kind%2===0)q={type,vietnamese:`Từ tiếng Trung có nghĩa: "${w.meaning}"`,hints:[w.pinyin],answers:[b,w.word],sampleCn:w.word,samplePinyin:w.pinyin,explanation:`${w.meaning}. ${w.naturalUsage}`};
-  else q={type,vietnamese:w.exampleVi,hints:[w.word],answers:[w.exampleCn],sampleCn:w.exampleCn,samplePinyin:w.examplePinyin||'',explanation:`Từ trọng tâm: ${w.word} (${w.pinyin}) – ${w.meaning}. ${w.naturalUsage}`};
+  }else if(kind%2===0)q={type,vietnamese:`Từ tiếng Trung có nghĩa: "${w.meaning}"`,related:[w.id],answers:[b,w.word],sampleCn:w.word,samplePinyin:w.pinyin,explanation:`${w.meaning}. ${w.naturalUsage}`};
+  else q={type,vietnamese:w.exampleVi,related:[w.id],answers:[w.exampleCn],sampleCn:w.exampleCn,samplePinyin:w.examplePinyin||'',explanation:`Từ trọng tâm: ${w.word} (${w.pinyin}) – ${w.meaning}. ${w.naturalUsage}`};
   if(q.options && (q.options.some(o=>!o.text)||new Set(q.options.map(o=>o.text)).size!==q.options.length))continue; q.focus=w.word; if(seen.has(keyOf(q)))continue;seen.add(keyOf(q));out.push(q);
  }
  return out;
@@ -267,6 +267,7 @@ function pronListen(){if(!voiceSession){$("voiceClip").pause();speakChinese(pron
 function cur(){const p=getAvailableExercises();return[p,p[currentQuestionIndex%p.length]]}
 const NEXT=`<button onclick="nextQuestion()" class="px-4 py-2.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold rounded-xl">Tiếp theo →</button>`;
 function renderPracticeExercise(){
+ $('otherMasks').hidden=currentExerciseType==='translation';
  renderQuestion();maskExercise()
 }
 function renderQuestion(){
@@ -289,7 +290,7 @@ function renderQuestion(){
  }else{
   box.innerHTML=head('Dịch Việt → Trung chuẩn văn phong Boya','text-brand-700 bg-brand-50')+
   `<p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5">Câu tiếng Việt cần chuyển sang tiếng Trung:</p><p class="text-lg font-bold text-slate-900 leading-relaxed mb-4">"${q.vietnamese}"</p>
-  <div class="flex flex-wrap items-center gap-2 mb-4"><span class="text-xs font-semibold text-slate-500">Từ/cấu trúc gợi ý:</span>${(q.hints||[]).map(h=>`<span class="cn px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">${/\p{Script=Han}/u.test(h)?h:'<span data-pin>'+h+'</span>'}</span>`).join('')}</div>
+  ${translationHelp(q)}
   <textarea id="translationInput" rows="3" placeholder="Gõ câu tiếng Trung của bạn tại đây..." class="cn w-full p-3.5 mb-4 border border-slate-300 focus:border-brand-500 rounded-2xl text-base outline-none"></textarea>
   <div id="translationFeedback" class="hidden mb-4 p-4 rounded-2xl text-sm leading-relaxed"></div>
   <div class="flex flex-wrap items-center justify-between gap-2 pt-4 border-t border-slate-100"><button onclick="revealSampleTranslation()" class="px-3.5 py-2 text-xs font-semibold text-slate-600 bg-slate-100 hover:bg-slate-200 rounded-xl">👁️ Xem đáp án mẫu</button><div class="flex gap-2"><button onclick="checkTranslationAnswer()" class="px-5 py-2.5 bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold rounded-xl">Kiểm tra bản dịch</button>${NEXT}</div></div>`;
