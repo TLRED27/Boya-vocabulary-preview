@@ -262,6 +262,7 @@
           "$ref": "#/$defs/triple"
         },
         "emoji": {
+          "description": "Một emoji minh họa nghĩa trong ngữ cảnh. Bỏ trường nếu chưa xác định.",
           "type": "string",
           "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
         },

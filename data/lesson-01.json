@@ -114,7 +114,8 @@
       "notes": [
         "Dùng lượng từ chỉ cơ sở kinh doanh, không dùng lượng từ cho từng món đồ."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "🏬"
     },
     {
       "id": "boya-01-w002",
@@ -203,7 +204,8 @@
       "notes": [
         "Không dùng tên món thay cho hành động ăn chay."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "🥗"
     },
     {
       "id": "boya-01-w003",
@@ -309,7 +311,8 @@
       "notes": [
         "Hai vế khác chủ ngữ thì đặt liên từ trước chủ ngữ thứ nhất."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "➕"
     },
     {
       "id": "boya-01-w004",
@@ -398,7 +401,8 @@
       "notes": [
         "Rau xào với thịt không còn là món chay."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "🥬"
     },
     {
       "id": "boya-01-w005",
@@ -487,7 +491,8 @@
       "notes": [
         "Khi hỏi công thức món ăn, dùng từ chỉ cách làm, tránh hỏi biện pháp giải quyết."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "🍳"
     },
     {
       "id": "boya-01-w006",
@@ -576,7 +581,8 @@
       "notes": [
         "Âm tiết thứ hai đọc nhẹ, không nhấn thanh ba."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "🍆"
     },
     {
       "id": "boya-01-w007",
@@ -669,7 +675,8 @@
       "notes": [
         "Nên nêu rõ số lần hoặc thời lượng sau từ này."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "🔁"
     },
     {
       "id": "boya-01-w008",
@@ -763,7 +770,8 @@
       "notes": [
         "Đọc kòngr, tránh đọc kōng (trống rỗng)."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "🕒"
     },
     {
       "id": "boya-01-w009",
@@ -852,7 +860,8 @@
       "notes": [
         "Phân biệt thanh một và thanh hai của âm đầu khi nghe."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "💪"
     },
     {
       "id": "boya-01-w010",
@@ -955,7 +964,8 @@
       "notes": [
         "Dùng cao hoặc thấp để miêu tả chỉ số huyết áp, tránh dùng nhiều hoặc ít."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "🩺"
     },
     {
       "id": "boya-01-w011",
@@ -1072,7 +1082,8 @@
           },
           "explanation": "Đặt người cùng kết hôn sau giới từ chỉ người đồng hành và trước động từ."
         }
-      ]
+      ],
+      "emoji": "💍"
     },
     {
       "id": "boya-01-w012",
@@ -1156,7 +1167,8 @@
       "notes": [
         "Không mặc định mọi quản lý đều là chủ doanh nghiệp."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "👔"
     },
     {
       "id": "boya-01-w013",
@@ -1254,7 +1266,8 @@
       "notes": [
         "Không đặt người cùng cãi trực tiếp sau động từ ly hợp."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "🗯️"
     },
     {
       "id": "boya-01-w014",
@@ -1366,7 +1379,8 @@
           },
           "explanation": "Đặt người khiến mình giận ở giữa hai thành tố như trong cụm trên."
         }
-      ]
+      ],
+      "emoji": "😠"
     },
     {
       "id": "boya-01-w015",
@@ -1450,7 +1464,8 @@
       "notes": [
         "Đừng nhầm tổ chức với căn phòng làm việc."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "🏢"
     },
     {
       "id": "boya-01-w016",
@@ -1539,7 +1554,8 @@
       "notes": [
         "Một bộ tài liệu có thể gồm nhiều tờ, cần chọn đúng đơn vị."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "📄"
     },
     {
       "id": "boya-01-w017",
@@ -1645,7 +1661,8 @@
       "notes": [
         "Khi chỉ muốn cảm ơn sự quan tâm, không nên mặc định người kia bất an."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "😟"
     },
     {
       "id": "boya-01-w018",
@@ -1738,7 +1755,8 @@
       "notes": [
         "Đếm theo đơn vị máy, không đếm theo số bộ phận."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "💻"
     },
     {
       "id": "boya-01-w019",
@@ -1827,7 +1845,8 @@
       "notes": [
         "Chú ý thanh hai của huí khi nói về hồi âm."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "📩"
     },
     {
       "id": "boya-01-w020",
@@ -1935,7 +1954,8 @@
       "notes": [
         "Nêu người nhận trước động từ gửi rồi mới nêu vật được gửi."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "📤"
     },
     {
       "id": "boya-01-w021",
@@ -2019,7 +2039,8 @@
       "notes": [
         "Khi phủ định dự đoán, đặt phó từ trước phần phủ định."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "✅"
     },
     {
       "id": "boya-01-w022",
@@ -2113,7 +2134,8 @@
       "notes": [
         "Đoán không mặc nhiên là đoán đúng, cần bổ ngữ chỉ kết quả."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "🤔"
     },
     {
       "id": "boya-01-w023",
@@ -2197,7 +2219,8 @@
       "notes": [
         "Phân biệt ký ức còn lưu với yêu cầu ghi nhớ từ bây giờ."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "🧠"
     },
     {
       "id": "boya-01-w024",
@@ -2304,7 +2327,8 @@
           },
           "explanation": "Không đặt tên trường làm tân ngữ trực tiếp sau động từ."
         }
-      ]
+      ],
+      "emoji": "🎓"
     },
     {
       "id": "boya-01-w025",
@@ -2398,7 +2422,8 @@
       "notes": [
         "Khi nói lịch trình, không tự động dùng động từ thiết kế."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "📐"
     },
     {
       "id": "boya-01-w026",
@@ -2482,7 +2507,8 @@
       "notes": [
         "Không dùng tính từ chỉ dáng người để nói tờ giấy mỏng."
       ],
-      "mistakes": []
+      "mistakes": [],
+      "emoji": "🧍"
     }
   ],
   "exercises": [

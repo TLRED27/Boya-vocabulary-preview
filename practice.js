@@ -360,9 +360,7 @@ function openDrills() {
         "<p>" +
         feedback.map(escapeHTML).join("\n") +
         "</p>" +
-        button("hearAnswer", "🔊 Nghe đáp án") +
         button("advance", "Tiếp theo", true);
-      bind("hearAnswer", () => speakChinese(a.cn));
       bind("advance", () => {
         index++;
         render();

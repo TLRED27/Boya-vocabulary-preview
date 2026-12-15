@@ -124,7 +124,15 @@ header{top:env(safe-area-inset-top,0px)}
  <div class="flex bg-slate-100 p-1 rounded-xl mb-4"><button id="pronTabW" onclick="setPronTarget('w')">Từ vựng</button><button id="pronTabS" onclick="setPronTarget('s')">Câu ví dụ</button></div>
  <p id="pronText" class="cn text-3xl font-bold text-slate-900 leading-snug"></p><p id="pronPinyin" class="text-sm font-semibold text-brand-600 mt-1"></p><p id="pronMeaning" class="text-xs text-slate-500 mt-1"></p>
  <div class="flex justify-center gap-2 mt-5"><button onclick="pronListen()" class="px-4 py-2.5 bg-slate-100 hover:bg-slate-200 rounded-xl text-sm font-semibold">🔊 Nghe mẫu</button><button id="pronMic" onclick="pronRecord()" class="px-4 py-2.5 bg-brand-600 hover:bg-brand-700 text-white rounded-xl text-sm font-semibold">🎤 Bấm để nói</button></div>
- <div id="pronResult" class="hidden mt-4 p-4 rounded-2xl text-sm"></div></div></div>
+ <p id="pronResult" role="status" aria-live="polite" class="hidden"></p>
+<div id="voiceTools">
+<button id="voiceCheck" onclick="captureVoice(false)">Kiểm tra micro</button>
+<button id="voiceRecord" onclick="captureVoice(true)">Ghi để nghe lại</button>
+<audio id="voiceClip" controls hidden></audio>
+<details><summary>Chẩn đoán và trợ giúp iPhone</summary>
+<p id="voiceInfo"></p>
+<p>Trong Safari, mở cài đặt trang web và cho phép micro. Kiểm tra Đọc chính tả trong Cài đặt → Cài đặt chung → Bàn phím, Siri và kết nối mạng. Đóng ứng dụng khác đang dùng micro rồi thử lại.</p></details>
+<small>Nhận diện có thể dùng dịch vụ của trình duyệt. Bản ghi nghe lại chỉ ở thiết bị và bị xóa khi đổi mục hoặc đóng.</small></div></div></div>
 
 <div id="toastBox" class="fixed bottom-5 right-5 z-50 translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
  <div class="bg-slate-900 text-white px-4 py-3 rounded-xl shadow-lg text-sm font-medium flex items-center gap-2.5"><span id="toastIcon">✅</span><span id="toastMessage"></span></div>
@@ -174,7 +182,7 @@ function renderVocabList(){
  box.innerHTML=words.map((w,i)=>{const bare=stripW(w.word);return `
  <div class="bg-white rounded-2xl p-5 border border-slate-200 card-hover flex flex-col justify-between"><div>
   <div class="flex items-start justify-between gap-2 pb-3 border-b border-slate-100">
-   <div class="flex items-baseline gap-2.5 flex-wrap"><span class="text-xs font-bold text-slate-300">#${i+1}</span><span class="w-12 h-12 self-center rounded-2xl bg-slate-50 border border-slate-100 inline-flex items-center justify-center text-3xl" title="Hình minh hoạ">${emo(w)}</span><span class="cn text-3xl font-bold text-slate-900">${w.word}</span>
+   <div class="flex items-baseline gap-2.5 flex-wrap"><span class="text-xs font-bold text-slate-300">#${i+1}</span><span class="w-12 h-12 self-center rounded-2xl bg-slate-50 border border-slate-100 inline-flex items-center justify-center text-3xl" title="Hình minh hoạ" aria-label="${emo(w)==='❔'?'Cần bổ sung biểu tượng':escapeHTML(w.meaning)}">${escapeHTML(emo(w))}</span><span class="cn text-3xl font-bold text-slate-900">${w.word}</span>
     <span class="text-sm font-semibold text-brand-600 ${hidePinyin?'opacity-0 select-none':''}">${w.pinyin}</span>
     <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">${w.pos.replace(/ *[（(][一-鿿]+[）)]/g,'')||'Từ vựng'}</span>
     ${global?`<span class="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-amber-100 text-amber-800">${w.lessonTag}</span>`:''}</div>
@@ -205,7 +213,8 @@ function renderExTypeBar(){
 }
 function setExerciseType(t){currentExerciseType=t;currentQuestionIndex=0;selectedSentenceWords=[];window.currentShuffledBank=null;renderExTypeBar();renderPracticeExercise()}
 const EMOJI={商场:'🏬',吃素:'🥗',不仅:'➕',素菜:'🥬',做法:'🍳',茄子:'🍆',一连:'🔁',空儿:'🕒',恢复:'💪',血压:'🩺',结婚:'💍',老板:'👔',吵架:'🗯️',生气:'😠',公司:'🏢',份:'📄',担心:'😟',电脑:'💻',回复:'📩',发:'📤',肯定:'✅',猜:'🤔',记得:'🧠',毕业:'🎓',设计:'📐',瘦:'🧍'};
-const emo=w=>EMOJI[w.word]||w.emoji||'📝';
+const meaningIcons=new Map([['sách','📚'],['mua','🛒'],['nhật ký','📔'],['điện thoại','📱'],['nước','💧'],['xe đạp','🚲'],['đọc','📖'],['học tập','📚']]);
+const emo=w=>w.emoji || EMOJI[w.word] || meaningIcons.get(w.meaning.trim().toLowerCase()) || '❔';
 const stripW=s=>s==="老（是）"?"老是":s.replace(/[…()（）]/g,'');
 const sh=a=>[...a].sort(()=>Math.random()-.5);
 const keyOf=e=>(e.question||'')+(e.answer||'')+(e.vietnamese||'');
@@ -241,27 +250,12 @@ function buildPool(i,type){
 function getAvailableExercises(){const i=lessons.findIndex(l=>l.id===currentLessonId),k=currentLessonId+currentExerciseType;return exCache[k]||(exCache[k]=buildPool(i,currentExerciseType))}
 
 // ---- Pronunciation practice ----
-let pronWord=null,pronTarget='w',pronRec=null;
+let pronWord=null,pronTarget='w';
 function openPron(b){pronWord=lessons.flatMap(l=>l.words).find(w=>stripW(w.word)===b);if(!pronWord)return;setPronTarget('w');const m=$('pronModal');m.classList.remove('hidden');m.classList.add('flex')}
-function closePron(){try{pronRec&&pronRec.abort()}catch(e){}window.speechSynthesis?.cancel();const m=$('pronModal');m.classList.add('hidden');m.classList.remove('flex')}
+function closePron(){resetVoice();const m=$('pronModal');m.classList.add('hidden');m.classList.remove('flex')}
 function pronTxt(){return pronTarget==='w'?stripW(pronWord.word):pronWord.exampleCn}
-function setPronTarget(t){pronTarget=t;const on='flex-1 py-2 rounded-lg text-sm font-semibold bg-white text-brand-700 shadow-sm',off='flex-1 py-2 rounded-lg text-sm font-semibold text-slate-600';$('pronTabW').className=t==='w'?on:off;$('pronTabS').className=t==='s'?on:off;$('pronText').textContent=pronTxt();$('pronPinyin').textContent=t==='w'?pronWord.pinyin:(pronWord.examplePinyin||'');$('pronMeaning').textContent=t==='w'?pronWord.meaning:pronWord.exampleVi;$('pronResult').classList.add('hidden')}
-function pronListen(){speakChinese(pronTxt())}
-function sim(a,b){const m=a.length,n=b.length;if(!m||!n)return 0;const d=Array.from({length:m+1},(_,i)=>[i,...Array(n).fill(0)]);for(let j=1;j<=n;j++)d[0][j]=j;for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return 1-d[m][n]/Math.max(m,n)}
-function pronMsg(cls,html){const r=$('pronResult');r.className='mt-4 p-4 rounded-2xl text-sm border '+cls;r.innerHTML=html}
-const WARN='bg-amber-50 border-amber-200 text-amber-900';
-function pronRecord(){
- const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
- if(!SR){pronMsg(WARN,'Trình duyệt này chưa hỗ trợ nhận diện giọng nói. Hãy mở trang bằng Chrome hoặc Edge (máy tính hoặc Android).');return}
- const btn=$('pronMic');speechSynthesis.cancel();pronRec=new SR();pronRec.lang='zh-CN';pronRec.maxAlternatives=5;pronRec.interimResults=false;
- btn.textContent='🔴 Đang nghe... hãy nói';$('pronResult').classList.add('hidden');
- pronRec.onresult=e=>{const alts=Array.from(e.results[0]).map(a=>a.transcript),t=norm(pronTxt());let best=0,heard=alts[0];alts.forEach(a=>{const s=sim(norm(a),t);if(s>best){best=s;heard=a}});
-  const p=Math.round(best*100),[c,msg]=best>=.99?['bg-jade-50 border-jade-200 text-jade-900','🎉 Phát âm chuẩn! Máy nghe đúng từ bạn nói.']:best>=.5?[WARN,'👍 Gần đúng rồi. Hãy nghe mẫu, chú ý thanh điệu rồi thử lại.']:['bg-red-50 border-red-200 text-red-900','🔁 Chưa khớp. Nghe mẫu vài lần, nói chậm và rõ từng âm tiết.'];
-  pronMsg(c,`<p><strong>${msg}</strong></p><p class="mt-2 text-xs">Máy nghe được: <span class="cn font-bold text-base">${heard.replace(/[<>&]/g,'')}</span> · Độ khớp: <strong>${p}%</strong></p>`);if(best>=.99)showToast('Phát âm chuẩn!','🎉')};
- pronRec.onerror=e=>pronMsg(WARN,e.error==='not-allowed'||e.error==='service-not-allowed'?'Chưa được cấp quyền micro. Hãy cho phép micro cho trang này (nếu vẫn bị chặn, hãy mở trang trong một tab riêng).':e.error==='no-speech'?'Mình chưa nghe thấy giọng bạn, hãy thử nói lại nhé.':'Không nhận diện được ('+e.error+'), hãy thử lại.');
- pronRec.onend=()=>{btn.textContent='🎤 Bấm để nói'};
- try{pronRec.start()}catch(e){}
-}
+function setPronTarget(t){resetVoice();pronTarget=t;const on='flex-1 py-2 rounded-lg text-sm font-semibold bg-white text-brand-700 shadow-sm',off='flex-1 py-2 rounded-lg text-sm font-semibold text-slate-600';$('pronTabW').className=t==='w'?on:off;$('pronTabS').className=t==='s'?on:off;$('pronText').textContent=pronTxt();$('pronPinyin').textContent=t==='w'?pronWord.pinyin:(pronWord.examplePinyin||'');$('pronMeaning').textContent=t==='w'?pronWord.meaning:pronWord.exampleVi;$('pronResult').classList.add('hidden')}
+function pronListen(){if(!voiceSession){$("voiceClip").pause();speakChinese(pronTxt())}}
 function cur(){const p=getAvailableExercises();return[p,p[currentQuestionIndex%p.length]]}
 const NEXT=`<button onclick="nextQuestion()" class="px-4 py-2.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold rounded-xl">Tiếp theo →</button>`;
 function renderPracticeExercise(){
@@ -298,7 +292,7 @@ function checkMultipleChoice(sel){
  if(fb.textContent)return;
  q.options.forEach((o,i)=>{const b=$('optBtn_'+i);if(o.correct)b.className="w-full text-left p-4 rounded-2xl border-2 border-jade-600 bg-jade-50 flex items-center justify-between";else if(i===sel)b.className="w-full text-left p-4 rounded-2xl border-2 border-red-500 bg-red-50 flex items-center justify-between"});
  fb.classList.remove('hidden');
- if(ch.correct){fb.className="mt-5 p-4 rounded-2xl text-sm leading-relaxed bg-jade-50 border border-jade-200 text-jade-900";fb.innerHTML=`<strong>✅ Chính xác!</strong> ${ch.feedback}`;speakChinese(ch.text)}
+ if(ch.correct){fb.className="mt-5 p-4 rounded-2xl text-sm leading-relaxed bg-jade-50 border border-jade-200 text-jade-900";fb.innerHTML=`<strong>✅ Chính xác!</strong> ${ch.feedback}`}
  else{fb.className="mt-5 p-4 rounded-2xl text-sm leading-relaxed bg-red-50 border border-red-200 text-red-900";fb.innerHTML=`<strong>❌ Chưa chuẩn xác:</strong> ${ch.feedback}`}
  finishExercise(q,ch.correct,fb)
 }
@@ -307,7 +301,7 @@ function removeSentenceWord(i){selectedSentenceWords.splice(i,1);renderPracticeE
 function resetSentenceBuilder(){selectedSentenceWords=[];renderPracticeExercise()}
 function checkSentenceOrder(){
  const[,q]=cur(),fb=$('sentenceFeedback');fb.classList.remove('hidden');
- if(selectedSentenceWords.join('')===q.answer){fb.className="mb-4 p-4 rounded-2xl text-sm bg-jade-50 border border-jade-200 text-jade-900";fb.innerHTML=`<strong>🎉 Tuyệt vời!</strong> Câu hoàn chỉnh: <span class="cn font-bold">${q.answer}</span>`;speakChinese(q.answer)}
+ if(selectedSentenceWords.join('')===q.answer){fb.className="mb-4 p-4 rounded-2xl text-sm bg-jade-50 border border-jade-200 text-jade-900";fb.innerHTML=`<strong>🎉 Tuyệt vời!</strong> Câu hoàn chỉnh: <span class="cn font-bold">${q.answer}</span>`}
  else{fb.className="mb-4 p-4 rounded-2xl text-sm bg-amber-50 border border-amber-200 text-amber-900";fb.innerHTML=`<strong>💡 Gợi ý:</strong> Trật tự chưa khớp lắm. Đáp án chuẩn trong sách: <span class="cn font-bold">${q.answer}</span>`}
  finishExercise(q,selectedSentenceWords.join('')===q.answer,fb)
 }
@@ -317,7 +311,7 @@ function checkTranslationAnswer(){
  const[,q]=cur(),fb=$('translationFeedback'),raw=($('translationInput')||{value:''}).value.trim();
  if(!raw){showToast('Hãy nhập câu tiếng Trung trước khi kiểm tra nhé!','⚠️');return}
  const ok=(q.answers||[q.sampleCn]).some(a=>norm(a)===norm(raw));fb.classList.remove('hidden');
- if(ok){fb.className="mb-4 p-4 rounded-2xl text-sm bg-jade-50 border border-jade-200 text-jade-900";fb.innerHTML=transBox(q,'','🎉 Chính xác và tự nhiên!','text-jade-700');speakChinese(q.sampleCn)}
+ if(ok){fb.className="mb-4 p-4 rounded-2xl text-sm bg-jade-50 border border-jade-200 text-jade-900";fb.innerHTML=transBox(q,'','🎉 Chính xác và tự nhiên!','text-jade-700')}
  else{fb.className="mb-4 p-4 rounded-2xl text-sm bg-amber-50 border border-amber-200 text-amber-900";fb.innerHTML=transBox(q,'','💡 Đối chiếu với câu chuẩn giáo trình:','text-amber-800')}
  finishExercise(q,ok,fb)
 }
@@ -334,6 +328,7 @@ function showToast(msg,icon='✅'){
 </script>
 <script src="catalog.js"></script>
 <script src="practice.js"></script>
+<script src="speech.js"></script>
 <script src="studio.js"></script>
 <script>window.studioReady=startStudio()</script>
 </body>

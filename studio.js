@@ -7,7 +7,7 @@ const KEY = "preview_boya_studio_v2",
     exampleCn: "Ví dụ",
     exampleVi: "Dịch ví dụ",
     naturalUsage: "Cách dùng",
-    emoji: "Biểu tượng",
+    emoji: "Biểu tượng (emoji, ví dụ 📚)",
     examplePinyin: "Pinyin ví dụ",
     pos: "Từ loại",
     core: "Nghĩa cốt lõi",
@@ -352,7 +352,7 @@ function editLesson(index) {
       button("delete", "Xóa bài") +
       button("add", "Thêm từ", true) +
       "<p>Chọn từ để chỉnh sửa. Thao tác chỉ thay đổi bản trên thiết bị này.</p>" +
-      l.words.map((w, i) => button("edit" + i, escapeHTML(w.word))).join("") +
+      l.words.map((w, i) => button("edit" + i, escapeHTML(emo(w) + " " + w.word))).join("") +
       "<hr>" +
       button("undo", "Khôi phục bản trước lần sửa gần nhất"),
   );
