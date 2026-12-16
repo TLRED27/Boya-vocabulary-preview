@@ -284,6 +284,18 @@
         "naturalUsage": {
           "type": "string",
           "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "image": {
+          "type": "string",
+          "pattern": "^assets/vocabulary/lesson-[0-9]{2,}/[a-z][a-z0-9_-]{1,79}\\.webp$"
+        },
+        "imageAlt": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
+        },
+        "imagePrompt": {
+          "type": "string",
+          "pattern": "^(?=[\\s\\S]*\\S)[^<㐀-鿿]*$"
         }
       },
       "required": [
@@ -300,7 +312,12 @@
         "comparisons",
         "mistakes"
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "dependentRequired": {
+        "image": [
+          "imageAlt"
+        ]
+      }
     },
     "choice": {
       "type": "object",

@@ -115,7 +115,10 @@
         "Dùng lượng từ chỉ cơ sở kinh doanh, không dùng lượng từ cho từng món đồ."
       ],
       "mistakes": [],
-      "emoji": "🏬"
+      "emoji": "🏬",
+      "imagePrompt": "Hai người bạn xách túi mua sắm đi giữa trung tâm thương mại có thang cuốn và cửa hàng quần áo.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w001.webp",
+      "imageAlt": "Hai người bạn xách túi mua sắm đi giữa trung tâm thương mại có thang cuốn và cửa hàng quần áo."
     },
     {
       "id": "boya-01-w002",
@@ -205,7 +208,8 @@
         "Không dùng tên món thay cho hành động ăn chay."
       ],
       "mistakes": [],
-      "emoji": "🥗"
+      "emoji": "🥗",
+      "imagePrompt": "Một cô gái chọn đậu phụ và rau xanh cho khay cơm, bỏ qua quầy thịt nướng."
     },
     {
       "id": "boya-01-w003",
@@ -312,7 +316,8 @@
         "Hai vế khác chủ ngữ thì đặt liên từ trước chủ ngữ thứ nhất."
       ],
       "mistakes": [],
-      "emoji": "➕"
+      "emoji": "➕",
+      "imagePrompt": "Một sinh viên vừa giành cúp chạy vừa được trao huy chương âm nhạc, hai thành tích nổi bật cùng lúc."
     },
     {
       "id": "boya-01-w004",
@@ -402,7 +407,8 @@
         "Rau xào với thịt không còn là món chay."
       ],
       "mistakes": [],
-      "emoji": "🥬"
+      "emoji": "🥬",
+      "imagePrompt": "Đĩa cải thìa xào nấm hương và cà rốt trên bàn ăn, hoàn toàn không có thịt."
     },
     {
       "id": "boya-01-w005",
@@ -492,7 +498,8 @@
         "Khi hỏi công thức món ăn, dùng từ chỉ cách làm, tránh hỏi biện pháp giải quyết."
       ],
       "mistakes": [],
-      "emoji": "🍳"
+      "emoji": "🍳",
+      "imagePrompt": "Ba bước chế biến cùng một quả cà tím, từ thái lát đến áp chảo rồi bày ra đĩa."
     },
     {
       "id": "boya-01-w006",
@@ -582,7 +589,8 @@
         "Âm tiết thứ hai đọc nhẹ, không nhấn thanh ba."
       ],
       "mistakes": [],
-      "emoji": "🍆"
+      "emoji": "🍆",
+      "imagePrompt": "Giỏ cà tím dài màu tím bóng còn cuống xanh trên sạp chợ."
     },
     {
       "id": "boya-01-w007",
@@ -676,7 +684,8 @@
         "Nên nêu rõ số lần hoặc thời lượng sau từ này."
       ],
       "mistakes": [],
-      "emoji": "🔁"
+      "emoji": "🔁",
+      "imagePrompt": "Ba khung liên tiếp cùng một người chạy bộ dưới ba buổi bình minh nối nhau."
     },
     {
       "id": "boya-01-w008",
@@ -771,7 +780,8 @@
         "Đọc kòngr, tránh đọc kōng (trống rỗng)."
       ],
       "mistakes": [],
-      "emoji": "🕒"
+      "emoji": "🕒",
+      "imagePrompt": "Nhân viên đặt bút xuống giữa buổi làm, tranh thủ uống trà bên cửa sổ lúc rảnh."
     },
     {
       "id": "boya-01-w009",
@@ -861,7 +871,8 @@
         "Phân biệt thanh một và thanh hai của âm đầu khi nghe."
       ],
       "mistakes": [],
-      "emoji": "💪"
+      "emoji": "💪",
+      "imagePrompt": "Người vừa bình phục vui vẻ tự đi lại trong vườn, đôi nạng đã đặt sang bên."
     },
     {
       "id": "boya-01-w010",
@@ -965,7 +976,8 @@
         "Dùng cao hoặc thấp để miêu tả chỉ số huyết áp, tránh dùng nhiều hoặc ít."
       ],
       "mistakes": [],
-      "emoji": "🩺"
+      "emoji": "🩺",
+      "imagePrompt": "Y tá đo huyết áp bằng vòng bít quấn cánh tay và đồng hồ kim không có chữ số."
     },
     {
       "id": "boya-01-w011",
@@ -1083,7 +1095,8 @@
           "explanation": "Đặt người cùng kết hôn sau giới từ chỉ người đồng hành và trước động từ."
         }
       ],
-      "emoji": "💍"
+      "emoji": "💍",
+      "imagePrompt": "Đôi uyên ương trao nhẫn trong lễ cưới bên cổng hoa."
     },
     {
       "id": "boya-01-w012",
@@ -1168,7 +1181,8 @@
         "Không mặc định mọi quản lý đều là chủ doanh nghiệp."
       ],
       "mistakes": [],
-      "emoji": "👔"
+      "emoji": "👔",
+      "imagePrompt": "Chủ quán đeo tạp dề giao chìa khóa và phân công nhân viên trước giờ mở cửa."
     },
     {
       "id": "boya-01-w013",
@@ -1267,7 +1281,8 @@
         "Không đặt người cùng cãi trực tiếp sau động từ ly hợp."
       ],
       "mistakes": [],
-      "emoji": "🗯️"
+      "emoji": "🗯️",
+      "imagePrompt": "Hai bạn cùng phòng cau mày tranh cãi, chỉ tay về phía chồng bát đĩa chưa rửa."
     },
     {
       "id": "boya-01-w014",
@@ -1380,7 +1395,8 @@
           "explanation": "Đặt người khiến mình giận ở giữa hai thành tố như trong cụm trên."
         }
       ],
-      "emoji": "😠"
+      "emoji": "😠",
+      "imagePrompt": "Cận cảnh một người khoanh tay, má đỏ và nhíu mày vì tức giận khi thấy cốc yêu thích bị vỡ."
     },
     {
       "id": "boya-01-w015",
@@ -1465,7 +1481,8 @@
         "Đừng nhầm tổ chức với căn phòng làm việc."
       ],
       "mistakes": [],
-      "emoji": "🏢"
+      "emoji": "🏢",
+      "imagePrompt": "Một nhóm nhân viên họp trong phòng kính tại trụ sở công ty có nhiều bàn làm việc."
     },
     {
       "id": "boya-01-w016",
@@ -1555,7 +1572,8 @@
         "Một bộ tài liệu có thể gồm nhiều tờ, cần chọn đúng đơn vị."
       ],
       "mistakes": [],
-      "emoji": "📄"
+      "emoji": "📄",
+      "imagePrompt": "Nhân viên căng tin chia thức ăn thành ba suất giống nhau trên ba khay riêng."
     },
     {
       "id": "boya-01-w017",
@@ -1662,7 +1680,8 @@
         "Khi chỉ muốn cảm ơn sự quan tâm, không nên mặc định người kia bất an."
       ],
       "mistakes": [],
-      "emoji": "😟"
+      "emoji": "😟",
+      "imagePrompt": "Người mẹ lo lắng nhìn đồng hồ và nhìn ra ngoài cửa sổ khi trời tối mưa to."
     },
     {
       "id": "boya-01-w018",
@@ -1756,7 +1775,8 @@
         "Đếm theo đơn vị máy, không đếm theo số bộ phận."
       ],
       "mistakes": [],
-      "emoji": "💻"
+      "emoji": "💻",
+      "imagePrompt": "Máy tính để bàn với màn hình nền phong cảnh, bàn phím và chuột trên bàn học."
     },
     {
       "id": "boya-01-w019",
@@ -1846,7 +1866,8 @@
         "Chú ý thanh hai của huí khi nói về hồi âm."
       ],
       "mistakes": [],
-      "emoji": "📩"
+      "emoji": "📩",
+      "imagePrompt": "Cô gái vừa nhận thư trên điện thoại và gõ lời hồi đáp, hai bong bóng trống hướng ngược nhau."
     },
     {
       "id": "boya-01-w020",
@@ -1955,7 +1976,8 @@
         "Nêu người nhận trước động từ gửi rồi mới nêu vật được gửi."
       ],
       "mistakes": [],
-      "emoji": "📤"
+      "emoji": "📤",
+      "imagePrompt": "Một người nhấn nút gửi hình máy bay giấy, ảnh gia đình chuyển từ điện thoại này sang điện thoại kia."
     },
     {
       "id": "boya-01-w021",
@@ -2040,7 +2062,8 @@
         "Khi phủ định dự đoán, đặt phó từ trước phần phủ định."
       ],
       "mistakes": [],
-      "emoji": "✅"
+      "emoji": "✅",
+      "imagePrompt": "Người bạn tự tin chỉ vào bầu trời phủ mây đen và đưa ô cho bạn sắp ra ngoài."
     },
     {
       "id": "boya-01-w022",
@@ -2135,7 +2158,8 @@
         "Đoán không mặc nhiên là đoán đúng, cần bổ ngữ chỉ kết quả."
       ],
       "mistakes": [],
-      "emoji": "🤔"
+      "emoji": "🤔",
+      "imagePrompt": "Một người giấu món quà sau lưng, người kia nghiêng đầu suy đoán với vẻ tò mò."
     },
     {
       "id": "boya-01-w023",
@@ -2220,7 +2244,8 @@
         "Phân biệt ký ức còn lưu với yêu cầu ghi nhớ từ bây giờ."
       ],
       "mistakes": [],
-      "emoji": "🧠"
+      "emoji": "🧠",
+      "imagePrompt": "Cô gái sắp ra khỏi cửa chợt nhớ và quay lại lấy chìa khóa treo bên cửa."
     },
     {
       "id": "boya-01-w024",
@@ -2328,7 +2353,8 @@
           "explanation": "Không đặt tên trường làm tân ngữ trực tiếp sau động từ."
         }
       ],
-      "emoji": "🎓"
+      "emoji": "🎓",
+      "imagePrompt": "Nhóm sinh viên mặc lễ phục tốt nghiệp tung mũ, cầm ống bằng trên sân trường."
     },
     {
       "id": "boya-01-w025",
@@ -2423,7 +2449,8 @@
         "Khi nói lịch trình, không tự động dùng động từ thiết kế."
       ],
       "mistakes": [],
-      "emoji": "📐"
+      "emoji": "📐",
+      "imagePrompt": "Nhà thiết kế phác thảo chiếc váy bằng bút chì bên mẫu vải và ma nơ canh."
     },
     {
       "id": "boya-01-w026",
@@ -2508,7 +2535,8 @@
         "Không dùng tính từ chỉ dáng người để nói tờ giấy mỏng."
       ],
       "mistakes": [],
-      "emoji": "🧍"
+      "emoji": "🧍",
+      "imagePrompt": "Một thanh niên có vóc dáng gầy tự nhiên thử chiếc áo rộng trước gương."
     }
   ],
   "exercises": [

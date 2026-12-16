@@ -96,7 +96,8 @@
         "Khi chỉ mấy ngày đầu, đặt từ chỉ phần đầu trước số lượng. Không hiểu thành bộ phận cơ thể."
       ],
       "mistakes": [],
-      "emoji": "🥇"
+      "emoji": "🥇",
+      "imagePrompt": "Một sinh viên kéo vali qua cổng ký túc xá lần đầu, cầm chìa khóa mới và bản đồ trống."
     },
     {
       "id": "boya-02-w002",
@@ -181,7 +182,8 @@
         "Chỉ mốc vào trường, không dùng cho việc đi học mỗi sáng."
       ],
       "mistakes": [],
-      "emoji": "🏫"
+      "emoji": "🏫",
+      "imagePrompt": "Tân sinh viên đeo ba lô được thầy cô chào đón tại bàn nhập học trong sân trường."
     },
     {
       "id": "boya-02-w003",
@@ -266,7 +268,8 @@
         "Làm thủ tục dùng động từ chỉ xử lý giấy tờ, không dịch từng chữ thành làm tay."
       ],
       "mistakes": [],
-      "emoji": "📑"
+      "emoji": "📑",
+      "imagePrompt": "Sinh viên lần lượt nộp hồ sơ, nhận dấu xác nhận rồi lấy thẻ tại quầy hành chính."
     },
     {
       "id": "boya-02-w004",
@@ -351,7 +354,8 @@
         "Từ đang học mạnh hơn, không nên dùng cho chút bất tiện nhỏ."
       ],
       "mistakes": [],
-      "emoji": "😣"
+      "emoji": "😣",
+      "imagePrompt": "Một người đau khổ cúi mặt ôm bức ảnh cũ, bạn thân ngồi cạnh an ủi."
     },
     {
       "id": "boya-02-w005",
@@ -436,7 +440,8 @@
         "Xem trước dùng cho bài chưa học, ôn lại dành cho nội dung đã học."
       ],
       "mistakes": [],
-      "emoji": "📖"
+      "emoji": "📖",
+      "imagePrompt": "Tối trước buổi học, sinh viên mở bài mới có hình minh họa và chuẩn bị sách vở cho sáng mai."
     },
     {
       "id": "boya-02-w006",
@@ -521,7 +526,10 @@
         "Luyện một bài ngữ pháp nên dùng từ chỉ bài luyện, không dùng động từ rèn sức khỏe."
       ],
       "mistakes": [],
-      "emoji": "🏋️"
+      "emoji": "🏋️",
+      "imagePrompt": "Một thanh niên chạy bộ trên đường ven sông trong công viên lúc bình minh, phía sau có hai người cùng tập.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w006.webp",
+      "imageAlt": "Một thanh niên chạy bộ trên đường ven sông trong công viên lúc bình minh, phía sau có hai người cùng tập."
     },
     {
       "id": "boya-02-w007",
@@ -606,7 +614,8 @@
         "Khi tổng kết bằng danh từ này, nhấn mạnh điều có ích thu được."
       ],
       "mistakes": [],
-      "emoji": "🌾"
+      "emoji": "🌾",
+      "imagePrompt": "Sau buổi học làm gốm, học viên tự hào nâng chiếc bát đầu tiên tự làm cạnh bàn xoay."
     },
     {
       "id": "boya-02-w008",
@@ -700,7 +709,8 @@
         "Liệt kê luận điểm dùng cặp này. Kể tuần tự hành động nên dùng từ nối chỉ bước tiếp theo."
       ],
       "mistakes": [],
-      "emoji": "☝️"
+      "emoji": "☝️",
+      "imagePrompt": "Đầu bếp giơ một ngón tay nhắc học viên rửa tay trước khi bắt đầu nấu ăn."
     },
     {
       "id": "boya-02-w009",
@@ -785,7 +795,8 @@
         "Giờ đến và số đo cần độ chính xác, không chỉ đúng hay sai."
       ],
       "mistakes": [],
-      "emoji": "🎯"
+      "emoji": "🎯",
+      "imagePrompt": "Mũi tên ghim chính giữa hồng tâm trên bia tròn nhiều màu không có chữ số."
     },
     {
       "id": "boya-02-w010",
@@ -870,7 +881,8 @@
         "Biết có một quy tắc chưa chắc đã hiểu lý do của nó."
       ],
       "mistakes": [],
-      "emoji": "💡"
+      "emoji": "💡",
+      "imagePrompt": "Học sinh chợt hiểu cách ghép hình khi bạn chỉ đúng vị trí, nét mặt bừng sáng."
     },
     {
       "id": "boya-02-w011",
@@ -955,7 +967,8 @@
         "Câu trong đề thi đếm theo từng câu, không dùng lượng từ chung khi nói một câu toán."
       ],
       "mistakes": [],
-      "emoji": "❓"
+      "emoji": "❓",
+      "imagePrompt": "Học sinh suy nghĩ trước bài toán hình học minh họa bằng hình khối và một ô còn trống."
     },
     {
       "id": "boya-02-w012",
@@ -1040,7 +1053,8 @@
         "Khi nêu một danh từ tiêu biểu sau nhận xét chung, nhớ thêm hệ từ."
       ],
       "mistakes": [],
-      "emoji": "⭐"
+      "emoji": "⭐",
+      "imagePrompt": "Giữa nhiều loại trái cây, cô gái vui vẻ chọn riêng quả xoài yêu thích, các quả khác lùi về hậu cảnh."
     },
     {
       "id": "boya-02-w013",
@@ -1125,7 +1139,8 @@
         "Chỉ dùng động từ điền khi có ô, biểu mẫu hoặc chỗ trống cần hoàn thành."
       ],
       "mistakes": [],
-      "emoji": "✍️"
+      "emoji": "✍️",
+      "imagePrompt": "Bàn tay cầm bút điền vào ô trống của biểu mẫu chỉ có các dòng kẻ và ô vuông."
     },
     {
       "id": "boya-02-w014",
@@ -1210,7 +1225,8 @@
         "Trong lời nói thường ngày có thể dùng cách nói ngắn hơn. Đọc hiểu không nhất thiết đọc thành tiếng."
       ],
       "mistakes": [],
-      "emoji": "📚"
+      "emoji": "📚",
+      "imagePrompt": "Sinh viên chăm chú đọc sách dày trong góc thư viện yên tĩnh, bìa sách hướng ra ngoài."
     },
     {
       "id": "boya-02-w015",
@@ -1295,7 +1311,8 @@
         "Tránh dùng dạng có sắc thái phàn nàn khi chỉ báo cáo tần suất trung tính."
       ],
       "mistakes": [],
-      "emoji": "🔁"
+      "emoji": "🔁",
+      "imagePrompt": "Ba buổi sáng khác nhau, cùng một sinh viên luôn chạy tới khi xe buýt vừa rời bến."
     },
     {
       "id": "boya-02-w016",
@@ -1380,7 +1397,8 @@
         "Cả cụm mang nghĩa số lượng đáng kể, tránh hiểu thành ít."
       ],
       "mistakes": [],
-      "emoji": "👥"
+      "emoji": "👥",
+      "imagePrompt": "Sinh viên ngạc nhiên nhìn khá nhiều sách vừa mượn xếp thành nhiều chồng trên bàn."
     },
     {
       "id": "boya-02-w017",
@@ -1465,7 +1483,8 @@
         "Trùng thời điểm không bắt buộc cùng tham gia một hoạt động."
       ],
       "mistakes": [],
-      "emoji": "⏱️"
+      "emoji": "⏱️",
+      "imagePrompt": "Hai vận động viên chạm dải băng đích đúng cùng một thời điểm."
     },
     {
       "id": "boya-02-w018",
@@ -1559,7 +1578,8 @@
         "Mới gặp có thể đã biết tên nhưng chưa hiểu rõ tính cách."
       ],
       "mistakes": [],
-      "emoji": "🧭"
+      "emoji": "🧭",
+      "imagePrompt": "Cư dân quen đường tự tin chỉ lối tắt trong ngõ nhỏ cho du khách đang xem bản đồ."
     },
     {
       "id": "boya-02-w019",
@@ -1644,7 +1664,8 @@
         "Phân biệt điều kiện xung quanh với diễn biến của sự việc."
       ],
       "mistakes": [],
-      "emoji": "🌳"
+      "emoji": "🌳",
+      "imagePrompt": "Không gian sống quanh ký túc xá với cây xanh, sân tập, lối đi và hồ nước sạch."
     },
     {
       "id": "boya-02-w020",
@@ -1729,7 +1750,8 @@
         "Khi nêu đối tượng thích nghi có thể đặt trực tiếp sau động từ, không tự thêm giới từ."
       ],
       "mistakes": [],
-      "emoji": "🦎"
+      "emoji": "🦎",
+      "imagePrompt": "Sinh viên mới ban đầu bỡ ngỡ, sau đó vui vẻ dùng đũa thành thạo cùng bạn trong nhà ăn."
     },
     {
       "id": "boya-02-w021",
@@ -1814,7 +1836,8 @@
         "Hình dung cảnh chưa có khác với nhớ một người vắng mặt."
       ],
       "mistakes": [],
-      "emoji": "💭"
+      "emoji": "💭",
+      "imagePrompt": "Một em nhỏ nhìn hộp bìa, trong bong bóng tưởng tượng chiếc hộp biến thành tàu vũ trụ."
     },
     {
       "id": "boya-02-w022",
@@ -1899,7 +1922,8 @@
         "Khi nói lưới đánh cá, không dùng từ dành cho hệ thống kết nối."
       ],
       "mistakes": [],
-      "emoji": "🌐"
+      "emoji": "🌐",
+      "imagePrompt": "Một ngư dân tung lưới mắt cáo rộng trên mặt hồ, đường lưới hiện rõ dưới nắng."
     },
     {
       "id": "boya-02-w023",
@@ -1984,7 +2008,8 @@
         "Nói vị trí dễ đi lại dùng tính từ thuận tiện, không gọi giao thông là một phương tiện."
       ],
       "mistakes": [],
-      "emoji": "🚦"
+      "emoji": "🚦",
+      "imagePrompt": "Ngã tư đông đúc có xe buýt, ô tô, xe đạp và người qua đường theo đèn giao thông."
     },
     {
       "id": "boya-02-w024",
@@ -2069,7 +2094,8 @@
         "Có thể đặt tên nơi đi xem ngay sau động từ đang học. Đi bộ thư giãn thường nêu nơi trước động từ."
       ],
       "mistakes": [],
-      "emoji": "🛍️"
+      "emoji": "🛍️",
+      "imagePrompt": "Hai người bạn thong thả dạo qua các gian hàng ngoài trời, dừng ngắm đồ thủ công."
     },
     {
       "id": "boya-02-w025",
@@ -2171,7 +2197,8 @@
         "Dùng để dẫn ví dụ cụ thể sau nhận xét khái quát, không dùng thay cho từ chỉ nguyên nhân."
       ],
       "mistakes": [],
-      "emoji": "📌"
+      "emoji": "📌",
+      "imagePrompt": "Giáo viên giới thiệu nhóm nhạc cụ rồi nhấc một chiếc đàn nhỏ làm ví dụ cho cả lớp."
     },
     {
       "id": "boya-02-w026",
@@ -2256,7 +2283,8 @@
         "Người mua mặc cả còn cửa hàng chủ động giảm giá. Không dùng lẫn hai hành động."
       ],
       "mistakes": [],
-      "emoji": "🤝"
+      "emoji": "🤝",
+      "imagePrompt": "Người mua và người bán ở chợ mỉm cười, ra hiệu bằng ngón tay để thương lượng giá chiếc túi."
     },
     {
       "id": "boya-02-w027",
@@ -2341,7 +2369,8 @@
         "Quốc tế liên quan nhiều nước, không nhất thiết ở ngoài nước mình."
       ],
       "mistakes": [],
-      "emoji": "🌍"
+      "emoji": "🌍",
+      "imagePrompt": "Sinh viên từ nhiều quốc gia cùng trao đổi quanh quả địa cầu trong phòng hội thảo."
     },
     {
       "id": "boya-02-w028",
@@ -2426,7 +2455,8 @@
         "Để nói cần làm gì, dùng cấu trúc có động từ chỉ sự tồn tại trước tính từ đang học."
       ],
       "mistakes": [],
-      "emoji": "❗"
+      "emoji": "❗",
+      "imagePrompt": "Người đi xe đạp dừng lại đội mũ bảo hiểm trước khi lên đường, làm nổi bật bước cần thiết."
     },
     {
       "id": "boya-02-w029",
@@ -2520,7 +2550,8 @@
         "Nêu người tham gia bằng giới từ trước động từ. Sau động từ là nội dung trao đổi."
       ],
       "mistakes": [],
-      "emoji": "💬"
+      "emoji": "💬",
+      "imagePrompt": "Hai sinh viên trao đổi ý tưởng qua lại, cùng chỉ vào mô hình và lắng nghe nhau."
     },
     {
       "id": "boya-02-w030",
@@ -2605,7 +2636,8 @@
         "Hậu tố đứng sau tên lĩnh vực, không dùng riêng để gọi chuyên gia. Đây là cách nói thân mật."
       ],
       "mistakes": [],
-      "emoji": "🧑‍🏫"
+      "emoji": "🧑‍🏫",
+      "imagePrompt": "Một chuyên gia máy tính giải thích bo mạch cho nhóm bạn đang chăm chú lắng nghe."
     }
   ],
   "exercises": [

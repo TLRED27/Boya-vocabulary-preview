@@ -85,6 +85,9 @@ function wordData(w, legacy = false) {
   for (const key of [
     "id",
     "order",
+    "image",
+    "imageAlt",
+    "imagePrompt",
     "collocations",
     "grammar",
     "comparisons",
@@ -598,7 +601,7 @@ async function handleFileUpload(e) {
     $("importHint").scrollIntoView({ block: "center" });
   }
 }
-function processImportedLesson(update = false) {
+async function processImportedLesson(update = false) {
   try {
     const raw = $("rawVocabInput").value.trim();
     const { rows, meta, exercises } = readLesson(raw);
@@ -618,6 +621,7 @@ function processImportedLesson(update = false) {
         )
       )
         return;
+      await illustrations.savePack(meta, rows, raw);
       const next = {
         ...target,
         ...lessonInfo(meta),
@@ -663,6 +667,7 @@ function processImportedLesson(update = false) {
     if (rows.length !== words.length && (meta.format || exercises.length))
       throw Error("Có từ trùng. Dùng xem trước để sửa, chưa lưu bài.");
 
+    await illustrations.savePack(meta, words, raw);
     replaceData(
       {
         ...state,
@@ -1121,6 +1126,12 @@ function readLesson(raw) {
   }
   if (meta.format === "boya-3") {
     checkShape(meta);
+    for (const w of meta.words)
+      if (w.image)
+        check(
+          w.image === illustrations.pathFor(meta.source.lesson, w.id),
+          "Ảnh không đúng bài hoặc ID • " + w.id,
+        );
     const seen = new Set(),
       ids = new Set(),
       orders = new Set();

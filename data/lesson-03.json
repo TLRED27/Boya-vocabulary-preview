@@ -118,7 +118,8 @@
         "pinyin": "Rúguǒ míngtiān xiàyǔ, wǒmen jiù dāi zài jiālǐ.",
         "vi": "Nếu ngày mai mưa, chúng tôi sẽ ở nhà."
       },
-      "naturalUsage": "Dùng khi nêu kế hoạch hoặc kết quả phụ thuộc vào một điều kiện; thường có từ nối chỉ kết quả ở vế sau."
+      "naturalUsage": "Dùng khi nêu kế hoạch hoặc kết quả phụ thuộc vào một điều kiện; thường có từ nối chỉ kết quả ở vế sau.",
+      "imagePrompt": "Một người cân nhắc kế hoạch cuối tuần, hai viễn cảnh trời mưa thì ở nhà và trời nắng thì đi dã ngoại."
     },
     {
       "id": "boya-03-w002",
@@ -224,7 +225,8 @@
         "pinyin": "Qǐng gàosu wǒ nǐ de diànhuà hàomǎ.",
         "vi": "Hãy cho tôi biết số điện thoại của bạn."
       },
-      "naturalUsage": "Đặt người nhận thông tin ngay sau động từ, tiếp đến là điều cần báo."
+      "naturalUsage": "Đặt người nhận thông tin ngay sau động từ, tiếp đến là điều cần báo.",
+      "imagePrompt": "Sinh viên chỉ vị trí phòng học trên sơ đồ đơn giản và nói cho bạn mới biết đường."
     },
     {
       "id": "boya-03-w003",
@@ -332,7 +334,8 @@
         "pinyin": "Wǎnshang wǒ cháng gēn shìyǒu liáo tiānr.",
         "vi": "Buổi tối tôi thường trò chuyện với bạn cùng phòng."
       },
-      "naturalUsage": "Diễn tả trò chuyện thân mật với ai; dùng giới từ để chỉ người cùng trò chuyện."
+      "naturalUsage": "Diễn tả trò chuyện thân mật với ai; dùng giới từ để chỉ người cùng trò chuyện.",
+      "imagePrompt": "Hai người bạn ngồi thư giãn bên tách trà, vui vẻ trò chuyện trong quán nhỏ."
     },
     {
       "id": "boya-03-w004",
@@ -415,7 +418,8 @@
         "pinyin": "Jīntiān de kètáng tǎolùn hěn yǒu yìsi.",
         "vi": "Buổi thảo luận trên lớp hôm nay rất thú vị."
       },
-      "naturalUsage": "Chỉ hoạt động học tập diễn ra trong giờ học chính thức."
+      "naturalUsage": "Chỉ hoạt động học tập diễn ra trong giờ học chính thức.",
+      "imagePrompt": "Giảng viên và học sinh cùng thảo luận trong giờ học, một bạn giơ tay phát biểu."
     },
     {
       "id": "boya-03-w005",
@@ -498,7 +502,8 @@
         "pinyin": "Qǐng gēnzhe lǎoshī zuò dòngzuò.",
         "vi": "Hãy làm động tác theo giáo viên."
       },
-      "naturalUsage": "Dùng trong học thể dục, biểu diễn và luyện tập động tác."
+      "naturalUsage": "Dùng trong học thể dục, biểu diễn và luyện tập động tác.",
+      "imagePrompt": "Huấn luyện viên làm mẫu động tác giơ tay và nghiêng người cho học viên bắt chước."
     },
     {
       "id": "boya-03-w006",
@@ -604,7 +609,8 @@
         "pinyin": "Duìbuqǐ, qǐng chóngfù yí biàn.",
         "vi": "Xin lỗi, hãy nhắc lại một lần."
       },
-      "naturalUsage": "Dùng để đề nghị nhắc lại lời nói hoặc thao tác cho dễ nghe, dễ nhớ."
+      "naturalUsage": "Dùng để đề nghị nhắc lại lời nói hoặc thao tác cho dễ nghe, dễ nhớ.",
+      "imagePrompt": "Giáo viên làm lại cùng một động tác vỗ tay để học sinh quan sát lần nữa, hai khung nối tiếp."
     },
     {
       "id": "boya-03-w007",
@@ -710,7 +716,8 @@
         "pinyin": "Bié jí, wǒmen hái yǒu shíjiān.",
         "vi": "Đừng vội, chúng ta vẫn còn thời gian."
       },
-      "naturalUsage": "Dùng để trấn an ai khi họ lo lắng hoặc đang nóng vội."
+      "naturalUsage": "Dùng để trấn an ai khi họ lo lắng hoặc đang nóng vội.",
+      "imagePrompt": "Người đi tàu hớt hải kéo vali, vừa chạy vừa nhìn đồng hồ khi cửa tàu sắp đóng."
     },
     {
       "id": "boya-03-w008",
@@ -816,7 +823,8 @@
         "pinyin": "Nǐ yìzhí wǎng qián zǒu, jiù néng kàndào yīyuàn.",
         "vi": "Bạn cứ đi thẳng sẽ nhìn thấy bệnh viện."
       },
-      "naturalUsage": "Cách nói chỉ đường: thường đi với thành tố chỉ hướng hoặc thời gian liên tục."
+      "naturalUsage": "Cách nói chỉ đường: thường đi với thành tố chỉ hướng hoặc thời gian liên tục.",
+      "imagePrompt": "Người đi bộ tiếp tục đi thẳng trên con đường dài qua ngã rẽ, hàng cây dẫn mắt về phía trước."
     },
     {
       "id": "boya-03-w009",
@@ -908,7 +916,8 @@
         "pinyin": "Māma mō le mō háizi de tóu.",
         "vi": "Mẹ xoa nhẹ đầu đứa trẻ."
       },
-      "naturalUsage": "Chỉ tiếp xúc nhẹ bằng tay; có thể là cử chỉ chăm sóc hoặc kiểm tra."
+      "naturalUsage": "Chỉ tiếp xúc nhẹ bằng tay; có thể là cử chỉ chăm sóc hoặc kiểm tra.",
+      "imagePrompt": "Bàn tay nhẹ nhàng chạm vào lớp lông mềm của mèo đang lim dim."
     },
     {
       "id": "boya-03-w010",
@@ -998,7 +1007,8 @@
         "pinyin": "Zhè jiā fànguǎn de zhū dǔ tāng hěn hǎo hē.",
         "vi": "Canh dạ dày heo ở quán này rất ngon."
       },
-      "naturalUsage": "Trong tên thực phẩm, chỉ dạ dày heo dùng chế biến món ăn."
+      "naturalUsage": "Trong tên thực phẩm, chỉ dạ dày heo dùng chế biến món ăn.",
+      "imagePrompt": "Đĩa dạ dày lợn đã làm sạch, thái thành những dải dày màu ngà cạnh gừng và hành."
     },
     {
       "id": "boya-03-w011",
@@ -1104,7 +1114,8 @@
         "pinyin": "Lǎoshī, qǐng nín jiěshì yíxià zhè ge cí.",
         "vi": "Thưa thầy cô, xin giải thích giúp em từ này."
       },
-      "naturalUsage": "Dùng khi lịch sự đề nghị làm rõ điều chưa hiểu."
+      "naturalUsage": "Dùng khi lịch sự đề nghị làm rõ điều chưa hiểu.",
+      "imagePrompt": "Giáo viên dùng mô hình quả địa cầu và đèn để giải thích ngày đêm cho học sinh."
     },
     {
       "id": "boya-03-w012",
@@ -1212,7 +1223,8 @@
         "pinyin": "Wǒ jīntiān méi kòng, nǐ néng tì wǒ qù ma?",
         "vi": "Hôm nay tôi bận, bạn có thể đi thay tôi không?"
       },
-      "naturalUsage": "Dùng khi một người thực hiện công việc thay cho người khác."
+      "naturalUsage": "Dùng khi một người thực hiện công việc thay cho người khác.",
+      "imagePrompt": "Đồng nghiệp bị bó bột tay ngồi nghỉ, người bạn làm thay phần đóng gói hàng."
     },
     {
       "id": "boya-03-w013",
@@ -1295,7 +1307,8 @@
         "pinyin": "Māma zhèngzài chúfáng chǎo cài.",
         "vi": "Mẹ đang xào thức ăn trong bếp."
       },
-      "naturalUsage": "Dùng khi nấu các món xào từ rau, thịt hoặc nguyên liệu khác."
+      "naturalUsage": "Dùng khi nấu các món xào từ rau, thịt hoặc nguyên liệu khác.",
+      "imagePrompt": "Đầu bếp đảo rau nhanh bằng xẻng trong chảo sâu đang bốc hơi trên bếp nóng."
     },
     {
       "id": "boya-03-w014",
@@ -1401,7 +1414,8 @@
         "pinyin": "Wǒ jīhū měitiān dōu liànxí Hànyǔ.",
         "vi": "Tôi luyện tiếng Trung gần như mỗi ngày."
       },
-      "naturalUsage": "Nhấn tần suất rất cao nhưng vẫn có ngoại lệ."
+      "naturalUsage": "Nhấn tần suất rất cao nhưng vẫn có ngoại lệ.",
+      "imagePrompt": "Lọ thủy tinh gần đầy những viên bi màu, chỉ còn một khoảng trống rất nhỏ sát nắp."
     },
     {
       "id": "boya-03-w015",
@@ -1507,7 +1521,8 @@
         "pinyin": "Lǎoshī jiāo le wǒmen yí ge yǒuyòng de fāngfǎ.",
         "vi": "Giáo viên dạy chúng tôi một phương pháp hữu ích."
       },
-      "naturalUsage": "Dùng để đánh giá tài liệu, thông tin hoặc cách làm có ích."
+      "naturalUsage": "Dùng để đánh giá tài liệu, thông tin hoặc cách làm có ích.",
+      "imagePrompt": "Người đi bộ đường dài dùng chiếc la bàn nhỏ tìm được hướng đi ở ngã ba trong rừng."
     },
     {
       "id": "boya-03-w016",
@@ -1592,7 +1607,8 @@
         "pinyin": "Yīshēng shuō tā de gānzàng hěn jiànkāng.",
         "vi": "Bác sĩ nói gan của anh ấy khỏe mạnh."
       },
-      "naturalUsage": "Cách gọi cơ quan nội tạng trong bối cảnh sức khỏe và y học."
+      "naturalUsage": "Cách gọi cơ quan nội tạng trong bối cảnh sức khỏe và y học.",
+      "imagePrompt": "Đĩa gan lợn thái lát mỏng màu nâu đỏ trên bàn bếp cạnh hành tây và ớt xanh."
     },
     {
       "id": "boya-03-w017",
@@ -1677,7 +1693,8 @@
         "pinyin": "Shìchǎng shàng yǒu mài zhū xiàshui de.",
         "vi": "Ở chợ có bán lòng heo."
       },
-      "naturalUsage": "Trong mua bán thực phẩm hoặc chế biến món ăn, chỉ nhóm nội tạng của con vật."
+      "naturalUsage": "Trong mua bán thực phẩm hoặc chế biến món ăn, chỉ nhóm nội tạng của con vật.",
+      "imagePrompt": "Khay nguyên liệu nhà bếp chia ngăn đựng gan, dạ dày và lòng lợn đã sơ chế sạch."
     },
     {
       "id": "boya-03-w018",
@@ -1783,7 +1800,8 @@
         "pinyin": "Wǒ hěn gǎnjī nǐ yìzhí bāngzhù wǒ.",
         "vi": "Tôi rất biết ơn vì bạn luôn giúp đỡ tôi."
       },
-      "naturalUsage": "Dùng trong lời cảm ơn có chiều sâu, nhất là với sự giúp đỡ quan trọng."
+      "naturalUsage": "Dùng trong lời cảm ơn có chiều sâu, nhất là với sự giúp đỡ quan trọng.",
+      "imagePrompt": "Một sinh viên cúi nhẹ người, hai tay nhận lại chiếc ví bị mất với vẻ biết ơn."
     },
     {
       "id": "boya-03-w019",
@@ -1889,7 +1907,8 @@
         "pinyin": "Nǐ néng bāng wǒ yí ge máng ma?",
         "vi": "Bạn có thể giúp tôi một việc không?"
       },
-      "naturalUsage": "Lời nhờ vả ngắn gọn, thân mật nhưng vẫn lịch sự nếu thêm cách nói mềm."
+      "naturalUsage": "Lời nhờ vả ngắn gọn, thân mật nhưng vẫn lịch sự nếu thêm cách nói mềm.",
+      "imagePrompt": "Một người bạn đỡ đầu kia của thùng sách nặng để cùng khiêng lên cầu thang."
     },
     {
       "id": "boya-03-w020",
@@ -1986,7 +2005,8 @@
         "pinyin": "Shàngkè de shíhou, wǒmen dōu shuō pǔtōnghuà.",
         "vi": "Trong giờ học chúng tôi đều nói tiếng Phổ thông."
       },
-      "naturalUsage": "Dùng để mô tả ngôn ngữ được sử dụng khi giao tiếp."
+      "naturalUsage": "Dùng để mô tả ngôn ngữ được sử dụng khi giao tiếp.",
+      "imagePrompt": "Sinh viên đeo tai nghe luyện nói tiếng Phổ thông theo giáo viên trong phòng học ngôn ngữ."
     },
     {
       "id": "boya-03-w021",
@@ -2092,7 +2112,8 @@
         "pinyin": "Lǎoshī shuō wǒ de fāyīn yuè lái yuè biāozhǔn.",
         "vi": "Giáo viên nói phát âm của tôi ngày càng chuẩn."
       },
-      "naturalUsage": "Tính từ đánh giá âm đọc hoặc động tác đúng theo mẫu."
+      "naturalUsage": "Tính từ đánh giá âm đọc hoặc động tác đúng theo mẫu.",
+      "imagePrompt": "Thợ may đối chiếu hai mảnh vải với khuôn chuẩn, các cạnh trùng khít hoàn toàn."
     },
     {
       "id": "boya-03-w022",
@@ -2200,7 +2221,8 @@
         "pinyin": "Wǒ céngjīng qù guo Běijīng liǎng cì.",
         "vi": "Tôi đã từng đến Bắc Kinh hai lần."
       },
-      "naturalUsage": "Dùng khi kể trải nghiệm trong quá khứ, thường đi với trợ từ kinh nghiệm."
+      "naturalUsage": "Dùng khi kể trải nghiệm trong quá khứ, thường đi với trợ từ kinh nghiệm.",
+      "imagePrompt": "Người lớn xem ảnh cũ của chính mình thời còn là cầu thủ ở sân bóng trường."
     },
     {
       "id": "boya-03-w023",
@@ -2306,7 +2328,8 @@
         "pinyin": "Wǒmen liànxí gēn lǎoshī yòng Zhōngwén duìhuà.",
         "vi": "Chúng tôi tập đối thoại bằng tiếng Trung với giáo viên."
       },
-      "naturalUsage": "Chỉ hoạt động trao đổi trực tiếp qua nhiều lượt phát biểu."
+      "naturalUsage": "Chỉ hoạt động trao đổi trực tiếp qua nhiều lượt phát biểu.",
+      "imagePrompt": "Hai bạn diễn đối diện nhau trên sân khấu lớp học, lần lượt nói và lắng nghe."
     },
     {
       "id": "boya-03-w024",
@@ -2410,7 +2433,8 @@
         "pinyin": "Zhè ge xuésheng fēicháng hàoxué.",
         "vi": "Học sinh này rất ham học."
       },
-      "naturalUsage": "Dùng nhận xét tích cực về người thích học hỏi; đây không phải nghĩa tốt của âm đọc thanh ba."
+      "naturalUsage": "Dùng nhận xét tích cực về người thích học hỏi; đây không phải nghĩa tốt của âm đọc thanh ba.",
+      "imagePrompt": "Sinh viên ham học chăm chú tìm thêm sách sau giờ học, trên bàn có nhiều tài liệu tự học."
     },
     {
       "id": "boya-03-w025",
@@ -2519,7 +2543,8 @@
         "pinyin": "Yóuyú xià dà yǔ, bǐsài qǔxiāo le.",
         "vi": "Do mưa to nên trận đấu bị hủy."
       },
-      "naturalUsage": "Làm liên từ dẫn một nguyên nhân, thường trong lời giải thích mạch lạc hoặc văn viết."
+      "naturalUsage": "Làm liên từ dẫn một nguyên nhân, thường trong lời giải thích mạch lạc hoặc văn viết.",
+      "imagePrompt": "Mưa lớn làm sân bóng ngập nước, các cầu thủ buộc phải thu dọn đồ rời sân."
     },
     {
       "id": "boya-03-w026",
@@ -2625,7 +2650,8 @@
         "pinyin": "Tā de Hànyǔ shuō de hěn liúlì.",
         "vi": "Cô ấy nói tiếng Trung rất lưu loát."
       },
-      "naturalUsage": "Dùng để đánh giá độ trôi chảy của lời nói, không đồng nghĩa với phát âm hoàn toàn chuẩn."
+      "naturalUsage": "Dùng để đánh giá độ trôi chảy của lời nói, không đồng nghĩa với phát âm hoàn toàn chuẩn.",
+      "imagePrompt": "Nữ sinh tự tin kể chuyện liền mạch trước lớp, cử chỉ tự nhiên và người nghe chăm chú."
     },
     {
       "id": "boya-03-w027",
@@ -2731,7 +2757,8 @@
         "pinyin": "Wǒmen yǒu zúgòu de shíjiān zhǔnbèi kǎoshì.",
         "vi": "Chúng ta có đủ thời gian chuẩn bị kỳ thi."
       },
-      "naturalUsage": "Dùng trước danh từ để nhấn lượng cần thiết đã đáp ứng."
+      "naturalUsage": "Dùng trước danh từ để nhấn lượng cần thiết đã đáp ứng.",
+      "imagePrompt": "Chủ nhà đặt vừa đủ một chiếc bát và một đôi đũa cho từng người quanh bàn."
     },
     {
       "id": "boya-03-w028",
@@ -2814,7 +2841,8 @@
         "pinyin": "Yéye zài jiālǐ xǐhuan shuō fāngyán.",
         "vi": "Ông thích nói tiếng địa phương ở nhà."
       },
-      "naturalUsage": "Dùng khi nhắc tới ngôn ngữ địa phương trong đời sống và giao tiếp gia đình."
+      "naturalUsage": "Dùng khi nhắc tới ngôn ngữ địa phương trong đời sống và giao tiếp gia đình.",
+      "imagePrompt": "Hai người lớn tuổi trò chuyện bằng tiếng địa phương trong chợ quê, khách từ xa cố nghe hiểu."
     },
     {
       "id": "boya-03-w029",
@@ -2899,7 +2927,8 @@
         "pinyin": "Zhōngguó dōngběi de dōngtiān hěn lěng.",
         "vi": "Mùa đông vùng Đông Bắc Trung Quốc rất lạnh."
       },
-      "naturalUsage": "Dùng khi nói về khu vực địa lý, khí hậu, phong tục của miền Đông Bắc Trung Quốc."
+      "naturalUsage": "Dùng khi nói về khu vực địa lý, khí hậu, phong tục của miền Đông Bắc Trung Quốc.",
+      "imagePrompt": "Bản đồ dáng Trung Quốc giản lược, góc đông bắc được tô nổi bật cạnh cảnh rừng tuyết và làng mùa đông."
     },
     {
       "id": "boya-03-w030",
@@ -3005,7 +3034,8 @@
         "pinyin": "Zhè shì yí ge hěn yánsù de wèntí.",
         "vi": "Đây là một vấn đề rất nghiêm túc."
       },
-      "naturalUsage": "Dùng khi sự việc cần được xem xét nghiêm chỉnh, không thể xem nhẹ."
+      "naturalUsage": "Dùng khi sự việc cần được xem xét nghiêm chỉnh, không thể xem nhẹ.",
+      "imagePrompt": "Thầy giáo có nét mặt nghiêm túc trao đổi vấn đề quan trọng với cả lớp đang im lặng."
     },
     {
       "id": "boya-03-w031",
@@ -3111,7 +3141,8 @@
         "pinyin": "Míngtiān de huìyì yóu jīnglǐ zhǔchí.",
         "vi": "Cuộc họp ngày mai do quản lý chủ trì."
       },
-      "naturalUsage": "Dùng khi chỉ người điều hành cuộc họp và mời các thành viên phát biểu."
+      "naturalUsage": "Dùng khi chỉ người điều hành cuộc họp và mời các thành viên phát biểu.",
+      "imagePrompt": "Người dẫn chương trình cầm micro trên sân khấu và đưa tay giới thiệu khách mời."
     },
     {
       "id": "boya-03-w032",
@@ -3217,7 +3248,8 @@
         "pinyin": "Tā shuō pǔtōnghuà yǒu yìdiǎnr nánfāng kǒuyīn.",
         "vi": "Anh ấy nói tiếng Phổ thông có chút giọng miền Nam."
       },
-      "naturalUsage": "Dùng khi nhận xét dấu ấn vùng miền trong cách phát âm."
+      "naturalUsage": "Dùng khi nhận xét dấu ấn vùng miền trong cách phát âm.",
+      "imagePrompt": "Hai người từ hai vùng cùng nói vào micro, hai dải sóng giọng nói có đường nét khác nhau."
     },
     {
       "id": "boya-03-w033",
@@ -3302,7 +3334,8 @@
         "pinyin": "Wǒmen diǎn yì pán gǔlǎoròu ba.",
         "vi": "Chúng ta gọi một đĩa thịt heo chua ngọt nhé."
       },
-      "naturalUsage": "Dùng khi gọi món trên thực đơn, thường đi với động từ chỉ gọi món."
+      "naturalUsage": "Dùng khi gọi món trên thực đơn, thường đi với động từ chỉ gọi món.",
+      "imagePrompt": "Đĩa thịt lợn chiên phủ sốt chua ngọt bóng bên các miếng dứa và ớt chuông nhiều màu."
     },
     {
       "id": "boya-03-w034",
@@ -3387,7 +3420,10 @@
         "pinyin": "Qǐng gěi wǒmen lái yì pán xīhóngshì chǎo jīdàn.",
         "vi": "Cho chúng tôi một đĩa trứng xào cà chua."
       },
-      "naturalUsage": "Dùng khi gọi món trong quán ăn hoặc nói về khẩu phần."
+      "naturalUsage": "Dùng khi gọi món trong quán ăn hoặc nói về khẩu phần.",
+      "imagePrompt": "Đĩa trứng vàng xào cà chua đỏ rắc hành lá, bên cạnh là đũa và khăn xanh trên bàn gỗ.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w034.webp",
+      "imageAlt": "Đĩa trứng vàng xào cà chua đỏ rắc hành lá, bên cạnh là đũa và khăn xanh trên bàn gỗ."
     }
   ],
   "exercises": [

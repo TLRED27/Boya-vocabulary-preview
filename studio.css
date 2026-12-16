@@ -753,3 +753,124 @@ main {
 #chatRound {
   scroll-margin-top: 9rem;
 }
+
+.visualSetting {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.visualSetting select,
+#pictureImport input:not([type="checkbox"]),
+#pictureImport button {
+  padding: 0.6rem 0.75rem;
+  background: transparent;
+  color: inherit;
+  border: 1px solid #8493a680;
+  border-radius: 0.8rem;
+  max-width: 100%;
+  min-height: 44px;
+}
+.visualSetting option {
+  color: #18212c;
+  background: white;
+}
+.vocabEmoji,
+.vocabPicture {
+  align-self: center;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 0.85rem;
+  overflow: hidden;
+  background: #8493a615;
+}
+.vocabEmoji {
+  width: 48px;
+  height: 48px;
+  font-size: 1.875rem;
+}
+.vocabEmoji.pictureFallback,
+.vocabPicture {
+  height: auto;
+  width: min(100%, 144px);
+  aspect-ratio: 16/9;
+  position: relative;
+  cursor: zoom-in;
+  box-shadow: 0 0 0 1px #8292a533;
+}
+.vocabPicture:disabled {
+  cursor: default;
+}
+.vocabPicture img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  visibility: hidden;
+}
+.vocabPicture:not(:disabled) img {
+  visibility: visible;
+}
+.vocabPicture:not(:disabled) .vocabEmoji {
+  visibility: hidden;
+}
+@media (max-width: 640px) {
+  .vocabEmoji.pictureFallback,
+  .vocabPicture {
+    width: 112px;
+  }
+}
+#pictureViewer {
+  width: min(94vw, 680px);
+  padding: 0.9rem;
+}
+#pictureViewer form {
+  display: flex;
+  justify-content: end;
+  margin-bottom: 0.6rem;
+}
+#pictureViewer img {
+  width: 100%;
+  height: auto;
+  max-height: 68vh;
+  object-fit: contain;
+  border-radius: 0.85rem;
+}
+#pictureViewer figcaption {
+  margin-top: 0.7rem;
+  font-size: 0.9rem;
+}
+#pictureImport {
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+  margin: 0.75rem 0;
+}
+#pictureImport summary {
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.65rem 0;
+}
+#pictureReview > div {
+  max-height: 42vh;
+  overflow: auto;
+}
+#pictureReview label {
+  display: block;
+  margin: 0.7rem 0;
+}
+#pictureReview img {
+  display: block;
+  width: 160px;
+  height: auto;
+  border-radius: 0.6rem;
+}
+#pictureReview input:not([type="checkbox"]) {
+  display: block;
+  width: 100%;
+}
+
+.vocabEmoji.pictureFallback {
+  cursor: default;
+}

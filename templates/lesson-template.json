@@ -118,7 +118,8 @@
         "cn": "我每天写日记。",
         "pinyin": "Wǒ měitiān xiě rìjì.",
         "vi": "Tôi viết nhật ký mỗi ngày."
-      }
+      },
+      "imagePrompt": "Sinh viên ghi nhật ký trong cuốn sổ riêng dưới đèn bàn buổi tối, góc nhìn không thấy chữ viết."
     }
   ],
   "exercises": [
