@@ -81,7 +81,17 @@ const speaking = (() => {
               ? "different"
               : "review",
       matched: q.hints
-        .filter((t) => input.includes(voiceNorm(t.cn)))
+        .filter((t) => {
+          // Match the fixed parts of patterns like 既…又… in order.
+          const parts = t.cn.split(/…+/).map(voiceNorm).filter(Boolean);
+          let cursor = 0;
+          return parts.length && parts.every((part, i) => {
+            const at = input.indexOf(part, cursor + (i ? 1 : 0));
+            if (at < 0) return false;
+            cursor = at + part.length;
+            return true;
+          });
+        })
         .map((t) => t.cn),
     };
   }

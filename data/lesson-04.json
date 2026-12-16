@@ -1,0 +1,5686 @@
+{
+  "format": "boya-3",
+  "lessonId": "boya-04",
+  "title": "Bài 4 · Trẻ em học ngôn ngữ",
+  "name": {
+    "cn": "儿童学语言",
+    "pinyin": "Értóng xué yǔyán",
+    "vi": "Trẻ em học ngôn ngữ"
+  },
+  "source": {
+    "book": "Giáo trình Hán ngữ Boya – Tiền trung cấp, tập 1, ấn bản thứ hai",
+    "lesson": 4,
+    "pages": "Mục lục PDF 11 (in 1). Từ vựng PDF 53–54 (in 39–40). Bài đọc PDF 55–56 (in 41–42)."
+  },
+  "words": [
+    {
+      "id": "boya-04-w001",
+      "order": 1,
+      "word": "儿童",
+      "pinyin": "értóng",
+      "pos": "Danh từ",
+      "meaning": "trẻ em",
+      "emoji": "🧒",
+      "core": "Chỉ trẻ em như một nhóm tuổi, thường gặp trong giáo dục và dịch vụ.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "儿童读物",
+            "pinyin": "értóng dúwù",
+            "vi": "sách dành cho trẻ em"
+          },
+          "context": "Đặt trước danh từ để chỉ đối tượng sử dụng, thường không cần trợ từ nối.",
+          "examples": [
+            {
+              "cn": "这里有很多儿童读物。",
+              "pinyin": "Zhèlǐ yǒu hěnduō értóng dúwù.",
+              "vi": "Ở đây có nhiều sách cho trẻ em."
+            },
+            {
+              "cn": "姐姐在书店买了两本儿童读物。",
+              "pinyin": "Jiějie zài shūdiàn mǎi le liǎngběn értóng dúwù.",
+              "vi": "Chị mua hai cuốn sách thiếu nhi ở hiệu sách."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "这里有很多儿童读物。",
+        "pinyin": "Zhèlǐ yǒu hěnduō értóng dúwù.",
+        "vi": "Ở đây có nhiều sách cho trẻ em."
+      },
+      "collocations": [
+        {
+          "cn": "儿童读物",
+          "pinyin": "értóng dúwù",
+          "vi": "sách dành cho trẻ em"
+        },
+        {
+          "cn": "儿童医院",
+          "pinyin": "értóng yīyuàn",
+          "vi": "bệnh viện nhi"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "儿童读物",
+            "pinyin": "értóng dúwù",
+            "vi": "sách dành cho trẻ em"
+          },
+          "explanation": "Đặt trước danh từ để chỉ đối tượng sử dụng, thường không cần trợ từ nối. Chỉ trẻ em như một nhóm tuổi, thường gặp trong giáo dục và dịch vụ."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "孩子",
+            "pinyin": "háizi",
+            "vi": "đứa trẻ, con"
+          },
+          "difference": "Trong gia đình, khi nói về con mình, dùng từ này tự nhiên hơn."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "三个的儿童",
+            "pinyin": "sānge de értóng",
+            "vi": "ba trẻ em"
+          },
+          "correction": {
+            "cn": "三个儿童",
+            "pinyin": "sānge értóng",
+            "vi": "ba trẻ em"
+          },
+          "explanation": "Cụm số lượng đứng trực tiếp trước danh từ, không chen trợ từ sở hữu."
+        }
+      ],
+      "imagePrompt": "Một nhóm trẻ nhỏ ngồi đọc sách tranh trên thảm, cô giáo quỳ bên cạnh. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w001.webp",
+      "imageAlt": "Một nhóm trẻ nhỏ ngồi đọc sách tranh trên thảm, cô giáo quỳ bên cạnh."
+    },
+    {
+      "id": "boya-04-w002",
+      "order": 2,
+      "word": "……学",
+      "pinyin": "…xué",
+      "pos": "Hậu tố",
+      "meaning": "ngành học, môn khoa học",
+      "emoji": "🎓",
+      "core": "Gắn sau lĩnh vực nghiên cứu để tạo tên ngành.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "语言学",
+            "pinyin": "yǔyánxué",
+            "vi": "ngôn ngữ học"
+          },
+          "context": "Đặt cuối tên ngành. Cả từ ghép là danh từ, có thể làm tân ngữ sau động từ học.",
+          "examples": [
+            {
+              "cn": "我对语言学很感兴趣。",
+              "pinyin": "Wǒ duì yǔyánxué hěn gǎn xìngqù.",
+              "vi": "Tôi rất thích ngôn ngữ học."
+            },
+            {
+              "cn": "她想去北京学语言学。",
+              "pinyin": "Tā xiǎng qù Běijīng xué yǔyánxué.",
+              "vi": "Cô ấy muốn đến Bắc Kinh học ngôn ngữ học."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "心理学",
+            "pinyin": "xīnlǐxué",
+            "vi": "tâm lý học"
+          },
+          "context": "Khi ghép với tên một lĩnh vực, hậu tố tạo danh từ có thể bổ nghĩa cho người làm chuyên môn.",
+          "examples": [
+            {
+              "cn": "她是一位心理学专家。",
+              "pinyin": "Tā shì yíwèi xīnlǐxué zhuānjiā.",
+              "vi": "Cô ấy là chuyên gia tâm lý học."
+            },
+            {
+              "cn": "爸爸教心理学。",
+              "pinyin": "Bàba jiāo xīnlǐxué.",
+              "vi": "Bố dạy tâm lý học."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "我对语言学很感兴趣。",
+        "pinyin": "Wǒ duì yǔyánxué hěn gǎn xìngqù.",
+        "vi": "Tôi rất thích ngôn ngữ học."
+      },
+      "collocations": [
+        {
+          "cn": "语言学",
+          "pinyin": "yǔyánxué",
+          "vi": "ngôn ngữ học"
+        },
+        {
+          "cn": "医学",
+          "pinyin": "yīxué",
+          "vi": "y học"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "语言学",
+            "pinyin": "yǔyánxué",
+            "vi": "ngôn ngữ học"
+          },
+          "explanation": "Đặt cuối tên ngành. Cả từ ghép là danh từ, có thể làm tân ngữ sau động từ học. Gắn sau lĩnh vực nghiên cứu để tạo tên ngành."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "学语言",
+            "pinyin": "xué yǔyán",
+            "vi": "học ngôn ngữ"
+          },
+          "difference": "Đảo vị trí sẽ tạo cụm động từ diễn tả hoạt động học, không còn là tên ngành."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "我想研究学语言。",
+            "pinyin": "Wǒ xiǎng yánjiū xué yǔyán.",
+            "vi": "Tôi muốn nghiên cứu ngôn ngữ học."
+          },
+          "correction": {
+            "cn": "我想研究语言学。",
+            "pinyin": "Wǒ xiǎng yánjiū yǔyánxué.",
+            "vi": "Tôi muốn nghiên cứu ngôn ngữ học."
+          },
+          "explanation": "Cụm sau động từ nghiên cứu phải là tên ngành nếu đó là điều muốn nói."
+        }
+      ],
+      "imagePrompt": "Sinh viên ở ngã rẽ trong trường đại học, mỗi lối dẫn tới một phòng học với kính hiển vi hoặc mô hình hành tinh. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w002.webp",
+      "imageAlt": "Sinh viên ở ngã rẽ trong trường đại học, mỗi lối dẫn tới một phòng học với kính hiển vi hoặc mô hình hành tinh."
+    },
+    {
+      "id": "boya-04-w003",
+      "order": 3,
+      "word": "心理",
+      "pinyin": "xīnlǐ",
+      "pos": "Danh từ",
+      "meaning": "tâm lý",
+      "emoji": "🧠",
+      "core": "Chỉ suy nghĩ, cảm xúc và động cơ bên trong con người.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "儿童心理",
+            "pinyin": "értóng xīnlǐ",
+            "vi": "tâm lý trẻ em"
+          },
+          "context": "Đặt sau nhóm người được tìm hiểu, làm tân ngữ của động từ nghiên cứu hoặc tìm hiểu.",
+          "examples": [
+            {
+              "cn": "这位老师很了解儿童心理。",
+              "pinyin": "Zhèwèi lǎoshī hěn liǎojiě értóng xīnlǐ.",
+              "vi": "Thầy giáo này rất hiểu tâm lý trẻ em."
+            },
+            {
+              "cn": "妈妈最近在研究儿童心理。",
+              "pinyin": "Māma zuìjìn zài yánjiū értóng xīnlǐ.",
+              "vi": "Gần đây mẹ đang nghiên cứu tâm lý trẻ em."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "做好心理准备",
+            "pinyin": "zuòhǎo xīnlǐ zhǔnbèi",
+            "vi": "chuẩn bị sẵn tâm lý"
+          },
+          "context": "Dùng trước một thử thách, cụm chỉ tâm lý bổ nghĩa cho sự chuẩn bị.",
+          "examples": [
+            {
+              "cn": "我已经做好心理准备了。",
+              "pinyin": "Wǒ yǐjīng zuòhǎo xīnlǐ zhǔnbèi le.",
+              "vi": "Tôi đã chuẩn bị sẵn tâm lý rồi."
+            },
+            {
+              "cn": "出发前要做好心理准备。",
+              "pinyin": "Chūfā qián yào zuòhǎo xīnlǐ zhǔnbèi.",
+              "vi": "Trước khi lên đường cần chuẩn bị sẵn tâm lý."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "这位老师很了解儿童心理。",
+        "pinyin": "Zhèwèi lǎoshī hěn liǎojiě értóng xīnlǐ.",
+        "vi": "Thầy giáo này rất hiểu tâm lý trẻ em."
+      },
+      "collocations": [
+        {
+          "cn": "儿童心理",
+          "pinyin": "értóng xīnlǐ",
+          "vi": "tâm lý trẻ em"
+        },
+        {
+          "cn": "心理准备",
+          "pinyin": "xīnlǐ zhǔnbèi",
+          "vi": "sự chuẩn bị về tâm lý"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "儿童心理",
+            "pinyin": "értóng xīnlǐ",
+            "vi": "tâm lý trẻ em"
+          },
+          "explanation": "Đặt sau nhóm người được tìm hiểu, làm tân ngữ của động từ nghiên cứu hoặc tìm hiểu. Chỉ suy nghĩ, cảm xúc và động cơ bên trong con người."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "心里",
+            "pinyin": "xīnli",
+            "vi": "trong lòng"
+          },
+          "difference": "Dùng để nói điều thầm nghĩ hoặc cảm nhận trong lòng, không dùng làm tên lĩnh vực nghiên cứu."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "儿童心里学",
+            "pinyin": "értóng xīnli xué",
+            "vi": "tâm lý học trẻ em"
+          },
+          "correction": {
+            "cn": "儿童心理学",
+            "pinyin": "értóng xīnlǐxué",
+            "vi": "tâm lý học trẻ em"
+          },
+          "explanation": "Âm cuối của từ chỉ tâm lý mang thanh ba và dùng chữ chỉ lý lẽ, không dùng chữ chỉ bên trong."
+        }
+      ],
+      "imagePrompt": "Nhà tư vấn quan sát em bé đang ôm gấu bông, bong bóng suy nghĩ của bé hiện cảnh phải chia tay mẹ. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w003.webp",
+      "imageAlt": "Nhà tư vấn quan sát em bé đang ôm gấu bông, bong bóng suy nghĩ của bé hiện cảnh phải chia tay mẹ."
+    },
+    {
+      "id": "boya-04-w004",
+      "order": 4,
+      "word": "通过",
+      "pinyin": "tōngguò",
+      "pos": "Giới từ",
+      "meaning": "thông qua, bằng cách",
+      "emoji": "🔎",
+      "core": "Nêu phương tiện hoặc quá trình giúp đạt kết quả.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "通过观察",
+            "pinyin": "tōngguò guānchá",
+            "vi": "thông qua quan sát"
+          },
+          "context": "Đặt trước hoạt động làm phương tiện, rồi nêu điều phát hiện được ở vế chính.",
+          "examples": [
+            {
+              "cn": "通过观察，我发现他怕猫。",
+              "pinyin": "Tōngguò guānchá, wǒ fāxiàn tā pà māo.",
+              "vi": "Qua quan sát, tôi phát hiện cậu bé sợ mèo."
+            },
+            {
+              "cn": "老师通过观察了解每个孩子的需要。",
+              "pinyin": "Lǎoshī tōngguò guānchá liǎojiě měige háizi de xūyào.",
+              "vi": "Giáo viên tìm hiểu nhu cầu của từng trẻ qua quan sát."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "通过观察，我发现他怕猫。",
+        "pinyin": "Tōngguò guānchá, wǒ fāxiàn tā pà māo.",
+        "vi": "Qua quan sát, tôi phát hiện cậu bé sợ mèo."
+      },
+      "collocations": [
+        {
+          "cn": "通过观察",
+          "pinyin": "tōngguò guānchá",
+          "vi": "thông qua quan sát"
+        },
+        {
+          "cn": "通过练习",
+          "pinyin": "tōngguò liànxí",
+          "vi": "qua luyện tập"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "通过观察",
+            "pinyin": "tōngguò guānchá",
+            "vi": "thông qua quan sát"
+          },
+          "explanation": "Đặt trước hoạt động làm phương tiện, rồi nêu điều phát hiện được ở vế chính. Nêu phương tiện hoặc quá trình giúp đạt kết quả."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "由于",
+            "pinyin": "yóuyú",
+            "vi": "do, bởi vì"
+          },
+          "difference": "Nêu nguyên nhân của sự việc, không giới thiệu phương pháp chủ động."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "我观察通过了解孩子。",
+            "pinyin": "Wǒ guānchá tōngguò liǎojiě háizi.",
+            "vi": "Tôi tìm hiểu trẻ qua quan sát."
+          },
+          "correction": {
+            "cn": "我通过观察了解孩子。",
+            "pinyin": "Wǒ tōngguò guānchá liǎojiě háizi.",
+            "vi": "Tôi tìm hiểu trẻ qua quan sát."
+          },
+          "explanation": "Giới từ đứng trước phương pháp, không đứng sau nó."
+        }
+      ],
+      "imagePrompt": "Nhà nghiên cứu nhìn qua kính lúp và phát hiện các đường gân nhỏ trên lá, nhấn vào dụng cụ giúp nhìn rõ. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w004.webp",
+      "imageAlt": "Nhà nghiên cứu nhìn qua kính lúp và phát hiện các đường gân nhỏ trên lá, nhấn vào dụng cụ giúp nhìn rõ."
+    },
+    {
+      "id": "boya-04-w005",
+      "order": 5,
+      "word": "吃惊",
+      "pinyin": "chī jīng",
+      "pos": "Động từ ly hợp",
+      "meaning": "ngạc nhiên, sửng sốt",
+      "emoji": "😲",
+      "core": "Phản ứng khi sự việc khác xa dự đoán.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "大吃一惊",
+            "pinyin": "dàchīyìjīng",
+            "vi": "hết sức ngạc nhiên"
+          },
+          "context": "Đặt sau chủ thể trải nghiệm. Có thể tách hai âm tiết để chen lượng hoặc dấu hiệu hoàn thành.",
+          "examples": [
+            {
+              "cn": "听到这个价格，我大吃一惊。",
+              "pinyin": "Tīngdào zhège jiàgé, wǒ dàchīyìjīng.",
+              "vi": "Nghe giá này tôi sửng sốt."
+            },
+            {
+              "cn": "他一开门就吃了一惊。",
+              "pinyin": "Tā yì kāimén jiù chī le yì jīng.",
+              "vi": "Vừa mở cửa anh ấy đã giật mình."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "让人吃惊",
+            "pinyin": "ràng rén chījīng",
+            "vi": "khiến người ta ngạc nhiên"
+          },
+          "context": "Đặt sự việc gây bất ngờ làm chủ ngữ, người trải nghiệm đứng giữa động từ gây khiến và cảm xúc.",
+          "examples": [
+            {
+              "cn": "这个消息真让人吃惊。",
+              "pinyin": "Zhège xiāoxī zhēn ràng rén chījīng.",
+              "vi": "Tin này thật khiến người ta ngạc nhiên."
+            },
+            {
+              "cn": "他的进步让老师很吃惊。",
+              "pinyin": "Tā de jìnbù ràng lǎoshī hěn chījīng.",
+              "vi": "Sự tiến bộ của cậu ấy khiến cô rất ngạc nhiên."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "听到这个价格，我大吃一惊。",
+        "pinyin": "Tīngdào zhège jiàgé, wǒ dàchīyìjīng.",
+        "vi": "Nghe giá này tôi sửng sốt."
+      },
+      "collocations": [
+        {
+          "cn": "大吃一惊",
+          "pinyin": "dàchīyìjīng",
+          "vi": "hết sức ngạc nhiên"
+        },
+        {
+          "cn": "令人吃惊",
+          "pinyin": "lìngrénchījīng",
+          "vi": "khiến người ta ngạc nhiên"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "大吃一惊",
+            "pinyin": "dàchīyìjīng",
+            "vi": "hết sức ngạc nhiên"
+          },
+          "explanation": "Đặt sau chủ thể trải nghiệm. Có thể tách hai âm tiết để chen lượng hoặc dấu hiệu hoàn thành. Phản ứng khi sự việc khác xa dự đoán."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "惊喜",
+            "pinyin": "jīngxǐ",
+            "vi": "bất ngờ vui sướng"
+          },
+          "difference": "Có niềm vui đi kèm, còn ngạc nhiên có thể do tin xấu."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "他吃惊了一惊。",
+            "pinyin": "Tā chījīng le yì jīng.",
+            "vi": "Anh ấy giật mình."
+          },
+          "correction": {
+            "cn": "他吃了一惊。",
+            "pinyin": "Tā chī le yì jīng.",
+            "vi": "Anh ấy giật mình."
+          },
+          "explanation": "Khi tách từ, không lặp thành tố chỉ sự kinh ngạc."
+        }
+      ],
+      "imagePrompt": "Cậu bé mở hộp giày, mắt tròn miệng há khi mèo con bất ngờ thò đầu ra. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w005.webp",
+      "imageAlt": "Cậu bé mở hộp giày, mắt tròn miệng há khi mèo con bất ngờ thò đầu ra."
+    },
+    {
+      "id": "boya-04-w006",
+      "order": 6,
+      "word": "母语",
+      "pinyin": "mǔyǔ",
+      "pos": "Danh từ",
+      "meaning": "tiếng mẹ đẻ",
+      "emoji": "🗣️",
+      "core": "Ngôn ngữ tiếp thu tự nhiên từ nhỏ, có thể có hơn một.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "用母语",
+            "pinyin": "yòng mǔyǔ",
+            "vi": "dùng tiếng mẹ đẻ"
+          },
+          "context": "Đặt cụm chỉ ngôn ngữ trước hành động nói, kể hoặc giải thích.",
+          "examples": [
+            {
+              "cn": "奶奶用母语给我讲故事。",
+              "pinyin": "Nǎinai yòng mǔyǔ gěi wǒ jiǎng gùshi.",
+              "vi": "Bà kể chuyện cho tôi bằng tiếng mẹ đẻ."
+            },
+            {
+              "cn": "他习惯用母语记笔记。",
+              "pinyin": "Tā xíguàn yòng mǔyǔ jì bǐjì.",
+              "vi": "Anh ấy quen ghi chép bằng tiếng mẹ đẻ."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "奶奶用母语给我讲故事。",
+        "pinyin": "Nǎinai yòng mǔyǔ gěi wǒ jiǎng gùshi.",
+        "vi": "Bà kể chuyện cho tôi bằng tiếng mẹ đẻ."
+      },
+      "collocations": [
+        {
+          "cn": "用母语",
+          "pinyin": "yòng mǔyǔ",
+          "vi": "dùng tiếng mẹ đẻ"
+        },
+        {
+          "cn": "我的母语",
+          "pinyin": "wǒ de mǔyǔ",
+          "vi": "tiếng mẹ đẻ của tôi"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "用母语",
+            "pinyin": "yòng mǔyǔ",
+            "vi": "dùng tiếng mẹ đẻ"
+          },
+          "explanation": "Đặt cụm chỉ ngôn ngữ trước hành động nói, kể hoặc giải thích. Ngôn ngữ tiếp thu tự nhiên từ nhỏ, có thể có hơn một."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "外语",
+            "pinyin": "wàiyǔ",
+            "vi": "ngoại ngữ"
+          },
+          "difference": "Xét theo người học, một ngôn ngữ có thể là ngoại ngữ của người này và tiếng mẹ đẻ của người khác."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "我的母亲语",
+            "pinyin": "wǒ de mǔqīn yǔ",
+            "vi": "tiếng mẹ đẻ của tôi"
+          },
+          "correction": {
+            "cn": "我的母语",
+            "pinyin": "wǒ de mǔyǔ",
+            "vi": "tiếng mẹ đẻ của tôi"
+          },
+          "explanation": "Đây là từ ghép cố định, không mở rộng âm đầu thành danh từ hai âm tiết chỉ mẹ."
+        }
+      ],
+      "imagePrompt": "Mẹ bế em bé tập nói ở nhà, cả hai bắt chước cùng khẩu hình khi chỉ vào quả táo. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w006.webp",
+      "imageAlt": "Mẹ bế em bé tập nói ở nhà, cả hai bắt chước cùng khẩu hình khi chỉ vào quả táo."
+    },
+    {
+      "id": "boya-04-w007",
+      "order": 7,
+      "word": "相同",
+      "pinyin": "xiāngtóng",
+      "pos": "Tính từ",
+      "meaning": "giống nhau, trùng nhau",
+      "emoji": "👯",
+      "core": "Hai đối tượng trùng nhau ở đặc điểm đang xét.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "完全相同",
+            "pinyin": "wánquán xiāngtóng",
+            "vi": "hoàn toàn giống nhau"
+          },
+          "context": "Làm vị ngữ sau hai đối tượng hoặc sau cụm nêu tiêu chí so sánh. Không cần động từ nối.",
+          "examples": [
+            {
+              "cn": "这两张照片完全相同。",
+              "pinyin": "Zhè liǎngzhāng zhàopiān wánquán xiāngtóng.",
+              "vi": "Hai tấm ảnh này giống hệt nhau."
+            },
+            {
+              "cn": "我们俩的答案完全相同。",
+              "pinyin": "Wǒmen liǎ de dá'àn wánquán xiāngtóng.",
+              "vi": "Đáp án của hai đứa mình giống hệt nhau."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "这两张照片完全相同。",
+        "pinyin": "Zhè liǎngzhāng zhàopiān wánquán xiāngtóng.",
+        "vi": "Hai tấm ảnh này giống hệt nhau."
+      },
+      "collocations": [
+        {
+          "cn": "完全相同",
+          "pinyin": "wánquán xiāngtóng",
+          "vi": "hoàn toàn giống nhau"
+        },
+        {
+          "cn": "相同的条件",
+          "pinyin": "xiāngtóng de tiáojiàn",
+          "vi": "điều kiện như nhau"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "完全相同",
+            "pinyin": "wánquán xiāngtóng",
+            "vi": "hoàn toàn giống nhau"
+          },
+          "explanation": "Làm vị ngữ sau hai đối tượng hoặc sau cụm nêu tiêu chí so sánh. Không cần động từ nối. Hai đối tượng trùng nhau ở đặc điểm đang xét."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "相似",
+            "pinyin": "xiāngsì",
+            "vi": "tương tự"
+          },
+          "difference": "Chỉ cần có nét giống, vẫn có thể khác ở chính đặc điểm đang so."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "两个答案是相同。",
+            "pinyin": "Liǎngge dá'àn shì xiāngtóng.",
+            "vi": "Hai đáp án giống nhau."
+          },
+          "correction": {
+            "cn": "两个答案相同。",
+            "pinyin": "Liǎngge dá'àn xiāngtóng.",
+            "vi": "Hai đáp án giống nhau."
+          },
+          "explanation": "Trong câu miêu tả trung tính, tính từ trực tiếp làm vị ngữ. Nếu dùng động từ nối thì cần trợ từ kết thúc tương ứng."
+        }
+      ],
+      "imagePrompt": "Hai bạn đứng cạnh nhau giơ hai bức tranh thuyền buồm giống hệt nhau cả màu lẫn vị trí. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w007.webp",
+      "imageAlt": "Hai bạn đứng cạnh nhau giơ hai bức tranh thuyền buồm giống hệt nhau cả màu lẫn vị trí."
+    },
+    {
+      "id": "boya-04-w008",
+      "order": 8,
+      "word": "地方",
+      "pinyin": "dìfang",
+      "pos": "Danh từ",
+      "meaning": "điểm, khía cạnh hoặc nơi chốn",
+      "emoji": "📍",
+      "core": "Trong bài, từ này chỉ một khía cạnh có thể đem ra so sánh.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "不同的地方",
+            "pinyin": "bùtóng de dìfang",
+            "vi": "điểm khác nhau"
+          },
+          "context": "Đặt sau cụm miêu tả có trợ từ nối để chỉ mặt khác biệt giữa các đối tượng.",
+          "examples": [
+            {
+              "cn": "这两个故事有什么不同的地方？",
+              "pinyin": "Zhè liǎngge gùshi yǒu shénme bùtóng de dìfang?",
+              "vi": "Hai câu chuyện này có điểm gì khác nhau?"
+            },
+            {
+              "cn": "我只找到一个不同的地方。",
+              "pinyin": "Wǒ zhǐ zhǎodào yíge bùtóng de dìfang.",
+              "vi": "Tôi chỉ tìm được một điểm khác biệt."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "安静的地方",
+            "pinyin": "ānjìng de dìfang",
+            "vi": "nơi yên tĩnh"
+          },
+          "context": "Khi nói về không gian cụ thể, dùng sau từ miêu tả hoặc sau lượng từ chỉ một nơi.",
+          "examples": [
+            {
+              "cn": "我想找个安静的地方看书。",
+              "pinyin": "Wǒ xiǎng zhǎo ge ānjìng de dìfang kànshū.",
+              "vi": "Tôi muốn tìm nơi yên tĩnh đọc sách."
+            },
+            {
+              "cn": "这个地方离学校很近。",
+              "pinyin": "Zhège dìfang lí xuéxiào hěn jìn.",
+              "vi": "Nơi này rất gần trường."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "这两个故事有什么不同的地方？",
+        "pinyin": "Zhè liǎngge gùshi yǒu shénme bùtóng de dìfang?",
+        "vi": "Hai câu chuyện này có điểm gì khác nhau?"
+      },
+      "collocations": [
+        {
+          "cn": "不同的地方",
+          "pinyin": "bùtóng de dìfang",
+          "vi": "điểm khác nhau"
+        },
+        {
+          "cn": "相同的地方",
+          "pinyin": "xiāngtóng de dìfang",
+          "vi": "điểm giống nhau"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "不同的地方",
+            "pinyin": "bùtóng de dìfang",
+            "vi": "điểm khác nhau"
+          },
+          "explanation": "Đặt sau cụm miêu tả có trợ từ nối để chỉ mặt khác biệt giữa các đối tượng. Trong bài, từ này chỉ một khía cạnh có thể đem ra so sánh."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "地点",
+            "pinyin": "dìdiǎn",
+            "vi": "địa điểm"
+          },
+          "difference": "Chỉ địa điểm cụ thể của sự việc, không thay được khi nói về khía cạnh."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "相同的地点",
+            "pinyin": "xiāngtóng de dìdiǎn",
+            "vi": "điểm giống nhau"
+          },
+          "correction": {
+            "cn": "相同的地方",
+            "pinyin": "xiāngtóng de dìfang",
+            "vi": "điểm giống nhau"
+          },
+          "explanation": "Cụm đầu chỉ đúng khi nói về địa điểm trùng nhau, không diễn tả nét chung của hai câu chuyện."
+        }
+      ],
+      "imagePrompt": "Bé chỉ vào chiếc đuôi cong trên một trong hai hình mèo gần giống nhau, con còn lại có đuôi thẳng. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w008.webp",
+      "imageAlt": "Bé so sánh hai hình mèo và phát hiện điểm khác nhau ở chiếc đuôi cong và đuôi thẳng."
+    },
+    {
+      "id": "boya-04-w009",
+      "order": 9,
+      "word": "比如",
+      "pinyin": "bǐrú",
+      "pos": "Động từ",
+      "meaning": "ví dụ như",
+      "emoji": "💡",
+      "core": "Dẫn một trường hợp cụ thể để làm rõ ý khái quát.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "比如说",
+            "pinyin": "bǐrúshuō",
+            "vi": "chẳng hạn như"
+          },
+          "context": "Dùng trước ví dụ, có thể mở đầu câu tiếp theo trong lời nói.",
+          "examples": [
+            {
+              "cn": "我喜欢球类运动，比如足球和网球。",
+              "pinyin": "Wǒ xǐhuān qiúlèiyùndòng, bǐrú zúqiú hé wǎngqiú.",
+              "vi": "Tôi thích các môn bóng, chẳng hạn bóng đá và quần vợt."
+            },
+            {
+              "cn": "有些事可以明天做，比如说洗车。",
+              "pinyin": "Yǒuxiē shì kěyǐ míngtiān zuò, bǐrúshuō xǐchē.",
+              "vi": "Có việc có thể làm ngày mai, chẳng hạn rửa xe."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "我喜欢球类运动，比如足球和网球。",
+        "pinyin": "Wǒ xǐhuān qiúlèiyùndòng, bǐrú zúqiú hé wǎngqiú.",
+        "vi": "Tôi thích các môn bóng, chẳng hạn bóng đá và quần vợt."
+      },
+      "collocations": [
+        {
+          "cn": "比如说",
+          "pinyin": "bǐrúshuō",
+          "vi": "chẳng hạn như"
+        },
+        {
+          "cn": "比如苹果",
+          "pinyin": "bǐrú píngguǒ",
+          "vi": "ví dụ như táo"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "比如说",
+            "pinyin": "bǐrúshuō",
+            "vi": "chẳng hạn như"
+          },
+          "explanation": "Dùng trước ví dụ, có thể mở đầu câu tiếp theo trong lời nói. Dẫn một trường hợp cụ thể để làm rõ ý khái quát."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "例如",
+            "pinyin": "lìrú",
+            "vi": "ví dụ"
+          },
+          "difference": "Thường gặp trong văn viết trang trọng, hai từ gần nghĩa khi liệt kê."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "我喜欢水果，苹果比如。",
+            "pinyin": "Wǒ xǐhuān shuǐguǒ, píngguǒ bǐrú.",
+            "vi": "Tôi thích trái cây, chẳng hạn táo."
+          },
+          "correction": {
+            "cn": "我喜欢水果，比如苹果。",
+            "pinyin": "Wǒ xǐhuān shuǐguǒ, bǐrú píngguǒ.",
+            "vi": "Tôi thích trái cây, chẳng hạn táo."
+          },
+          "explanation": "Từ dẫn ví dụ phải đi trước trường hợp cụ thể."
+        }
+      ],
+      "imagePrompt": "Người bán chỉ cả giỏ trái cây đa dạng rồi nâng riêng một quả táo làm ví dụ cho khách. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w009.webp",
+      "imageAlt": "Người bán chỉ cả giỏ trái cây đa dạng rồi nâng riêng một quả táo làm ví dụ cho khách."
+    },
+    {
+      "id": "boya-04-w010",
+      "order": 10,
+      "word": "但",
+      "pinyin": "dàn",
+      "pos": "Liên từ",
+      "meaning": "nhưng",
+      "emoji": "↪️",
+      "core": "Mở ra ý tương phản hoặc trái với điều dễ suy ra từ vế trước.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "虽然…但…",
+            "pinyin": "suīrán … dàn …",
+            "vi": "tuy… nhưng…"
+          },
+          "context": "Đặt ở đầu vế sau, có thể lược chủ ngữ nếu hai vế cùng chủ thể.",
+          "examples": [
+            {
+              "cn": "虽然下着雨，但球赛还在继续。",
+              "pinyin": "Suīrán xiàzhe yǔ, dàn qiúsài hái zài jìxù.",
+              "vi": "Tuy trời mưa nhưng trận bóng vẫn tiếp diễn."
+            },
+            {
+              "cn": "这家店很小，但客人很多。",
+              "pinyin": "Zhèjiā diàn hěn xiǎo, dàn kèrén hěnduō.",
+              "vi": "Cửa hàng này nhỏ nhưng rất đông khách."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "虽然下着雨，但球赛还在继续。",
+        "pinyin": "Suīrán xiàzhe yǔ, dàn qiúsài hái zài jìxù.",
+        "vi": "Tuy trời mưa nhưng trận bóng vẫn tiếp diễn."
+      },
+      "collocations": [
+        {
+          "cn": "虽然…但…",
+          "pinyin": "suīrán … dàn …",
+          "vi": "tuy… nhưng…"
+        },
+        {
+          "cn": "但我觉得",
+          "pinyin": "dàn wǒ juéde",
+          "vi": "nhưng tôi thấy"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "虽然…但…",
+            "pinyin": "suīrán … dàn …",
+            "vi": "tuy… nhưng…"
+          },
+          "explanation": "Đặt ở đầu vế sau, có thể lược chủ ngữ nếu hai vế cùng chủ thể. Mở ra ý tương phản hoặc trái với điều dễ suy ra từ vế trước."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "所以",
+            "pinyin": "suǒyǐ",
+            "vi": "vì vậy"
+          },
+          "difference": "Dẫn hệ quả thuận theo nguyên nhân, không diễn đạt sự trái dự đoán."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "虽然很累，所以他还在练习。",
+            "pinyin": "Suīrán hěn lèi, suǒyǐ tā hái zài liànxí.",
+            "vi": "Tuy rất mệt nhưng anh ấy vẫn tập."
+          },
+          "correction": {
+            "cn": "虽然很累，但他还在练习。",
+            "pinyin": "Suīrán hěn lèi, dàn tā hái zài liànxí.",
+            "vi": "Tuy rất mệt nhưng anh ấy vẫn tập."
+          },
+          "explanation": "Vẫn tập khi mệt là sự tương phản, không phải kết quả do mệt."
+        }
+      ],
+      "imagePrompt": "Dưới mưa lớn, cầu thủ vẫn vui vẻ chạy theo bóng trên sân đầy nước. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w010.webp",
+      "imageAlt": "Dưới mưa lớn, cầu thủ vẫn vui vẻ chạy theo bóng trên sân đầy nước."
+    },
+    {
+      "id": "boya-04-w011",
+      "order": 11,
+      "word": "左右",
+      "pinyin": "zuǒyòu",
+      "pos": "Danh từ chỉ ước lượng",
+      "meaning": "khoảng, xấp xỉ",
+      "emoji": "⏳",
+      "core": "Cho phép số thực tế cao hoặc thấp hơn mốc nêu ra một chút.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "十分钟左右",
+            "pinyin": "shífēnzhōng zuǒyòu",
+            "vi": "khoảng mười phút"
+          },
+          "context": "Đặt sau cả cụm số và đơn vị, kể cả khi cụm đó là mốc giờ.",
+          "examples": [
+            {
+              "cn": "走到车站要十分钟左右。",
+              "pinyin": "Zǒu dào chēzhàn yào shífēnzhōng zuǒyòu.",
+              "vi": "Đi bộ đến trạm mất khoảng mười phút."
+            },
+            {
+              "cn": "他下午三点左右到家。",
+              "pinyin": "Tā xiàwǔ sāndiǎn zuǒyòu dào jiā.",
+              "vi": "Anh ấy về nhà khoảng ba giờ chiều."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "走到车站要十分钟左右。",
+        "pinyin": "Zǒu dào chēzhàn yào shífēnzhōng zuǒyòu.",
+        "vi": "Đi bộ đến trạm mất khoảng mười phút."
+      },
+      "collocations": [
+        {
+          "cn": "十分钟左右",
+          "pinyin": "shífēnzhōng zuǒyòu",
+          "vi": "khoảng mười phút"
+        },
+        {
+          "cn": "五岁左右",
+          "pinyin": "wǔsuì zuǒyòu",
+          "vi": "khoảng năm tuổi"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "十分钟左右",
+            "pinyin": "shífēnzhōng zuǒyòu",
+            "vi": "khoảng mười phút"
+          },
+          "explanation": "Đặt sau cả cụm số và đơn vị, kể cả khi cụm đó là mốc giờ. Cho phép số thực tế cao hoặc thấp hơn mốc nêu ra một chút."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "大约",
+            "pinyin": "dàyuē",
+            "vi": "khoảng"
+          },
+          "difference": "Thường đứng trước con số. Khi luyện viết gọn, chỉ cần dùng một cách ước lượng."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "左右五分钟",
+            "pinyin": "zuǒyòu wǔfēnzhōng",
+            "vi": "khoảng năm phút"
+          },
+          "correction": {
+            "cn": "五分钟左右",
+            "pinyin": "wǔfēnzhōng zuǒyòu",
+            "vi": "khoảng năm phút"
+          },
+          "explanation": "Từ ước lượng này đi sau cả đơn vị thời gian."
+        }
+      ],
+      "imagePrompt": "Người chờ xe buýt nhìn đồng hồ không số, kim phút đậm ở giữa hai bóng kim mờ lệch nhẹ về hai phía. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w011.webp",
+      "imageAlt": "Người chờ xe buýt nhìn đồng hồ không số, kim phút đậm ở giữa hai bóng kim mờ lệch nhẹ về hai phía."
+    },
+    {
+      "id": "boya-04-w012",
+      "order": 12,
+      "word": "通常",
+      "pinyin": "tōngcháng",
+      "pos": "Tính từ, thường làm trạng ngữ",
+      "meaning": "thông thường, thường",
+      "emoji": "🗓️",
+      "core": "Nói về điều điển hình, vẫn cho phép ngoại lệ.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "通常会",
+            "pinyin": "tōngcháng huì",
+            "vi": "thường sẽ"
+          },
+          "context": "Đặt trước động từ hoặc động từ năng nguyện để nói điều thường xảy ra.",
+          "examples": [
+            {
+              "cn": "周末我通常会去游泳。",
+              "pinyin": "Zhōumò wǒ tōngcháng huì qù yóuyǒng.",
+              "vi": "Cuối tuần tôi thường đi bơi."
+            },
+            {
+              "cn": "孩子累了通常会哭。",
+              "pinyin": "Háizi lèi le tōngcháng huì kū.",
+              "vi": "Trẻ mệt thường sẽ khóc."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "在通常情况下",
+            "pinyin": "zài tōngcháng qíngkuàng xià",
+            "vi": "trong điều kiện thông thường"
+          },
+          "context": "Đặt trước danh từ chỉ tình huống, cả cụm làm nền cho nhận định theo sau.",
+          "examples": [
+            {
+              "cn": "在通常情况下，快递两天就能到。",
+              "pinyin": "Zài tōngcháng qíngkuàng xià, kuàidì liǎngtiān jiù néng dào.",
+              "vi": "Thông thường hàng chuyển phát chỉ hai ngày là tới."
+            },
+            {
+              "cn": "在通常情况下，我们周日休息。",
+              "pinyin": "Zài tōngcháng qíngkuàng xià, wǒmen zhōurì xiūxī.",
+              "vi": "Trong điều kiện bình thường, chúng tôi nghỉ Chủ nhật."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "周末我通常会去游泳。",
+        "pinyin": "Zhōumò wǒ tōngcháng huì qù yóuyǒng.",
+        "vi": "Cuối tuần tôi thường đi bơi."
+      },
+      "collocations": [
+        {
+          "cn": "通常会",
+          "pinyin": "tōngcháng huì",
+          "vi": "thường sẽ"
+        },
+        {
+          "cn": "通常情况",
+          "pinyin": "tōngcháng qíngkuàng",
+          "vi": "tình huống thông thường"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "通常会",
+            "pinyin": "tōngcháng huì",
+            "vi": "thường sẽ"
+          },
+          "explanation": "Đặt trước động từ hoặc động từ năng nguyện để nói điều thường xảy ra. Nói về điều điển hình, vẫn cho phép ngoại lệ."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "总是",
+            "pinyin": "zǒngshì",
+            "vi": "lúc nào cũng"
+          },
+          "difference": "Mức độ khẳng định mạnh hơn, đôi khi ngụ ý phàn nàn về hành vi lặp lại."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "我去通常游泳。",
+            "pinyin": "Wǒ qù tōngcháng yóuyǒng.",
+            "vi": "Tôi thường đi bơi."
+          },
+          "correction": {
+            "cn": "我通常去游泳。",
+            "pinyin": "Wǒ tōngcháng qù yóuyǒng.",
+            "vi": "Tôi thường đi bơi."
+          },
+          "explanation": "Trạng ngữ tần suất phải bao quát cả cụm đi bơi."
+        }
+      ],
+      "imagePrompt": "Chuỗi cảnh buổi sáng cùng cô gái thường đạp xe đi học, riêng ngày mưa cô đi xe buýt. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w012.webp",
+      "imageAlt": "Chuỗi cảnh buổi sáng cùng cô gái thường đạp xe đi học, riêng ngày mưa cô đi xe buýt."
+    },
+    {
+      "id": "boya-04-w013",
+      "order": 13,
+      "word": "之类",
+      "pinyin": "zhīlèi",
+      "pos": "Cụm chỉ loại",
+      "meaning": "những thứ cùng loại, vân vân",
+      "emoji": "🧺",
+      "core": "Mở rộng từ vài ví dụ sang các sự vật tương tự.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "水果之类的东西",
+            "pinyin": "shuǐguǒ zhīlèi de dōngxi",
+            "vi": "những thứ như trái cây"
+          },
+          "context": "Đặt sau ví dụ. Khi có danh từ bao quát theo sau, thêm trợ từ nối.",
+          "examples": [
+            {
+              "cn": "我带了苹果、香蕉之类的水果。",
+              "pinyin": "Wǒ dài le píngguǒ, xiāngjiāo zhīlèi de shuǐguǒ.",
+              "vi": "Tôi mang theo các loại trái cây như táo và chuối."
+            },
+            {
+              "cn": "别在床上放饼干之类的东西。",
+              "pinyin": "Bié zài chuángshàng fàng bǐnggān zhīlèi de dōngxi.",
+              "vi": "Đừng để những thứ như bánh quy trên giường."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "我带了苹果、香蕉之类的水果。",
+        "pinyin": "Wǒ dài le píngguǒ, xiāngjiāo zhīlèi de shuǐguǒ.",
+        "vi": "Tôi mang theo các loại trái cây như táo và chuối."
+      },
+      "collocations": [
+        {
+          "cn": "水果之类的东西",
+          "pinyin": "shuǐguǒ zhīlèi de dōngxi",
+          "vi": "những thứ như trái cây"
+        },
+        {
+          "cn": "猫狗之类的动物",
+          "pinyin": "māo gǒu zhīlèi de dòngwù",
+          "vi": "những con vật như chó mèo"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "水果之类的东西",
+            "pinyin": "shuǐguǒ zhīlèi de dōngxi",
+            "vi": "những thứ như trái cây"
+          },
+          "explanation": "Đặt sau ví dụ. Khi có danh từ bao quát theo sau, thêm trợ từ nối. Mở rộng từ vài ví dụ sang các sự vật tương tự."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "比如",
+            "pinyin": "bǐrú",
+            "vi": "chẳng hạn"
+          },
+          "difference": "Đứng trước ví dụ, còn cụm đang học khép lại phần nêu ví dụ."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "之类的苹果、梨",
+            "pinyin": "zhīlèi de píngguǒ, lí",
+            "vi": "các loại quả như táo, lê"
+          },
+          "correction": {
+            "cn": "苹果、梨之类的水果",
+            "pinyin": "píngguǒ, lí zhīlèi de shuǐguǒ",
+            "vi": "các loại quả như táo, lê"
+          },
+          "explanation": "Nêu ví dụ trước, sau đó mới mở rộng ra cả nhóm."
+        }
+      ],
+      "imagePrompt": "Bé gom ô tô đồ chơi, tàu hỏa đồ chơi và các mô hình phương tiện tương tự vào cùng một giỏ. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w013.webp",
+      "imageAlt": "Bé xếp ô tô, tàu hỏa và các phương tiện đồ chơi khác vào cùng một giỏ."
+    },
+    {
+      "id": "boya-04-w014",
+      "order": 14,
+      "word": "专家",
+      "pinyin": "zhuānjiā",
+      "pos": "Danh từ",
+      "meaning": "chuyên gia",
+      "emoji": "🧑‍🔬",
+      "core": "Người có kiến thức chuyên sâu về một lĩnh vực.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "语言专家",
+            "pinyin": "yǔyán zhuānjiā",
+            "vi": "chuyên gia ngôn ngữ"
+          },
+          "context": "Đặt lĩnh vực trước danh từ chỉ người. Dùng lượng từ lịch sự khi giới thiệu khách mời.",
+          "examples": [
+            {
+              "cn": "学校请来了一位语言专家。",
+              "pinyin": "Xuéxiào qǐnglái le yíwèi yǔyán zhuānjiā.",
+              "vi": "Trường đã mời một chuyên gia ngôn ngữ đến."
+            },
+            {
+              "cn": "这位语言专家会说六种语言。",
+              "pinyin": "Zhèwèi yǔyán zhuānjiā huì shuō liùzhǒng yǔyán.",
+              "vi": "Chuyên gia ngôn ngữ này nói được sáu thứ tiếng."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "学校请来了一位语言专家。",
+        "pinyin": "Xuéxiào qǐnglái le yíwèi yǔyán zhuānjiā.",
+        "vi": "Trường đã mời một chuyên gia ngôn ngữ đến."
+      },
+      "collocations": [
+        {
+          "cn": "语言专家",
+          "pinyin": "yǔyán zhuānjiā",
+          "vi": "chuyên gia ngôn ngữ"
+        },
+        {
+          "cn": "请教专家",
+          "pinyin": "qǐngjiào zhuānjiā",
+          "vi": "xin ý kiến chuyên gia"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "语言专家",
+            "pinyin": "yǔyán zhuānjiā",
+            "vi": "chuyên gia ngôn ngữ"
+          },
+          "explanation": "Đặt lĩnh vực trước danh từ chỉ người. Dùng lượng từ lịch sự khi giới thiệu khách mời. Người có kiến thức chuyên sâu về một lĩnh vực."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "老师",
+            "pinyin": "lǎoshī",
+            "vi": "giáo viên"
+          },
+          "difference": "Chỉ vai trò giảng dạy, chưa nhất thiết là người nghiên cứu chuyên sâu."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "一位专家语言",
+            "pinyin": "yíwèi zhuānjiā yǔyán",
+            "vi": "một chuyên gia ngôn ngữ"
+          },
+          "correction": {
+            "cn": "一位语言专家",
+            "pinyin": "yíwèi yǔyán zhuānjiā",
+            "vi": "một chuyên gia ngôn ngữ"
+          },
+          "explanation": "Lĩnh vực chuyên môn phải đứng trước danh từ chỉ người."
+        }
+      ],
+      "imagePrompt": "Chuyên gia âm thanh đeo tai nghe phân tích sóng âm cho nhóm giáo viên chăm chú quan sát. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w014.webp",
+      "imageAlt": "Chuyên gia âm thanh đeo tai nghe phân tích sóng âm cho nhóm giáo viên chăm chú quan sát."
+    },
+    {
+      "id": "boya-04-w015",
+      "order": 15,
+      "word": "顺序",
+      "pinyin": "shùnxù",
+      "pos": "Danh từ",
+      "meaning": "thứ tự, trình tự",
+      "emoji": "🚶",
+      "core": "Quan hệ trước sau giữa các bước hoặc đối tượng.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "按顺序",
+            "pinyin": "àn shùnxù",
+            "vi": "theo thứ tự"
+          },
+          "context": "Đặt sau giới từ chỉ căn cứ và trước động tác cần thực hiện theo trình tự.",
+          "examples": [
+            {
+              "cn": "请按顺序上车。",
+              "pinyin": "Qǐng àn shùnxù shàngchē.",
+              "vi": "Mời lên xe theo thứ tự."
+            },
+            {
+              "cn": "老师让我们按顺序讲故事。",
+              "pinyin": "Lǎoshī ràng wǒmen àn shùnxù jiǎng gùshi.",
+              "vi": "Cô giáo bảo chúng tôi lần lượt kể chuyện."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "请按顺序上车。",
+        "pinyin": "Qǐng àn shùnxù shàngchē.",
+        "vi": "Mời lên xe theo thứ tự."
+      },
+      "collocations": [
+        {
+          "cn": "按顺序",
+          "pinyin": "àn shùnxù",
+          "vi": "theo thứ tự"
+        },
+        {
+          "cn": "改变顺序",
+          "pinyin": "gǎibiàn shùnxù",
+          "vi": "thay đổi thứ tự"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "按顺序",
+            "pinyin": "àn shùnxù",
+            "vi": "theo thứ tự"
+          },
+          "explanation": "Đặt sau giới từ chỉ căn cứ và trước động tác cần thực hiện theo trình tự. Quan hệ trước sau giữa các bước hoặc đối tượng."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "次序",
+            "pinyin": "cìxù",
+            "vi": "thứ tự"
+          },
+          "difference": "Cũng nói về trước sau, thường thay được trong tình huống xếp hàng. Khi nói về thứ tự từ, có thuật ngữ riêng là trật tự từ."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "顺序按排队",
+            "pinyin": "shùnxù àn páiduì",
+            "vi": "xếp hàng theo thứ tự"
+          },
+          "correction": {
+            "cn": "按顺序排队",
+            "pinyin": "àn shùnxù páiduì",
+            "vi": "xếp hàng theo thứ tự"
+          },
+          "explanation": "Giới từ chỉ căn cứ đi trước danh từ chỉ trình tự."
+        }
+      ],
+      "imagePrompt": "Trẻ xếp tranh hạt giống, mầm cây rồi cây nở hoa thành hàng từ trái sang phải. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w015.webp",
+      "imageAlt": "Trẻ xếp tranh hạt giống, mầm cây rồi cây nở hoa thành hàng từ trái sang phải."
+    },
+    {
+      "id": "boya-04-w016",
+      "order": 16,
+      "word": "不一定",
+      "pinyin": "bù yídìng",
+      "pos": "Cụm phó từ",
+      "meaning": "chưa chắc, không nhất thiết",
+      "emoji": "🤷",
+      "core": "Bác bỏ tính chắc chắn, vẫn để ngỏ khả năng xảy ra.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "不一定会",
+            "pinyin": "bù yídìng huì",
+            "vi": "chưa chắc sẽ"
+          },
+          "context": "Đặt trước vị ngữ để giảm mức độ chắc chắn của dự báo.",
+          "examples": [
+            {
+              "cn": "明天他不一定会来。",
+              "pinyin": "Míngtiān tā bù yídìng huì lái.",
+              "vi": "Ngày mai anh ấy chưa chắc sẽ đến."
+            },
+            {
+              "cn": "贵的鞋不一定舒服。",
+              "pinyin": "Guì de xié bù yídìng shūfu.",
+              "vi": "Giày đắt chưa chắc đã êm."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "那可不一定",
+            "pinyin": "nà kě bù yídìng",
+            "vi": "cái đó thì chưa chắc"
+          },
+          "context": "Đứng độc lập để đáp lại một dự đoán quá chắc chắn, có thể thêm từ nhấn mạnh.",
+          "examples": [
+            {
+              "cn": "那可不一定，他还没买票呢。",
+              "pinyin": "Nà kě bù yídìng, tā hái méi mǎipiào ne.",
+              "vi": "Chưa chắc đâu, anh ấy còn chưa mua vé mà."
+            },
+            {
+              "cn": "能不能赢？这还不一定。",
+              "pinyin": "Néng bu néng yíng? Zhè hái bù yídìng.",
+              "vi": "Có thắng được không? Điều này vẫn chưa chắc."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "明天他不一定会来。",
+        "pinyin": "Míngtiān tā bù yídìng huì lái.",
+        "vi": "Ngày mai anh ấy chưa chắc sẽ đến."
+      },
+      "collocations": [
+        {
+          "cn": "不一定会",
+          "pinyin": "bù yídìng huì",
+          "vi": "chưa chắc sẽ"
+        },
+        {
+          "cn": "不一定相同",
+          "pinyin": "bù yídìng xiāngtóng",
+          "vi": "không nhất thiết giống nhau"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "不一定会",
+            "pinyin": "bù yídìng huì",
+            "vi": "chưa chắc sẽ"
+          },
+          "explanation": "Đặt trước vị ngữ để giảm mức độ chắc chắn của dự báo. Bác bỏ tính chắc chắn, vẫn để ngỏ khả năng xảy ra."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "一定不",
+            "pinyin": "yídìng bù",
+            "vi": "chắc chắn không"
+          },
+          "difference": "Đổi thứ tự phủ định khiến người nói khẳng định chắc chắn điều đó sẽ không xảy ra."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "他一定不来。",
+            "pinyin": "Tā yídìng bù lái.",
+            "vi": "Anh ấy chưa chắc đến."
+          },
+          "correction": {
+            "cn": "他不一定来。",
+            "pinyin": "Tā bù yídìng lái.",
+            "vi": "Anh ấy chưa chắc đến."
+          },
+          "explanation": "Câu đầu đúng ngữ pháp nhưng khẳng định anh ấy chắc chắn không đến, mạnh hơn ý định ban đầu."
+        }
+      ],
+      "imagePrompt": "Cô gái phân vân cầm ô trước cửa, ngoài trời một bên mây đen một bên nắng sáng. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w016.webp",
+      "imageAlt": "Cô gái phân vân cầm ô trước cửa, ngoài trời một bên mây đen một bên nắng sáng."
+    },
+    {
+      "id": "boya-04-w017",
+      "order": 17,
+      "word": "紫",
+      "pinyin": "zǐ",
+      "pos": "Tính từ",
+      "meaning": "tím",
+      "emoji": "🍇",
+      "core": "Chỉ sắc tím, thường kết hợp với danh từ chỉ màu.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "紫色的",
+            "pinyin": "zǐsè de",
+            "vi": "màu tím"
+          },
+          "context": "Đặt cụm màu trước danh từ hoặc dùng sau động từ nối để xác định màu.",
+          "examples": [
+            {
+              "cn": "她买了一条紫色的裙子。",
+              "pinyin": "Tā mǎi le yìtiáo zǐsè de qúnzi.",
+              "vi": "Cô ấy mua một chiếc váy tím."
+            },
+            {
+              "cn": "我的雨伞是紫色的。",
+              "pinyin": "Wǒ de yǔsǎn shì zǐsè de.",
+              "vi": "Ô của tôi màu tím."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "她买了一条紫色的裙子。",
+        "pinyin": "Tā mǎi le yìtiáo zǐsè de qúnzi.",
+        "vi": "Cô ấy mua một chiếc váy tím."
+      },
+      "collocations": [
+        {
+          "cn": "紫色的",
+          "pinyin": "zǐsè de",
+          "vi": "màu tím"
+        },
+        {
+          "cn": "深紫色",
+          "pinyin": "shēnzǐsè",
+          "vi": "màu tím đậm"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "紫色的",
+            "pinyin": "zǐsè de",
+            "vi": "màu tím"
+          },
+          "explanation": "Đặt cụm màu trước danh từ hoặc dùng sau động từ nối để xác định màu. Chỉ sắc tím, thường kết hợp với danh từ chỉ màu."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "蓝",
+            "pinyin": "lán",
+            "vi": "xanh lam"
+          },
+          "difference": "Màu xanh lam không có sắc đỏ rõ như tím."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "色紫的花",
+            "pinyin": "sè zǐ de huā",
+            "vi": "hoa màu tím"
+          },
+          "correction": {
+            "cn": "紫色的花",
+            "pinyin": "zǐsè de huā",
+            "vi": "hoa màu tím"
+          },
+          "explanation": "Từ chỉ sắc tím đứng trước âm tiết chỉ màu."
+        }
+      ],
+      "imagePrompt": "Cô gái xoay váy tím tươi bên bụi oải hương, lấy sắc tím làm điểm nhấn. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w017.webp",
+      "imageAlt": "Cô gái xoay váy tím tươi bên bụi oải hương, lấy sắc tím làm điểm nhấn."
+    },
+    {
+      "id": "boya-04-w018",
+      "order": 18,
+      "word": "棕",
+      "pinyin": "zōng",
+      "pos": "Tính từ",
+      "meaning": "nâu",
+      "emoji": "🟤",
+      "core": "Chỉ màu nâu thường thấy ở gỗ, tóc hoặc lông thú.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "棕色的",
+            "pinyin": "zōngsè de",
+            "vi": "màu nâu"
+          },
+          "context": "Dùng cụm chỉ màu làm định ngữ trước vật có màu nâu.",
+          "examples": [
+            {
+              "cn": "门口有一只棕色的小狗。",
+              "pinyin": "Ménkǒu yǒu yìzhī zōngsè de xiǎogǒu.",
+              "vi": "Ở cửa có một chú chó nhỏ màu nâu."
+            },
+            {
+              "cn": "爸爸戴着一顶棕色的帽子。",
+              "pinyin": "Bàba dài zhe yìdǐng zōngsè de màozi.",
+              "vi": "Bố đang đội một chiếc mũ nâu."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "门口有一只棕色的小狗。",
+        "pinyin": "Ménkǒu yǒu yìzhī zōngsè de xiǎogǒu.",
+        "vi": "Ở cửa có một chú chó nhỏ màu nâu."
+      },
+      "collocations": [
+        {
+          "cn": "棕色的",
+          "pinyin": "zōngsè de",
+          "vi": "màu nâu"
+        },
+        {
+          "cn": "浅棕色",
+          "pinyin": "qiǎnzōngsè",
+          "vi": "nâu nhạt"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "棕色的",
+            "pinyin": "zōngsè de",
+            "vi": "màu nâu"
+          },
+          "explanation": "Dùng cụm chỉ màu làm định ngữ trước vật có màu nâu. Chỉ màu nâu thường thấy ở gỗ, tóc hoặc lông thú."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "咖啡色",
+            "pinyin": "kāfēisè",
+            "vi": "màu cà phê"
+          },
+          "difference": "Cũng chỉ sắc nâu nhưng gợi trực tiếp màu cà phê, thường dùng khi chọn quần áo."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "一只色棕的猫",
+            "pinyin": "yìzhī sè zōng de māo",
+            "vi": "một con mèo nâu"
+          },
+          "correction": {
+            "cn": "一只棕色的猫",
+            "pinyin": "yìzhī zōngsè de māo",
+            "vi": "một con mèo nâu"
+          },
+          "explanation": "Đặt sắc nâu trước âm tiết chỉ màu, rồi nối với danh từ."
+        }
+      ],
+      "imagePrompt": "Cún lông nâu hạt dẻ nằm trên tấm thảm sáng, cạnh quả thông cùng màu. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w018.webp",
+      "imageAlt": "Cún lông nâu hạt dẻ nằm trên tấm thảm sáng, cạnh quả thông cùng màu."
+    },
+    {
+      "id": "boya-04-w019",
+      "order": 19,
+      "word": "动词",
+      "pinyin": "dòngcí",
+      "pos": "Danh từ",
+      "meaning": "động từ",
+      "emoji": "🏃",
+      "core": "Từ loại thường biểu thị hành động, trạng thái hay hoạt động tâm lý.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "用动词",
+            "pinyin": "yòng dòngcí",
+            "vi": "dùng động từ"
+          },
+          "context": "Làm tân ngữ khi bàn cách diễn đạt. Một số động từ nhận tân ngữ, một số thì không.",
+          "examples": [
+            {
+              "cn": "请用动词描述他的动作。",
+              "pinyin": "Qǐng yòng dòngcí miáoshù tā de dòngzuò.",
+              "vi": "Hãy dùng động từ để tả động tác của anh ấy."
+            },
+            {
+              "cn": "这句话里用了两个动词。",
+              "pinyin": "Zhè jù huà lǐ yòng le liǎngge dòngcí.",
+              "vi": "Câu này dùng hai động từ."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "请用动词描述他的动作。",
+        "pinyin": "Qǐng yòng dòngcí miáoshù tā de dòngzuò.",
+        "vi": "Hãy dùng động từ để tả động tác của anh ấy."
+      },
+      "collocations": [
+        {
+          "cn": "用动词",
+          "pinyin": "yòng dòngcí",
+          "vi": "dùng động từ"
+        },
+        {
+          "cn": "找出动词",
+          "pinyin": "zhǎochū dòngcí",
+          "vi": "tìm ra động từ"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "用动词",
+            "pinyin": "yòng dòngcí",
+            "vi": "dùng động từ"
+          },
+          "explanation": "Làm tân ngữ khi bàn cách diễn đạt. Một số động từ nhận tân ngữ, một số thì không. Từ loại thường biểu thị hành động, trạng thái hay hoạt động tâm lý."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "动作",
+            "pinyin": "dòngzuò",
+            "vi": "động tác"
+          },
+          "difference": "Là hành động được thực hiện, còn động từ là đơn vị ngôn ngữ dùng để diễn đạt."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "两个动作",
+            "pinyin": "liǎngge dòngzuò",
+            "vi": "hai động từ"
+          },
+          "correction": {
+            "cn": "两个动词",
+            "pinyin": "liǎngge dòngcí",
+            "vi": "hai động từ"
+          },
+          "explanation": "Cụm đầu đếm động tác thực hiện, không đếm từ trong câu."
+        }
+      ],
+      "imagePrompt": "Giáo viên làm mẫu động tác nhảy cao, học sinh chọn thẻ hình người đang nhảy, nét chuyển động rõ. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w019.webp",
+      "imageAlt": "Giáo viên làm mẫu động tác nhảy cao, học sinh chọn thẻ hình người đang nhảy, nét chuyển động rõ."
+    },
+    {
+      "id": "boya-04-w020",
+      "order": 20,
+      "word": "名词",
+      "pinyin": "míngcí",
+      "pos": "Danh từ",
+      "meaning": "danh từ",
+      "emoji": "📦",
+      "core": "Từ dùng để gọi tên người, vật, nơi chốn hoặc khái niệm.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "一个名词",
+            "pinyin": "yíge míngcí",
+            "vi": "một danh từ"
+          },
+          "context": "Dùng lượng từ thông dụng khi đếm từ. Danh từ thường làm chủ ngữ hoặc tân ngữ.",
+          "examples": [
+            {
+              "cn": "请说一个表示时间的名词。",
+              "pinyin": "Qǐng shuō yíge biǎoshì shíjiān de míngcí.",
+              "vi": "Hãy nói một danh từ chỉ thời gian."
+            },
+            {
+              "cn": "这个名词是什么意思？",
+              "pinyin": "Zhège míngcí shì shénme yìsi?",
+              "vi": "Danh từ này nghĩa là gì?"
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "请说一个表示时间的名词。",
+        "pinyin": "Qǐng shuō yíge biǎoshì shíjiān de míngcí.",
+        "vi": "Hãy nói một danh từ chỉ thời gian."
+      },
+      "collocations": [
+        {
+          "cn": "一个名词",
+          "pinyin": "yíge míngcí",
+          "vi": "một danh từ"
+        },
+        {
+          "cn": "普通名词",
+          "pinyin": "pǔtōng míngcí",
+          "vi": "danh từ chung"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "一个名词",
+            "pinyin": "yíge míngcí",
+            "vi": "một danh từ"
+          },
+          "explanation": "Dùng lượng từ thông dụng khi đếm từ. Danh từ thường làm chủ ngữ hoặc tân ngữ. Từ dùng để gọi tên người, vật, nơi chốn hoặc khái niệm."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "名字",
+            "pinyin": "míngzi",
+            "vi": "tên gọi"
+          },
+          "difference": "Chỉ tên của một đối tượng, không phải tên một từ loại."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "一个名字",
+            "pinyin": "yíge míngzi",
+            "vi": "một danh từ"
+          },
+          "correction": {
+            "cn": "一个名词",
+            "pinyin": "yíge míngcí",
+            "vi": "một danh từ"
+          },
+          "explanation": "Cụm đầu là một cái tên, không diễn đạt từ loại cần tìm."
+        }
+      ],
+      "imagePrompt": "Học sinh lần lượt chỉ và gọi tên chiếc cốc, quả bóng và quyển sách đặt riêng trên bàn. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w020.webp",
+      "imageAlt": "Học sinh lần lượt chỉ và gọi tên chiếc cốc, quả bóng và quyển sách đặt riêng trên bàn."
+    },
+    {
+      "id": "boya-04-w021",
+      "order": 21,
+      "word": "另",
+      "pinyin": "lìng",
+      "pos": "Đại từ",
+      "meaning": "khác, còn lại",
+      "emoji": "🔀",
+      "core": "Tách một đối tượng khác khỏi đối tượng vừa nhắc.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "另一种",
+            "pinyin": "lìng yìzhǒng",
+            "vi": "một loại khác"
+          },
+          "context": "Đặt trước số từ và lượng từ. Có thể lược số một khi ngữ cảnh rõ.",
+          "examples": [
+            {
+              "cn": "我们换另一种方法吧。",
+              "pinyin": "Wǒmen huàn lìng yìzhǒng fāngfǎ ba.",
+              "vi": "Mình đổi sang một cách khác nhé."
+            },
+            {
+              "cn": "他还会说另一种语言。",
+              "pinyin": "Tā hái huì shuō lìng yìzhǒng yǔyán.",
+              "vi": "Anh ấy còn nói được một ngôn ngữ khác."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "一个…另一个…",
+            "pinyin": "yíge … lìng yíge …",
+            "vi": "một… cái còn lại…"
+          },
+          "context": "Sau khi xác lập một cặp, dùng ở vế sau để nói về thành viên còn lại.",
+          "examples": [
+            {
+              "cn": "两个杯子，一个大，另一个小。",
+              "pinyin": "Liǎngge bēizi, yíge dà, lìng yíge xiǎo.",
+              "vi": "Hai chiếc cốc, một chiếc to, chiếc kia nhỏ."
+            },
+            {
+              "cn": "我有两个哥哥，一个在家，另一个在国外。",
+              "pinyin": "Wǒ yǒu liǎngge gēge, yíge zàijiā, lìng yíge zài guówài.",
+              "vi": "Tôi có hai anh trai, một người ở nhà, người kia ở nước ngoài."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "我们换另一种方法吧。",
+        "pinyin": "Wǒmen huàn lìng yìzhǒng fāngfǎ ba.",
+        "vi": "Mình đổi sang một cách khác nhé."
+      },
+      "collocations": [
+        {
+          "cn": "另一种",
+          "pinyin": "lìng yìzhǒng",
+          "vi": "một loại khác"
+        },
+        {
+          "cn": "另一个人",
+          "pinyin": "lìng yíge rén",
+          "vi": "một người khác"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "另一种",
+            "pinyin": "lìng yìzhǒng",
+            "vi": "một loại khác"
+          },
+          "explanation": "Đặt trước số từ và lượng từ. Có thể lược số một khi ngữ cảnh rõ. Tách một đối tượng khác khỏi đối tượng vừa nhắc."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "别的",
+            "pinyin": "biéde",
+            "vi": "khác"
+          },
+          "difference": "Có thể đứng trực tiếp trước danh từ thông thường, không cần cụm số lượng."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "一个另孩子",
+            "pinyin": "yíge lìng háizi",
+            "vi": "một đứa trẻ khác"
+          },
+          "correction": {
+            "cn": "另一个孩子",
+            "pinyin": "lìng yíge háizi",
+            "vi": "một đứa trẻ khác"
+          },
+          "explanation": "Đặt từ chỉ đối tượng khác trước cụm số lượng."
+        }
+      ],
+      "imagePrompt": "Khách thử một đôi giày rồi chỉ sang đôi khác kiểu ở kệ bên cạnh. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w021.webp",
+      "imageAlt": "Khách thử một đôi giày rồi chỉ sang đôi khác kiểu ở kệ bên cạnh."
+    },
+    {
+      "id": "boya-04-w022",
+      "order": 22,
+      "word": "确定",
+      "pinyin": "quèdìng",
+      "pos": "Động từ",
+      "meaning": "xác định, chốt, biết chắc",
+      "emoji": "✅",
+      "core": "Đi đến kết luận rõ ràng về điều trước đó còn bỏ ngỏ.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "确定时间",
+            "pinyin": "quèdìng shíjiān",
+            "vi": "chốt thời gian"
+          },
+          "context": "Đứng trước điều cần quyết định, thường dùng khi hẹn gặp hoặc lập kế hoạch.",
+          "examples": [
+            {
+              "cn": "我们先确定开会的时间吧。",
+              "pinyin": "Wǒmen xiān quèdìng kāihuì de shíjiān ba.",
+              "vi": "Mình chốt giờ họp trước nhé."
+            },
+            {
+              "cn": "比赛地点已经确定了。",
+              "pinyin": "Bǐsài dìdiǎn yǐjīng quèdìng le.",
+              "vi": "Địa điểm thi đấu đã được chốt."
+            }
+          ]
+        },
+        {
+          "phrase": {
+            "cn": "不确定",
+            "pinyin": "bú quèdìng",
+            "vi": "không chắc"
+          },
+          "context": "Đặt trước mệnh đề nghi vấn gián tiếp khi chưa biết chắc thông tin. Có thể đứng cuối lời đáp.",
+          "examples": [
+            {
+              "cn": "我不确定她明天有没有空。",
+              "pinyin": "Wǒ bú quèdìng tā míngtiān yǒuméiyǒu kòng.",
+              "vi": "Tôi không chắc mai cô ấy có rảnh không."
+            },
+            {
+              "cn": "他到底去不去，我还不确定。",
+              "pinyin": "Tā dàodǐ qùbuqù, wǒ hái bú quèdìng.",
+              "vi": "Rốt cuộc anh ấy có đi không thì tôi vẫn chưa chắc."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "我们先确定开会的时间吧。",
+        "pinyin": "Wǒmen xiān quèdìng kāihuì de shíjiān ba.",
+        "vi": "Mình chốt giờ họp trước nhé."
+      },
+      "collocations": [
+        {
+          "cn": "确定时间",
+          "pinyin": "quèdìng shíjiān",
+          "vi": "chốt thời gian"
+        },
+        {
+          "cn": "确定地点",
+          "pinyin": "quèdìng dìdiǎn",
+          "vi": "chốt địa điểm"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "确定时间",
+            "pinyin": "quèdìng shíjiān",
+            "vi": "chốt thời gian"
+          },
+          "explanation": "Đứng trước điều cần quyết định, thường dùng khi hẹn gặp hoặc lập kế hoạch. Đi đến kết luận rõ ràng về điều trước đó còn bỏ ngỏ."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "确认",
+            "pinyin": "quèrèn",
+            "vi": "xác nhận"
+          },
+          "difference": "Thường kiểm tra lại thông tin đã có, còn từ đang học có thể chỉ việc quyết định lần đầu."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "我们时间确定吧。",
+            "pinyin": "Wǒmen shíjiān quèdìng ba.",
+            "vi": "Mình chốt giờ nhé."
+          },
+          "correction": {
+            "cn": "我们确定时间吧。",
+            "pinyin": "Wǒmen quèdìng shíjiān ba.",
+            "vi": "Mình chốt giờ nhé."
+          },
+          "explanation": "Trong lời đề nghị trung tính, đặt đối tượng cần chốt sau động từ."
+        }
+      ],
+      "imagePrompt": "Nhóm tổ chức cùng chọn một vị trí trên bản đồ trống chữ, trưởng nhóm cắm ghim và mọi người gật đầu. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w022.webp",
+      "imageAlt": "Nhóm tổ chức cùng chọn một vị trí trên bản đồ trống chữ, trưởng nhóm cắm ghim và mọi người gật đầu."
+    },
+    {
+      "id": "boya-04-w023",
+      "order": 23,
+      "word": "既……又",
+      "pinyin": "jì…yòu",
+      "pos": "Cặp liên từ",
+      "meaning": "vừa… vừa…",
+      "emoji": "➕",
+      "core": "Hai đặc điểm hoặc hoạt động cùng đúng với một chủ thể.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "既…又…",
+            "pinyin": "jì … yòu …",
+            "vi": "vừa… vừa…"
+          },
+          "context": "Đặt mỗi liên từ trước một thành phần song song, thường là hai tính từ hoặc hai cụm động từ.",
+          "examples": [
+            {
+              "cn": "这辆车既便宜又省油。",
+              "pinyin": "Zhèliàng chē jì piányi yòu shěngyóu.",
+              "vi": "Chiếc xe này vừa rẻ vừa tiết kiệm xăng."
+            },
+            {
+              "cn": "她既会画画又会唱歌。",
+              "pinyin": "Tā jì huì huàhuà yòu huì chànggē.",
+              "vi": "Cô ấy vừa biết vẽ vừa biết hát."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "这辆车既便宜又省油。",
+        "pinyin": "Zhèliàng chē jì piányi yòu shěngyóu.",
+        "vi": "Chiếc xe này vừa rẻ vừa tiết kiệm xăng."
+      },
+      "collocations": [
+        {
+          "cn": "既…又…",
+          "pinyin": "jì … yòu …",
+          "vi": "vừa… vừa…"
+        },
+        {
+          "cn": "既快又好",
+          "pinyin": "jì kuài yòu hǎo",
+          "vi": "vừa nhanh vừa tốt"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "既…又…",
+            "pinyin": "jì … yòu …",
+            "vi": "vừa… vừa…"
+          },
+          "explanation": "Đặt mỗi liên từ trước một thành phần song song, thường là hai tính từ hoặc hai cụm động từ. Hai đặc điểm hoặc hoạt động cùng đúng với một chủ thể."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "或者",
+            "pinyin": "huòzhě",
+            "vi": "hoặc"
+          },
+          "difference": "Nêu phương án lựa chọn, không khẳng định cả hai cùng đúng."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "他既会唱歌也又会跳舞。",
+            "pinyin": "Tā jì huì chànggē yě yòu huì tiàowǔ.",
+            "vi": "Anh ấy vừa biết hát vừa biết nhảy."
+          },
+          "correction": {
+            "cn": "他既会唱歌又会跳舞。",
+            "pinyin": "Tā jì huì chànggē yòu huì tiàowǔ.",
+            "vi": "Anh ấy vừa biết hát vừa biết nhảy."
+          },
+          "explanation": "Chỉ cần một từ nối ở đầu vế song song thứ hai."
+        }
+      ],
+      "imagePrompt": "Một nghệ sĩ vừa hát vào micro vừa chơi đàn ghi ta trên sân khấu nhỏ. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w023.webp",
+      "imageAlt": "Một nghệ sĩ vừa hát vào micro vừa chơi đàn ghi ta trên sân khấu nhỏ."
+    },
+    {
+      "id": "boya-04-w024",
+      "order": 24,
+      "word": "日本",
+      "pinyin": "Rìběn",
+      "pos": "Danh từ riêng",
+      "meaning": "Nhật Bản",
+      "emoji": "🇯🇵",
+      "core": "Tên quốc gia, trong bài là một nơi được nghiên cứu.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "去日本",
+            "pinyin": "qù Rìběn",
+            "vi": "đi Nhật Bản"
+          },
+          "context": "Đặt sau động từ di chuyển để nêu đích đến. Tên nước không cần lượng từ.",
+          "examples": [
+            {
+              "cn": "哥哥下个月去日本出差。",
+              "pinyin": "Gēge xiàgeyuè qù Rìběn chūchāi.",
+              "vi": "Tháng sau anh trai đi công tác ở Nhật Bản."
+            },
+            {
+              "cn": "我想春天去日本看樱花。",
+              "pinyin": "Wǒ xiǎng chūntiān qù Rìběn kàn yīnghuā.",
+              "vi": "Tôi muốn đến Nhật Bản ngắm hoa anh đào vào mùa xuân."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "哥哥下个月去日本出差。",
+        "pinyin": "Gēge xiàgeyuè qù Rìběn chūchāi.",
+        "vi": "Tháng sau anh trai đi công tác ở Nhật Bản."
+      },
+      "collocations": [
+        {
+          "cn": "去日本",
+          "pinyin": "qù Rìběn",
+          "vi": "đi Nhật Bản"
+        },
+        {
+          "cn": "日本文化",
+          "pinyin": "Rìběn wénhuà",
+          "vi": "văn hóa Nhật Bản"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "去日本",
+            "pinyin": "qù Rìběn",
+            "vi": "đi Nhật Bản"
+          },
+          "explanation": "Đặt sau động từ di chuyển để nêu đích đến. Tên nước không cần lượng từ. Tên quốc gia, trong bài là một nơi được nghiên cứu."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "日语",
+            "pinyin": "Rìyǔ",
+            "vi": "tiếng Nhật"
+          },
+          "difference": "Dùng khi nói đến ngôn ngữ được học hoặc được nói."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "我会说日本。",
+            "pinyin": "Wǒ huì shuō Rìběn.",
+            "vi": "Tôi biết nói tiếng Nhật."
+          },
+          "correction": {
+            "cn": "我会说日语。",
+            "pinyin": "Wǒ huì shuō Rìyǔ.",
+            "vi": "Tôi biết nói tiếng Nhật."
+          },
+          "explanation": "Sau động từ nói, dùng tên ngôn ngữ khi nêu năng lực."
+        }
+      ],
+      "imagePrompt": "Du khách ngắm núi Phú Sĩ qua cổng đền đỏ dưới tán anh đào. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w024.webp",
+      "imageAlt": "Du khách ngắm núi Phú Sĩ qua cổng đền đỏ dưới tán anh đào."
+    },
+    {
+      "id": "boya-04-w025",
+      "order": 25,
+      "word": "德国",
+      "pinyin": "Déguó",
+      "pos": "Danh từ riêng",
+      "meaning": "Đức",
+      "emoji": "🇩🇪",
+      "core": "Tên nước Đức, dùng để xác định địa điểm hoặc xuất xứ.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "在德国",
+            "pinyin": "zài Déguó",
+            "vi": "ở Đức"
+          },
+          "context": "Đặt sau giới từ nơi chốn và trước hoạt động diễn ra tại đó.",
+          "examples": [
+            {
+              "cn": "舅舅在德国工作。",
+              "pinyin": "Jiùjiu zài Déguó gōngzuò.",
+              "vi": "Cậu tôi làm việc ở Đức."
+            },
+            {
+              "cn": "她在德国住了三年。",
+              "pinyin": "Tā zài Déguó zhù le sānnián.",
+              "vi": "Cô ấy đã sống ở Đức ba năm."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "舅舅在德国工作。",
+        "pinyin": "Jiùjiu zài Déguó gōngzuò.",
+        "vi": "Cậu tôi làm việc ở Đức."
+      },
+      "collocations": [
+        {
+          "cn": "在德国",
+          "pinyin": "zài Déguó",
+          "vi": "ở Đức"
+        },
+        {
+          "cn": "德国学生",
+          "pinyin": "Déguó xuéshēng",
+          "vi": "học sinh Đức"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "在德国",
+            "pinyin": "zài Déguó",
+            "vi": "ở Đức"
+          },
+          "explanation": "Đặt sau giới từ nơi chốn và trước hoạt động diễn ra tại đó. Tên nước Đức, dùng để xác định địa điểm hoặc xuất xứ."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "德语",
+            "pinyin": "Déyǔ",
+            "vi": "tiếng Đức"
+          },
+          "difference": "Chỉ ngôn ngữ, không làm địa điểm cư trú."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "他住在德语。",
+            "pinyin": "Tā zhù zài Déyǔ.",
+            "vi": "Anh ấy sống ở Đức."
+          },
+          "correction": {
+            "cn": "他住在德国。",
+            "pinyin": "Tā zhù zài Déguó.",
+            "vi": "Anh ấy sống ở Đức."
+          },
+          "explanation": "Sau cụm chỉ nơi cư trú cần tên quốc gia."
+        }
+      ],
+      "imagePrompt": "Sinh viên đạp xe qua cổng Brandenburg ở Berlin, nổi bật tượng xe ngựa trên đỉnh cổng. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w025.webp",
+      "imageAlt": "Sinh viên đạp xe qua cổng Brandenburg ở Berlin, nổi bật tượng xe ngựa trên đỉnh cổng."
+    },
+    {
+      "id": "boya-04-w026",
+      "order": 26,
+      "word": "意大利",
+      "pinyin": "Yìdàlì",
+      "pos": "Danh từ riêng",
+      "meaning": "Ý",
+      "emoji": "🇮🇹",
+      "core": "Tên nước Ý, có thể bổ nghĩa cho sản phẩm hoặc món ăn.",
+      "uses": [
+        {
+          "phrase": {
+            "cn": "意大利菜",
+            "pinyin": "Yìdàlì cài",
+            "vi": "món Ý"
+          },
+          "context": "Đặt tên nước ngay trước danh từ chỉ món ăn để nêu nguồn gốc ẩm thực.",
+          "examples": [
+            {
+              "cn": "妈妈很喜欢吃意大利菜。",
+              "pinyin": "Māma hěn xǐhuān chī Yìdàlì cài.",
+              "vi": "Mẹ rất thích ăn món Ý."
+            },
+            {
+              "cn": "这家餐厅只做意大利菜。",
+              "pinyin": "Zhèjiā cāntīng zhǐ zuò Yìdàlì cài.",
+              "vi": "Nhà hàng này chỉ làm món Ý."
+            }
+          ]
+        }
+      ],
+      "example": {
+        "cn": "妈妈很喜欢吃意大利菜。",
+        "pinyin": "Māma hěn xǐhuān chī Yìdàlì cài.",
+        "vi": "Mẹ rất thích ăn món Ý."
+      },
+      "collocations": [
+        {
+          "cn": "意大利菜",
+          "pinyin": "Yìdàlì cài",
+          "vi": "món Ý"
+        },
+        {
+          "cn": "来自意大利",
+          "pinyin": "láizì Yìdàlì",
+          "vi": "đến từ Ý"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": {
+            "cn": "意大利菜",
+            "pinyin": "Yìdàlì cài",
+            "vi": "món Ý"
+          },
+          "explanation": "Đặt tên nước ngay trước danh từ chỉ món ăn để nêu nguồn gốc ẩm thực. Tên nước Ý, có thể bổ nghĩa cho sản phẩm hoặc món ăn."
+        }
+      ],
+      "comparisons": [
+        {
+          "term": {
+            "cn": "意大利语",
+            "pinyin": "Yìdàlìyǔ",
+            "vi": "tiếng Ý"
+          },
+          "difference": "Thêm âm tiết chỉ tiếng để chuyển tên nước thành tên ngôn ngữ."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": {
+            "cn": "我在学意大利。",
+            "pinyin": "Wǒ zài xué Yìdàlì.",
+            "vi": "Tôi đang học tiếng Ý."
+          },
+          "correction": {
+            "cn": "我在学意大利语。",
+            "pinyin": "Wǒ zài xué Yìdàlìyǔ.",
+            "vi": "Tôi đang học tiếng Ý."
+          },
+          "explanation": "Cần thêm thành tố chỉ ngôn ngữ để tránh nhầm với tên nước."
+        }
+      ],
+      "imagePrompt": "Đầu bếp bưng đĩa mì Ý trên sân hiên nhìn ra đấu trường La Mã. Minh họa 2D hiện đại, ánh sáng ấm, tông xanh cổ vịt và đỏ san hô, khung ngang 16:9, bố cục rõ khi thu nhỏ, không chữ, số, logo hay watermark.",
+      "image": "assets/vocabulary/lesson-04/boya-04-w026.webp",
+      "imageAlt": "Đầu bếp bưng đĩa mì Ý trên sân hiên nhìn ra đấu trường La Mã."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "boya-04-q001",
+      "type": "translation",
+      "related": [
+        "boya-04-w001"
+      ],
+      "question": "Dịch sang tiếng Trung. Chị mua hai cuốn sách thiếu nhi ở hiệu sách.",
+      "answer": {
+        "cn": "姐姐在书店买了两本儿童读物。",
+        "pinyin": "Jiějie zài shūdiàn mǎi le liǎngběn értóng dúwù.",
+        "vi": "Chị mua hai cuốn sách thiếu nhi ở hiệu sách."
+      },
+      "explanation": "Đặt trước danh từ để chỉ đối tượng sử dụng, thường không cần trợ từ nối.",
+      "hints": [
+        {
+          "cn": "儿童",
+          "pinyin": "értóng",
+          "vi": "trẻ em"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q002",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w001"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "儿童",
+        "pinyin": "értóng",
+        "vi": "trẻ em"
+      },
+      "explanation": "Cách đọc trong bài là értóng. Chỉ trẻ em như một nhóm tuổi, thường gặp trong giáo dục và dịch vụ."
+    },
+    {
+      "id": "boya-04-q003",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w001"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "这里有很多儿童读物。",
+        "pinyin": "Zhèlǐ yǒu hěnduō értóng dúwù.",
+        "vi": "Ở đây có nhiều sách cho trẻ em."
+      },
+      "explanation": "Đặt trước danh từ để chỉ đối tượng sử dụng, thường không cần trợ từ nối."
+    },
+    {
+      "id": "boya-04-q004",
+      "type": "dictation",
+      "related": [
+        "boya-04-w001"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "儿童医院",
+        "pinyin": "értóng yīyuàn",
+        "vi": "bệnh viện nhi"
+      },
+      "explanation": "Chỉ trẻ em như một nhóm tuổi, thường gặp trong giáo dục và dịch vụ."
+    },
+    {
+      "id": "boya-04-q005",
+      "type": "translation",
+      "related": [
+        "boya-04-w002"
+      ],
+      "question": "Dịch sang tiếng Trung. Cô ấy muốn đến Bắc Kinh học ngôn ngữ học.",
+      "answer": {
+        "cn": "她想去北京学语言学。",
+        "pinyin": "Tā xiǎng qù Běijīng xué yǔyánxué.",
+        "vi": "Cô ấy muốn đến Bắc Kinh học ngôn ngữ học."
+      },
+      "explanation": "Đặt cuối tên ngành. Cả từ ghép là danh từ, có thể làm tân ngữ sau động từ học.",
+      "hints": [
+        {
+          "cn": "语言学",
+          "pinyin": "yǔyánxué",
+          "vi": "ngôn ngữ học"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q006",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w002"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "……学",
+        "pinyin": "…xué",
+        "vi": "ngành học, môn khoa học"
+      },
+      "explanation": "Cách đọc trong bài là …xué. Gắn sau lĩnh vực nghiên cứu để tạo tên ngành."
+    },
+    {
+      "id": "boya-04-q007",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w002"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "我对语言学很感兴趣。",
+        "pinyin": "Wǒ duì yǔyánxué hěn gǎn xìngqù.",
+        "vi": "Tôi rất thích ngôn ngữ học."
+      },
+      "explanation": "Đặt cuối tên ngành. Cả từ ghép là danh từ, có thể làm tân ngữ sau động từ học."
+    },
+    {
+      "id": "boya-04-q008",
+      "type": "dictation",
+      "related": [
+        "boya-04-w002"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "医学",
+        "pinyin": "yīxué",
+        "vi": "y học"
+      },
+      "explanation": "Gắn sau lĩnh vực nghiên cứu để tạo tên ngành."
+    },
+    {
+      "id": "boya-04-q009",
+      "type": "translation",
+      "related": [
+        "boya-04-w003",
+        "boya-04-w001"
+      ],
+      "question": "Dịch sang tiếng Trung. Gần đây mẹ đang nghiên cứu tâm lý trẻ em.",
+      "answer": {
+        "cn": "妈妈最近在研究儿童心理。",
+        "pinyin": "Māma zuìjìn zài yánjiū értóng xīnlǐ.",
+        "vi": "Gần đây mẹ đang nghiên cứu tâm lý trẻ em."
+      },
+      "explanation": "Đặt sau nhóm người được tìm hiểu, làm tân ngữ của động từ nghiên cứu hoặc tìm hiểu.",
+      "hints": [
+        {
+          "cn": "心理",
+          "pinyin": "xīnlǐ",
+          "vi": "tâm lý"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q010",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w003"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "心理",
+        "pinyin": "xīnlǐ",
+        "vi": "tâm lý"
+      },
+      "explanation": "Cách đọc trong bài là xīnlǐ. Chỉ suy nghĩ, cảm xúc và động cơ bên trong con người."
+    },
+    {
+      "id": "boya-04-q011",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w003",
+        "boya-04-w001"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "这位老师很了解儿童心理。",
+        "pinyin": "Zhèwèi lǎoshī hěn liǎojiě értóng xīnlǐ.",
+        "vi": "Thầy giáo này rất hiểu tâm lý trẻ em."
+      },
+      "explanation": "Đặt sau nhóm người được tìm hiểu, làm tân ngữ của động từ nghiên cứu hoặc tìm hiểu."
+    },
+    {
+      "id": "boya-04-q012",
+      "type": "dictation",
+      "related": [
+        "boya-04-w003"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "心理准备",
+        "pinyin": "xīnlǐ zhǔnbèi",
+        "vi": "sự chuẩn bị về tâm lý"
+      },
+      "explanation": "Chỉ suy nghĩ, cảm xúc và động cơ bên trong con người."
+    },
+    {
+      "id": "boya-04-q013",
+      "type": "translation",
+      "related": [
+        "boya-04-w004"
+      ],
+      "question": "Dịch sang tiếng Trung. Giáo viên tìm hiểu nhu cầu của từng trẻ qua quan sát.",
+      "answer": {
+        "cn": "老师通过观察了解每个孩子的需要。",
+        "pinyin": "Lǎoshī tōngguò guānchá liǎojiě měige háizi de xūyào.",
+        "vi": "Giáo viên tìm hiểu nhu cầu của từng trẻ qua quan sát."
+      },
+      "explanation": "Đặt trước hoạt động làm phương tiện, rồi nêu điều phát hiện được ở vế chính.",
+      "hints": [
+        {
+          "cn": "通过",
+          "pinyin": "tōngguò",
+          "vi": "thông qua, bằng cách"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q014",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w004"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "通过",
+        "pinyin": "tōngguò",
+        "vi": "thông qua, bằng cách"
+      },
+      "explanation": "Cách đọc trong bài là tōngguò. Nêu phương tiện hoặc quá trình giúp đạt kết quả."
+    },
+    {
+      "id": "boya-04-q015",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w004"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "通过观察，我发现他怕猫。",
+        "pinyin": "Tōngguò guānchá, wǒ fāxiàn tā pà māo.",
+        "vi": "Qua quan sát, tôi phát hiện cậu bé sợ mèo."
+      },
+      "explanation": "Đặt trước hoạt động làm phương tiện, rồi nêu điều phát hiện được ở vế chính."
+    },
+    {
+      "id": "boya-04-q016",
+      "type": "dictation",
+      "related": [
+        "boya-04-w004"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "通过练习",
+        "pinyin": "tōngguò liànxí",
+        "vi": "qua luyện tập"
+      },
+      "explanation": "Nêu phương tiện hoặc quá trình giúp đạt kết quả."
+    },
+    {
+      "id": "boya-04-q017",
+      "type": "translation",
+      "related": [
+        "boya-04-w005"
+      ],
+      "question": "Dịch sang tiếng Trung. Vừa mở cửa anh ấy đã giật mình.",
+      "answer": {
+        "cn": "他一开门就吃了一惊。",
+        "pinyin": "Tā yì kāimén jiù chī le yì jīng.",
+        "vi": "Vừa mở cửa anh ấy đã giật mình."
+      },
+      "explanation": "Đặt sau chủ thể trải nghiệm. Có thể tách hai âm tiết để chen lượng hoặc dấu hiệu hoàn thành.",
+      "hints": [
+        {
+          "cn": "吃惊",
+          "pinyin": "chī jīng",
+          "vi": "ngạc nhiên, sửng sốt"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q018",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w005"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "吃惊",
+        "pinyin": "chī jīng",
+        "vi": "ngạc nhiên, sửng sốt"
+      },
+      "explanation": "Cách đọc trong bài là chī jīng. Phản ứng khi sự việc khác xa dự đoán."
+    },
+    {
+      "id": "boya-04-q019",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w005"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "听到这个价格，我大吃一惊。",
+        "pinyin": "Tīngdào zhège jiàgé, wǒ dàchīyìjīng.",
+        "vi": "Nghe giá này tôi sửng sốt."
+      },
+      "explanation": "Đặt sau chủ thể trải nghiệm. Có thể tách hai âm tiết để chen lượng hoặc dấu hiệu hoàn thành."
+    },
+    {
+      "id": "boya-04-q020",
+      "type": "dictation",
+      "related": [
+        "boya-04-w005"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "令人吃惊",
+        "pinyin": "lìngrénchījīng",
+        "vi": "khiến người ta ngạc nhiên"
+      },
+      "explanation": "Phản ứng khi sự việc khác xa dự đoán."
+    },
+    {
+      "id": "boya-04-q021",
+      "type": "translation",
+      "related": [
+        "boya-04-w006"
+      ],
+      "question": "Dịch sang tiếng Trung. Anh ấy quen ghi chép bằng tiếng mẹ đẻ.",
+      "answer": {
+        "cn": "他习惯用母语记笔记。",
+        "pinyin": "Tā xíguàn yòng mǔyǔ jì bǐjì.",
+        "vi": "Anh ấy quen ghi chép bằng tiếng mẹ đẻ."
+      },
+      "explanation": "Đặt cụm chỉ ngôn ngữ trước hành động nói, kể hoặc giải thích.",
+      "hints": [
+        {
+          "cn": "母语",
+          "pinyin": "mǔyǔ",
+          "vi": "tiếng mẹ đẻ"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q022",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w006"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "母语",
+        "pinyin": "mǔyǔ",
+        "vi": "tiếng mẹ đẻ"
+      },
+      "explanation": "Cách đọc trong bài là mǔyǔ. Ngôn ngữ tiếp thu tự nhiên từ nhỏ, có thể có hơn một."
+    },
+    {
+      "id": "boya-04-q023",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w006"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "奶奶用母语给我讲故事。",
+        "pinyin": "Nǎinai yòng mǔyǔ gěi wǒ jiǎng gùshi.",
+        "vi": "Bà kể chuyện cho tôi bằng tiếng mẹ đẻ."
+      },
+      "explanation": "Đặt cụm chỉ ngôn ngữ trước hành động nói, kể hoặc giải thích."
+    },
+    {
+      "id": "boya-04-q024",
+      "type": "dictation",
+      "related": [
+        "boya-04-w006"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "我的母语",
+        "pinyin": "wǒ de mǔyǔ",
+        "vi": "tiếng mẹ đẻ của tôi"
+      },
+      "explanation": "Ngôn ngữ tiếp thu tự nhiên từ nhỏ, có thể có hơn một."
+    },
+    {
+      "id": "boya-04-q025",
+      "type": "translation",
+      "related": [
+        "boya-04-w007"
+      ],
+      "question": "Dịch sang tiếng Trung. Đáp án của hai đứa mình giống hệt nhau.",
+      "answer": {
+        "cn": "我们俩的答案完全相同。",
+        "pinyin": "Wǒmen liǎ de dá'àn wánquán xiāngtóng.",
+        "vi": "Đáp án của hai đứa mình giống hệt nhau."
+      },
+      "explanation": "Làm vị ngữ sau hai đối tượng hoặc sau cụm nêu tiêu chí so sánh. Không cần động từ nối.",
+      "hints": [
+        {
+          "cn": "相同",
+          "pinyin": "xiāngtóng",
+          "vi": "giống nhau, trùng nhau"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q026",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w007"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "相同",
+        "pinyin": "xiāngtóng",
+        "vi": "giống nhau, trùng nhau"
+      },
+      "explanation": "Cách đọc trong bài là xiāngtóng. Hai đối tượng trùng nhau ở đặc điểm đang xét."
+    },
+    {
+      "id": "boya-04-q027",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w007"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "这两张照片完全相同。",
+        "pinyin": "Zhè liǎngzhāng zhàopiān wánquán xiāngtóng.",
+        "vi": "Hai tấm ảnh này giống hệt nhau."
+      },
+      "explanation": "Làm vị ngữ sau hai đối tượng hoặc sau cụm nêu tiêu chí so sánh. Không cần động từ nối."
+    },
+    {
+      "id": "boya-04-q028",
+      "type": "dictation",
+      "related": [
+        "boya-04-w007"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "相同的条件",
+        "pinyin": "xiāngtóng de tiáojiàn",
+        "vi": "điều kiện như nhau"
+      },
+      "explanation": "Hai đối tượng trùng nhau ở đặc điểm đang xét."
+    },
+    {
+      "id": "boya-04-q029",
+      "type": "translation",
+      "related": [
+        "boya-04-w008"
+      ],
+      "question": "Dịch sang tiếng Trung. Tôi chỉ tìm được một điểm khác biệt.",
+      "answer": {
+        "cn": "我只找到一个不同的地方。",
+        "pinyin": "Wǒ zhǐ zhǎodào yíge bùtóng de dìfang.",
+        "vi": "Tôi chỉ tìm được một điểm khác biệt."
+      },
+      "explanation": "Đặt sau cụm miêu tả có trợ từ nối để chỉ mặt khác biệt giữa các đối tượng.",
+      "hints": [
+        {
+          "cn": "地方",
+          "pinyin": "dìfang",
+          "vi": "điểm, khía cạnh hoặc nơi chốn"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q030",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w008"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "地方",
+        "pinyin": "dìfang",
+        "vi": "điểm, khía cạnh hoặc nơi chốn"
+      },
+      "explanation": "Cách đọc trong bài là dìfang. Trong bài, từ này chỉ một khía cạnh có thể đem ra so sánh."
+    },
+    {
+      "id": "boya-04-q031",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w008"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "这两个故事有什么不同的地方？",
+        "pinyin": "Zhè liǎngge gùshi yǒu shénme bùtóng de dìfang?",
+        "vi": "Hai câu chuyện này có điểm gì khác nhau?"
+      },
+      "explanation": "Đặt sau cụm miêu tả có trợ từ nối để chỉ mặt khác biệt giữa các đối tượng."
+    },
+    {
+      "id": "boya-04-q032",
+      "type": "dictation",
+      "related": [
+        "boya-04-w008",
+        "boya-04-w007"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "相同的地方",
+        "pinyin": "xiāngtóng de dìfang",
+        "vi": "điểm giống nhau"
+      },
+      "explanation": "Trong bài, từ này chỉ một khía cạnh có thể đem ra so sánh."
+    },
+    {
+      "id": "boya-04-q033",
+      "type": "translation",
+      "related": [
+        "boya-04-w009"
+      ],
+      "question": "Dịch sang tiếng Trung. Có việc có thể làm ngày mai, chẳng hạn rửa xe.",
+      "answer": {
+        "cn": "有些事可以明天做，比如说洗车。",
+        "pinyin": "Yǒuxiē shì kěyǐ míngtiān zuò, bǐrúshuō xǐchē.",
+        "vi": "Có việc có thể làm ngày mai, chẳng hạn rửa xe."
+      },
+      "explanation": "Dùng trước ví dụ, có thể mở đầu câu tiếp theo trong lời nói.",
+      "hints": [
+        {
+          "cn": "比如",
+          "pinyin": "bǐrú",
+          "vi": "ví dụ như"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q034",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w009"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "比如",
+        "pinyin": "bǐrú",
+        "vi": "ví dụ như"
+      },
+      "explanation": "Cách đọc trong bài là bǐrú. Dẫn một trường hợp cụ thể để làm rõ ý khái quát."
+    },
+    {
+      "id": "boya-04-q035",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w009"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "我喜欢球类运动，比如足球和网球。",
+        "pinyin": "Wǒ xǐhuān qiúlèiyùndòng, bǐrú zúqiú hé wǎngqiú.",
+        "vi": "Tôi thích các môn bóng, chẳng hạn bóng đá và quần vợt."
+      },
+      "explanation": "Dùng trước ví dụ, có thể mở đầu câu tiếp theo trong lời nói."
+    },
+    {
+      "id": "boya-04-q036",
+      "type": "dictation",
+      "related": [
+        "boya-04-w009"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "比如苹果",
+        "pinyin": "bǐrú píngguǒ",
+        "vi": "ví dụ như táo"
+      },
+      "explanation": "Dẫn một trường hợp cụ thể để làm rõ ý khái quát."
+    },
+    {
+      "id": "boya-04-q037",
+      "type": "translation",
+      "related": [
+        "boya-04-w010"
+      ],
+      "question": "Dịch sang tiếng Trung. Cửa hàng này nhỏ nhưng rất đông khách.",
+      "answer": {
+        "cn": "这家店很小，但客人很多。",
+        "pinyin": "Zhèjiā diàn hěn xiǎo, dàn kèrén hěnduō.",
+        "vi": "Cửa hàng này nhỏ nhưng rất đông khách."
+      },
+      "explanation": "Đặt ở đầu vế sau, có thể lược chủ ngữ nếu hai vế cùng chủ thể.",
+      "hints": [
+        {
+          "cn": "但",
+          "pinyin": "dàn",
+          "vi": "nhưng"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q038",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w010"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "但",
+        "pinyin": "dàn",
+        "vi": "nhưng"
+      },
+      "explanation": "Cách đọc trong bài là dàn. Mở ra ý tương phản hoặc trái với điều dễ suy ra từ vế trước."
+    },
+    {
+      "id": "boya-04-q039",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w010"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "虽然下着雨，但球赛还在继续。",
+        "pinyin": "Suīrán xiàzhe yǔ, dàn qiúsài hái zài jìxù.",
+        "vi": "Tuy trời mưa nhưng trận bóng vẫn tiếp diễn."
+      },
+      "explanation": "Đặt ở đầu vế sau, có thể lược chủ ngữ nếu hai vế cùng chủ thể."
+    },
+    {
+      "id": "boya-04-q040",
+      "type": "dictation",
+      "related": [
+        "boya-04-w010"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "但我觉得",
+        "pinyin": "dàn wǒ juéde",
+        "vi": "nhưng tôi thấy"
+      },
+      "explanation": "Mở ra ý tương phản hoặc trái với điều dễ suy ra từ vế trước."
+    },
+    {
+      "id": "boya-04-q041",
+      "type": "translation",
+      "related": [
+        "boya-04-w011"
+      ],
+      "question": "Dịch sang tiếng Trung. Anh ấy về nhà khoảng ba giờ chiều.",
+      "answer": {
+        "cn": "他下午三点左右到家。",
+        "pinyin": "Tā xiàwǔ sāndiǎn zuǒyòu dào jiā.",
+        "vi": "Anh ấy về nhà khoảng ba giờ chiều."
+      },
+      "explanation": "Đặt sau cả cụm số và đơn vị, kể cả khi cụm đó là mốc giờ.",
+      "hints": [
+        {
+          "cn": "左右",
+          "pinyin": "zuǒyòu",
+          "vi": "khoảng, xấp xỉ"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q042",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w011"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "左右",
+        "pinyin": "zuǒyòu",
+        "vi": "khoảng, xấp xỉ"
+      },
+      "explanation": "Cách đọc trong bài là zuǒyòu. Cho phép số thực tế cao hoặc thấp hơn mốc nêu ra một chút."
+    },
+    {
+      "id": "boya-04-q043",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w011"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "走到车站要十分钟左右。",
+        "pinyin": "Zǒu dào chēzhàn yào shífēnzhōng zuǒyòu.",
+        "vi": "Đi bộ đến trạm mất khoảng mười phút."
+      },
+      "explanation": "Đặt sau cả cụm số và đơn vị, kể cả khi cụm đó là mốc giờ."
+    },
+    {
+      "id": "boya-04-q044",
+      "type": "dictation",
+      "related": [
+        "boya-04-w011"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "五岁左右",
+        "pinyin": "wǔsuì zuǒyòu",
+        "vi": "khoảng năm tuổi"
+      },
+      "explanation": "Cho phép số thực tế cao hoặc thấp hơn mốc nêu ra một chút."
+    },
+    {
+      "id": "boya-04-q045",
+      "type": "translation",
+      "related": [
+        "boya-04-w012"
+      ],
+      "question": "Dịch sang tiếng Trung. Trẻ mệt thường sẽ khóc.",
+      "answer": {
+        "cn": "孩子累了通常会哭。",
+        "pinyin": "Háizi lèi le tōngcháng huì kū.",
+        "vi": "Trẻ mệt thường sẽ khóc."
+      },
+      "explanation": "Đặt trước động từ hoặc động từ năng nguyện để nói điều thường xảy ra.",
+      "hints": [
+        {
+          "cn": "通常",
+          "pinyin": "tōngcháng",
+          "vi": "thông thường, thường"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q046",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w012"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "通常",
+        "pinyin": "tōngcháng",
+        "vi": "thông thường, thường"
+      },
+      "explanation": "Cách đọc trong bài là tōngcháng. Nói về điều điển hình, vẫn cho phép ngoại lệ."
+    },
+    {
+      "id": "boya-04-q047",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w012"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "周末我通常会去游泳。",
+        "pinyin": "Zhōumò wǒ tōngcháng huì qù yóuyǒng.",
+        "vi": "Cuối tuần tôi thường đi bơi."
+      },
+      "explanation": "Đặt trước động từ hoặc động từ năng nguyện để nói điều thường xảy ra."
+    },
+    {
+      "id": "boya-04-q048",
+      "type": "dictation",
+      "related": [
+        "boya-04-w012"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "通常情况",
+        "pinyin": "tōngcháng qíngkuàng",
+        "vi": "tình huống thông thường"
+      },
+      "explanation": "Nói về điều điển hình, vẫn cho phép ngoại lệ."
+    },
+    {
+      "id": "boya-04-q049",
+      "type": "translation",
+      "related": [
+        "boya-04-w013"
+      ],
+      "question": "Dịch sang tiếng Trung. Đừng để những thứ như bánh quy trên giường.",
+      "answer": {
+        "cn": "别在床上放饼干之类的东西。",
+        "pinyin": "Bié zài chuángshàng fàng bǐnggān zhīlèi de dōngxi.",
+        "vi": "Đừng để những thứ như bánh quy trên giường."
+      },
+      "explanation": "Đặt sau ví dụ. Khi có danh từ bao quát theo sau, thêm trợ từ nối.",
+      "hints": [
+        {
+          "cn": "之类",
+          "pinyin": "zhīlèi",
+          "vi": "những thứ cùng loại, vân vân"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q050",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w013"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "之类",
+        "pinyin": "zhīlèi",
+        "vi": "những thứ cùng loại, vân vân"
+      },
+      "explanation": "Cách đọc trong bài là zhīlèi. Mở rộng từ vài ví dụ sang các sự vật tương tự."
+    },
+    {
+      "id": "boya-04-q051",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w013"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "我带了苹果、香蕉之类的水果。",
+        "pinyin": "Wǒ dài le píngguǒ, xiāngjiāo zhīlèi de shuǐguǒ.",
+        "vi": "Tôi mang theo các loại trái cây như táo và chuối."
+      },
+      "explanation": "Đặt sau ví dụ. Khi có danh từ bao quát theo sau, thêm trợ từ nối."
+    },
+    {
+      "id": "boya-04-q052",
+      "type": "dictation",
+      "related": [
+        "boya-04-w013"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "猫狗之类的动物",
+        "pinyin": "māo gǒu zhīlèi de dòngwù",
+        "vi": "những con vật như chó mèo"
+      },
+      "explanation": "Mở rộng từ vài ví dụ sang các sự vật tương tự."
+    },
+    {
+      "id": "boya-04-q053",
+      "type": "translation",
+      "related": [
+        "boya-04-w014"
+      ],
+      "question": "Dịch sang tiếng Trung. Chuyên gia ngôn ngữ này nói được sáu thứ tiếng.",
+      "answer": {
+        "cn": "这位语言专家会说六种语言。",
+        "pinyin": "Zhèwèi yǔyán zhuānjiā huì shuō liùzhǒng yǔyán.",
+        "vi": "Chuyên gia ngôn ngữ này nói được sáu thứ tiếng."
+      },
+      "explanation": "Đặt lĩnh vực trước danh từ chỉ người. Dùng lượng từ lịch sự khi giới thiệu khách mời.",
+      "hints": [
+        {
+          "cn": "专家",
+          "pinyin": "zhuānjiā",
+          "vi": "chuyên gia"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q054",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w014"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "专家",
+        "pinyin": "zhuānjiā",
+        "vi": "chuyên gia"
+      },
+      "explanation": "Cách đọc trong bài là zhuānjiā. Người có kiến thức chuyên sâu về một lĩnh vực."
+    },
+    {
+      "id": "boya-04-q055",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w014"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "学校请来了一位语言专家。",
+        "pinyin": "Xuéxiào qǐnglái le yíwèi yǔyán zhuānjiā.",
+        "vi": "Trường đã mời một chuyên gia ngôn ngữ đến."
+      },
+      "explanation": "Đặt lĩnh vực trước danh từ chỉ người. Dùng lượng từ lịch sự khi giới thiệu khách mời."
+    },
+    {
+      "id": "boya-04-q056",
+      "type": "dictation",
+      "related": [
+        "boya-04-w014"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "请教专家",
+        "pinyin": "qǐngjiào zhuānjiā",
+        "vi": "xin ý kiến chuyên gia"
+      },
+      "explanation": "Người có kiến thức chuyên sâu về một lĩnh vực."
+    },
+    {
+      "id": "boya-04-q057",
+      "type": "translation",
+      "related": [
+        "boya-04-w015"
+      ],
+      "question": "Dịch sang tiếng Trung. Cô giáo bảo chúng tôi lần lượt kể chuyện.",
+      "answer": {
+        "cn": "老师让我们按顺序讲故事。",
+        "pinyin": "Lǎoshī ràng wǒmen àn shùnxù jiǎng gùshi.",
+        "vi": "Cô giáo bảo chúng tôi lần lượt kể chuyện."
+      },
+      "explanation": "Đặt sau giới từ chỉ căn cứ và trước động tác cần thực hiện theo trình tự.",
+      "hints": [
+        {
+          "cn": "顺序",
+          "pinyin": "shùnxù",
+          "vi": "thứ tự, trình tự"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q058",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w015"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "顺序",
+        "pinyin": "shùnxù",
+        "vi": "thứ tự, trình tự"
+      },
+      "explanation": "Cách đọc trong bài là shùnxù. Quan hệ trước sau giữa các bước hoặc đối tượng."
+    },
+    {
+      "id": "boya-04-q059",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w015"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "请按顺序上车。",
+        "pinyin": "Qǐng àn shùnxù shàngchē.",
+        "vi": "Mời lên xe theo thứ tự."
+      },
+      "explanation": "Đặt sau giới từ chỉ căn cứ và trước động tác cần thực hiện theo trình tự."
+    },
+    {
+      "id": "boya-04-q060",
+      "type": "dictation",
+      "related": [
+        "boya-04-w015"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "改变顺序",
+        "pinyin": "gǎibiàn shùnxù",
+        "vi": "thay đổi thứ tự"
+      },
+      "explanation": "Quan hệ trước sau giữa các bước hoặc đối tượng."
+    },
+    {
+      "id": "boya-04-q061",
+      "type": "translation",
+      "related": [
+        "boya-04-w016"
+      ],
+      "question": "Dịch sang tiếng Trung. Giày đắt chưa chắc đã êm.",
+      "answer": {
+        "cn": "贵的鞋不一定舒服。",
+        "pinyin": "Guì de xié bù yídìng shūfu.",
+        "vi": "Giày đắt chưa chắc đã êm."
+      },
+      "explanation": "Đặt trước vị ngữ để giảm mức độ chắc chắn của dự báo.",
+      "hints": [
+        {
+          "cn": "不一定",
+          "pinyin": "bù yídìng",
+          "vi": "chưa chắc, không nhất thiết"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q062",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w016"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "不一定",
+        "pinyin": "bù yídìng",
+        "vi": "chưa chắc, không nhất thiết"
+      },
+      "explanation": "Cách đọc trong bài là bù yídìng. Bác bỏ tính chắc chắn, vẫn để ngỏ khả năng xảy ra."
+    },
+    {
+      "id": "boya-04-q063",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w016"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "明天他不一定会来。",
+        "pinyin": "Míngtiān tā bù yídìng huì lái.",
+        "vi": "Ngày mai anh ấy chưa chắc sẽ đến."
+      },
+      "explanation": "Đặt trước vị ngữ để giảm mức độ chắc chắn của dự báo."
+    },
+    {
+      "id": "boya-04-q064",
+      "type": "dictation",
+      "related": [
+        "boya-04-w016",
+        "boya-04-w007"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "不一定相同",
+        "pinyin": "bù yídìng xiāngtóng",
+        "vi": "không nhất thiết giống nhau"
+      },
+      "explanation": "Bác bỏ tính chắc chắn, vẫn để ngỏ khả năng xảy ra."
+    },
+    {
+      "id": "boya-04-q065",
+      "type": "translation",
+      "related": [
+        "boya-04-w017"
+      ],
+      "question": "Dịch sang tiếng Trung. Ô của tôi màu tím.",
+      "answer": {
+        "cn": "我的雨伞是紫色的。",
+        "pinyin": "Wǒ de yǔsǎn shì zǐsè de.",
+        "vi": "Ô của tôi màu tím."
+      },
+      "explanation": "Đặt cụm màu trước danh từ hoặc dùng sau động từ nối để xác định màu.",
+      "hints": [
+        {
+          "cn": "紫",
+          "pinyin": "zǐ",
+          "vi": "tím"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q066",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w017"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "紫",
+        "pinyin": "zǐ",
+        "vi": "tím"
+      },
+      "explanation": "Cách đọc trong bài là zǐ. Chỉ sắc tím, thường kết hợp với danh từ chỉ màu."
+    },
+    {
+      "id": "boya-04-q067",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w017"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "她买了一条紫色的裙子。",
+        "pinyin": "Tā mǎi le yìtiáo zǐsè de qúnzi.",
+        "vi": "Cô ấy mua một chiếc váy tím."
+      },
+      "explanation": "Đặt cụm màu trước danh từ hoặc dùng sau động từ nối để xác định màu."
+    },
+    {
+      "id": "boya-04-q068",
+      "type": "dictation",
+      "related": [
+        "boya-04-w017"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "深紫色",
+        "pinyin": "shēnzǐsè",
+        "vi": "màu tím đậm"
+      },
+      "explanation": "Chỉ sắc tím, thường kết hợp với danh từ chỉ màu."
+    },
+    {
+      "id": "boya-04-q069",
+      "type": "translation",
+      "related": [
+        "boya-04-w018"
+      ],
+      "question": "Dịch sang tiếng Trung. Bố đang đội một chiếc mũ nâu.",
+      "answer": {
+        "cn": "爸爸戴着一顶棕色的帽子。",
+        "pinyin": "Bàba dài zhe yìdǐng zōngsè de màozi.",
+        "vi": "Bố đang đội một chiếc mũ nâu."
+      },
+      "explanation": "Dùng cụm chỉ màu làm định ngữ trước vật có màu nâu.",
+      "hints": [
+        {
+          "cn": "棕",
+          "pinyin": "zōng",
+          "vi": "nâu"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q070",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w018"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "棕",
+        "pinyin": "zōng",
+        "vi": "nâu"
+      },
+      "explanation": "Cách đọc trong bài là zōng. Chỉ màu nâu thường thấy ở gỗ, tóc hoặc lông thú."
+    },
+    {
+      "id": "boya-04-q071",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w018"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "门口有一只棕色的小狗。",
+        "pinyin": "Ménkǒu yǒu yìzhī zōngsè de xiǎogǒu.",
+        "vi": "Ở cửa có một chú chó nhỏ màu nâu."
+      },
+      "explanation": "Dùng cụm chỉ màu làm định ngữ trước vật có màu nâu."
+    },
+    {
+      "id": "boya-04-q072",
+      "type": "dictation",
+      "related": [
+        "boya-04-w018"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "浅棕色",
+        "pinyin": "qiǎnzōngsè",
+        "vi": "nâu nhạt"
+      },
+      "explanation": "Chỉ màu nâu thường thấy ở gỗ, tóc hoặc lông thú."
+    },
+    {
+      "id": "boya-04-q073",
+      "type": "translation",
+      "related": [
+        "boya-04-w019"
+      ],
+      "question": "Dịch sang tiếng Trung. Câu này dùng hai động từ.",
+      "answer": {
+        "cn": "这句话里用了两个动词。",
+        "pinyin": "Zhè jù huà lǐ yòng le liǎngge dòngcí.",
+        "vi": "Câu này dùng hai động từ."
+      },
+      "explanation": "Làm tân ngữ khi bàn cách diễn đạt. Một số động từ nhận tân ngữ, một số thì không.",
+      "hints": [
+        {
+          "cn": "动词",
+          "pinyin": "dòngcí",
+          "vi": "động từ"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q074",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w019"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "动词",
+        "pinyin": "dòngcí",
+        "vi": "động từ"
+      },
+      "explanation": "Cách đọc trong bài là dòngcí. Từ loại thường biểu thị hành động, trạng thái hay hoạt động tâm lý."
+    },
+    {
+      "id": "boya-04-q075",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w019"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "请用动词描述他的动作。",
+        "pinyin": "Qǐng yòng dòngcí miáoshù tā de dòngzuò.",
+        "vi": "Hãy dùng động từ để tả động tác của anh ấy."
+      },
+      "explanation": "Làm tân ngữ khi bàn cách diễn đạt. Một số động từ nhận tân ngữ, một số thì không."
+    },
+    {
+      "id": "boya-04-q076",
+      "type": "dictation",
+      "related": [
+        "boya-04-w019"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "找出动词",
+        "pinyin": "zhǎochū dòngcí",
+        "vi": "tìm ra động từ"
+      },
+      "explanation": "Từ loại thường biểu thị hành động, trạng thái hay hoạt động tâm lý."
+    },
+    {
+      "id": "boya-04-q077",
+      "type": "translation",
+      "related": [
+        "boya-04-w020"
+      ],
+      "question": "Dịch sang tiếng Trung. Danh từ này nghĩa là gì?",
+      "answer": {
+        "cn": "这个名词是什么意思？",
+        "pinyin": "Zhège míngcí shì shénme yìsi?",
+        "vi": "Danh từ này nghĩa là gì?"
+      },
+      "explanation": "Dùng lượng từ thông dụng khi đếm từ. Danh từ thường làm chủ ngữ hoặc tân ngữ.",
+      "hints": [
+        {
+          "cn": "名词",
+          "pinyin": "míngcí",
+          "vi": "danh từ"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q078",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w020"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "名词",
+        "pinyin": "míngcí",
+        "vi": "danh từ"
+      },
+      "explanation": "Cách đọc trong bài là míngcí. Từ dùng để gọi tên người, vật, nơi chốn hoặc khái niệm."
+    },
+    {
+      "id": "boya-04-q079",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w020"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "请说一个表示时间的名词。",
+        "pinyin": "Qǐng shuō yíge biǎoshì shíjiān de míngcí.",
+        "vi": "Hãy nói một danh từ chỉ thời gian."
+      },
+      "explanation": "Dùng lượng từ thông dụng khi đếm từ. Danh từ thường làm chủ ngữ hoặc tân ngữ."
+    },
+    {
+      "id": "boya-04-q080",
+      "type": "dictation",
+      "related": [
+        "boya-04-w020"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "普通名词",
+        "pinyin": "pǔtōng míngcí",
+        "vi": "danh từ chung"
+      },
+      "explanation": "Từ dùng để gọi tên người, vật, nơi chốn hoặc khái niệm."
+    },
+    {
+      "id": "boya-04-q081",
+      "type": "translation",
+      "related": [
+        "boya-04-w021"
+      ],
+      "question": "Dịch sang tiếng Trung. Anh ấy còn nói được một ngôn ngữ khác.",
+      "answer": {
+        "cn": "他还会说另一种语言。",
+        "pinyin": "Tā hái huì shuō lìng yìzhǒng yǔyán.",
+        "vi": "Anh ấy còn nói được một ngôn ngữ khác."
+      },
+      "explanation": "Đặt trước số từ và lượng từ. Có thể lược số một khi ngữ cảnh rõ.",
+      "hints": [
+        {
+          "cn": "另",
+          "pinyin": "lìng",
+          "vi": "khác, còn lại"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q082",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w021"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "另",
+        "pinyin": "lìng",
+        "vi": "khác, còn lại"
+      },
+      "explanation": "Cách đọc trong bài là lìng. Tách một đối tượng khác khỏi đối tượng vừa nhắc."
+    },
+    {
+      "id": "boya-04-q083",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w021"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "我们换另一种方法吧。",
+        "pinyin": "Wǒmen huàn lìng yìzhǒng fāngfǎ ba.",
+        "vi": "Mình đổi sang một cách khác nhé."
+      },
+      "explanation": "Đặt trước số từ và lượng từ. Có thể lược số một khi ngữ cảnh rõ."
+    },
+    {
+      "id": "boya-04-q084",
+      "type": "dictation",
+      "related": [
+        "boya-04-w021"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "另一个人",
+        "pinyin": "lìng yíge rén",
+        "vi": "một người khác"
+      },
+      "explanation": "Tách một đối tượng khác khỏi đối tượng vừa nhắc."
+    },
+    {
+      "id": "boya-04-q085",
+      "type": "translation",
+      "related": [
+        "boya-04-w022"
+      ],
+      "question": "Dịch sang tiếng Trung. Địa điểm thi đấu đã được chốt.",
+      "answer": {
+        "cn": "比赛地点已经确定了。",
+        "pinyin": "Bǐsài dìdiǎn yǐjīng quèdìng le.",
+        "vi": "Địa điểm thi đấu đã được chốt."
+      },
+      "explanation": "Đứng trước điều cần quyết định, thường dùng khi hẹn gặp hoặc lập kế hoạch.",
+      "hints": [
+        {
+          "cn": "确定",
+          "pinyin": "quèdìng",
+          "vi": "xác định, chốt, biết chắc"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q086",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w022"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "确定",
+        "pinyin": "quèdìng",
+        "vi": "xác định, chốt, biết chắc"
+      },
+      "explanation": "Cách đọc trong bài là quèdìng. Đi đến kết luận rõ ràng về điều trước đó còn bỏ ngỏ."
+    },
+    {
+      "id": "boya-04-q087",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w022"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "我们先确定开会的时间吧。",
+        "pinyin": "Wǒmen xiān quèdìng kāihuì de shíjiān ba.",
+        "vi": "Mình chốt giờ họp trước nhé."
+      },
+      "explanation": "Đứng trước điều cần quyết định, thường dùng khi hẹn gặp hoặc lập kế hoạch."
+    },
+    {
+      "id": "boya-04-q088",
+      "type": "dictation",
+      "related": [
+        "boya-04-w022"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "确定地点",
+        "pinyin": "quèdìng dìdiǎn",
+        "vi": "chốt địa điểm"
+      },
+      "explanation": "Đi đến kết luận rõ ràng về điều trước đó còn bỏ ngỏ."
+    },
+    {
+      "id": "boya-04-q089",
+      "type": "translation",
+      "related": [
+        "boya-04-w023"
+      ],
+      "question": "Dịch sang tiếng Trung. Cô ấy vừa biết vẽ vừa biết hát.",
+      "answer": {
+        "cn": "她既会画画又会唱歌。",
+        "pinyin": "Tā jì huì huàhuà yòu huì chànggē.",
+        "vi": "Cô ấy vừa biết vẽ vừa biết hát."
+      },
+      "explanation": "Đặt mỗi liên từ trước một thành phần song song, thường là hai tính từ hoặc hai cụm động từ.",
+      "hints": [
+        {
+          "cn": "既……又",
+          "pinyin": "jì…yòu",
+          "vi": "vừa… vừa…"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q090",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w023"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "既……又",
+        "pinyin": "jì…yòu",
+        "vi": "vừa… vừa…"
+      },
+      "explanation": "Cách đọc trong bài là jì…yòu. Hai đặc điểm hoặc hoạt động cùng đúng với một chủ thể."
+    },
+    {
+      "id": "boya-04-q091",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w023"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "这辆车既便宜又省油。",
+        "pinyin": "Zhèliàng chē jì piányi yòu shěngyóu.",
+        "vi": "Chiếc xe này vừa rẻ vừa tiết kiệm xăng."
+      },
+      "explanation": "Đặt mỗi liên từ trước một thành phần song song, thường là hai tính từ hoặc hai cụm động từ."
+    },
+    {
+      "id": "boya-04-q092",
+      "type": "dictation",
+      "related": [
+        "boya-04-w023"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "既快又好",
+        "pinyin": "jì kuài yòu hǎo",
+        "vi": "vừa nhanh vừa tốt"
+      },
+      "explanation": "Hai đặc điểm hoặc hoạt động cùng đúng với một chủ thể."
+    },
+    {
+      "id": "boya-04-q093",
+      "type": "translation",
+      "related": [
+        "boya-04-w024"
+      ],
+      "question": "Dịch sang tiếng Trung. Tôi muốn đến Nhật Bản ngắm hoa anh đào vào mùa xuân.",
+      "answer": {
+        "cn": "我想春天去日本看樱花。",
+        "pinyin": "Wǒ xiǎng chūntiān qù Rìběn kàn yīnghuā.",
+        "vi": "Tôi muốn đến Nhật Bản ngắm hoa anh đào vào mùa xuân."
+      },
+      "explanation": "Đặt sau động từ di chuyển để nêu đích đến. Tên nước không cần lượng từ.",
+      "hints": [
+        {
+          "cn": "日本",
+          "pinyin": "Rìběn",
+          "vi": "Nhật Bản"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q094",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w024"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "日本",
+        "pinyin": "Rìběn",
+        "vi": "Nhật Bản"
+      },
+      "explanation": "Cách đọc trong bài là Rìběn. Tên quốc gia, trong bài là một nơi được nghiên cứu."
+    },
+    {
+      "id": "boya-04-q095",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w024"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "哥哥下个月去日本出差。",
+        "pinyin": "Gēge xiàgeyuè qù Rìběn chūchāi.",
+        "vi": "Tháng sau anh trai đi công tác ở Nhật Bản."
+      },
+      "explanation": "Đặt sau động từ di chuyển để nêu đích đến. Tên nước không cần lượng từ."
+    },
+    {
+      "id": "boya-04-q096",
+      "type": "dictation",
+      "related": [
+        "boya-04-w024"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "日本文化",
+        "pinyin": "Rìběn wénhuà",
+        "vi": "văn hóa Nhật Bản"
+      },
+      "explanation": "Tên quốc gia, trong bài là một nơi được nghiên cứu."
+    },
+    {
+      "id": "boya-04-q097",
+      "type": "translation",
+      "related": [
+        "boya-04-w025"
+      ],
+      "question": "Dịch sang tiếng Trung. Cô ấy đã sống ở Đức ba năm.",
+      "answer": {
+        "cn": "她在德国住了三年。",
+        "pinyin": "Tā zài Déguó zhù le sānnián.",
+        "vi": "Cô ấy đã sống ở Đức ba năm."
+      },
+      "explanation": "Đặt sau giới từ nơi chốn và trước hoạt động diễn ra tại đó.",
+      "hints": [
+        {
+          "cn": "德国",
+          "pinyin": "Déguó",
+          "vi": "Đức"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q098",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w025"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "德国",
+        "pinyin": "Déguó",
+        "vi": "Đức"
+      },
+      "explanation": "Cách đọc trong bài là Déguó. Tên nước Đức, dùng để xác định địa điểm hoặc xuất xứ."
+    },
+    {
+      "id": "boya-04-q099",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w025"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "舅舅在德国工作。",
+        "pinyin": "Jiùjiu zài Déguó gōngzuò.",
+        "vi": "Cậu tôi làm việc ở Đức."
+      },
+      "explanation": "Đặt sau giới từ nơi chốn và trước hoạt động diễn ra tại đó."
+    },
+    {
+      "id": "boya-04-q100",
+      "type": "dictation",
+      "related": [
+        "boya-04-w025"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "德国学生",
+        "pinyin": "Déguó xuéshēng",
+        "vi": "học sinh Đức"
+      },
+      "explanation": "Tên nước Đức, dùng để xác định địa điểm hoặc xuất xứ."
+    },
+    {
+      "id": "boya-04-q101",
+      "type": "translation",
+      "related": [
+        "boya-04-w026"
+      ],
+      "question": "Dịch sang tiếng Trung. Nhà hàng này chỉ làm món Ý.",
+      "answer": {
+        "cn": "这家餐厅只做意大利菜。",
+        "pinyin": "Zhèjiā cāntīng zhǐ zuò Yìdàlì cài.",
+        "vi": "Nhà hàng này chỉ làm món Ý."
+      },
+      "explanation": "Đặt tên nước ngay trước danh từ chỉ món ăn để nêu nguồn gốc ẩm thực.",
+      "hints": [
+        {
+          "cn": "意大利",
+          "pinyin": "Yìdàlì",
+          "vi": "Ý"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q102",
+      "type": "pinyin",
+      "related": [
+        "boya-04-w026"
+      ],
+      "question": "Nhập phiên âm có dấu thanh của mục từ.",
+      "answer": {
+        "cn": "意大利",
+        "pinyin": "Yìdàlì",
+        "vi": "Ý"
+      },
+      "explanation": "Cách đọc trong bài là Yìdàlì. Tên nước Ý, có thể bổ nghĩa cho sản phẩm hoặc món ăn."
+    },
+    {
+      "id": "boya-04-q103",
+      "type": "zh_vi",
+      "related": [
+        "boya-04-w026"
+      ],
+      "question": "Dịch câu sau sang tiếng Việt.",
+      "answer": {
+        "cn": "妈妈很喜欢吃意大利菜。",
+        "pinyin": "Māma hěn xǐhuān chī Yìdàlì cài.",
+        "vi": "Mẹ rất thích ăn món Ý."
+      },
+      "explanation": "Đặt tên nước ngay trước danh từ chỉ món ăn để nêu nguồn gốc ẩm thực."
+    },
+    {
+      "id": "boya-04-q104",
+      "type": "dictation",
+      "related": [
+        "boya-04-w026"
+      ],
+      "question": "Nghe và viết lại cụm từ bằng chữ Hán.",
+      "answer": {
+        "cn": "来自意大利",
+        "pinyin": "láizì Yìdàlì",
+        "vi": "đến từ Ý"
+      },
+      "explanation": "Tên nước Ý, có thể bổ nghĩa cho sản phẩm hoặc món ăn."
+    },
+    {
+      "id": "boya-04-q105",
+      "type": "meaning",
+      "related": [
+        "boya-04-w016"
+      ],
+      "question": "Cụm bù yídìng diễn đạt mức độ chắc chắn nào?",
+      "answer": {
+        "cn": "不一定",
+        "pinyin": "bù yídìng",
+        "vi": "chưa chắc, không nhất thiết"
+      },
+      "explanation": "Đặt trước vị ngữ để giảm mức độ chắc chắn của dự báo.",
+      "options": [
+        {
+          "cn": "通常",
+          "pinyin": "tōngcháng",
+          "vi": "thông thường, thường",
+          "feedback": "Chưa phù hợp. Nói về điều điển hình, vẫn cho phép ngoại lệ."
+        },
+        {
+          "cn": "不一定",
+          "pinyin": "bù yídìng",
+          "vi": "chưa chắc, không nhất thiết",
+          "feedback": "Đúng. Bác bỏ tính chắc chắn, vẫn để ngỏ khả năng xảy ra."
+        },
+        {
+          "cn": "相同",
+          "pinyin": "xiāngtóng",
+          "vi": "giống nhau, trùng nhau",
+          "feedback": "Chưa phù hợp. Hai đối tượng trùng nhau ở đặc điểm đang xét."
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q106",
+      "type": "meaning",
+      "related": [
+        "boya-04-w015"
+      ],
+      "question": "Danh từ shùnxù biểu thị quan hệ gì giữa các bước?",
+      "answer": {
+        "cn": "顺序",
+        "pinyin": "shùnxù",
+        "vi": "thứ tự, trình tự"
+      },
+      "explanation": "Đặt sau giới từ chỉ căn cứ và trước động tác cần thực hiện theo trình tự.",
+      "options": [
+        {
+          "cn": "顺序",
+          "pinyin": "shùnxù",
+          "vi": "thứ tự, trình tự",
+          "feedback": "Đúng. Quan hệ trước sau giữa các bước hoặc đối tượng."
+        },
+        {
+          "cn": "地方",
+          "pinyin": "dìfang",
+          "vi": "điểm, khía cạnh hoặc nơi chốn",
+          "feedback": "Chưa phù hợp. Trong bài, từ này chỉ một khía cạnh có thể đem ra so sánh."
+        },
+        {
+          "cn": "心理",
+          "pinyin": "xīnlǐ",
+          "vi": "tâm lý",
+          "feedback": "Chưa phù hợp. Chỉ suy nghĩ, cảm xúc và động cơ bên trong con người."
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q107",
+      "type": "meaning",
+      "related": [
+        "boya-04-w004"
+      ],
+      "question": "Giới từ tōngguò diễn đạt ý gì khi nêu phương pháp?",
+      "answer": {
+        "cn": "通过",
+        "pinyin": "tōngguò",
+        "vi": "thông qua, bằng cách"
+      },
+      "explanation": "Đặt trước hoạt động làm phương tiện, rồi nêu điều phát hiện được ở vế chính.",
+      "options": [
+        {
+          "cn": "比如",
+          "pinyin": "bǐrú",
+          "vi": "ví dụ như",
+          "feedback": "Chưa phù hợp. Dẫn một trường hợp cụ thể để làm rõ ý khái quát."
+        },
+        {
+          "cn": "但",
+          "pinyin": "dàn",
+          "vi": "nhưng",
+          "feedback": "Chưa phù hợp. Mở ra ý tương phản hoặc trái với điều dễ suy ra từ vế trước."
+        },
+        {
+          "cn": "通过",
+          "pinyin": "tōngguò",
+          "vi": "thông qua, bằng cách",
+          "feedback": "Đúng. Nêu phương tiện hoặc quá trình giúp đạt kết quả."
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q108",
+      "type": "hanzi",
+      "related": [
+        "boya-04-w017"
+      ],
+      "question": "Chọn chữ chỉ màu tím.",
+      "answer": {
+        "cn": "紫",
+        "pinyin": "zǐ",
+        "vi": "tím"
+      },
+      "explanation": "Đặt cụm màu trước danh từ hoặc dùng sau động từ nối để xác định màu.",
+      "options": [
+        {
+          "cn": "另",
+          "pinyin": "lìng",
+          "vi": "khác, còn lại",
+          "feedback": "Chưa phù hợp. Tách một đối tượng khác khỏi đối tượng vừa nhắc."
+        },
+        {
+          "cn": "紫",
+          "pinyin": "zǐ",
+          "vi": "tím",
+          "feedback": "Đúng. Chỉ sắc tím, thường kết hợp với danh từ chỉ màu."
+        },
+        {
+          "cn": "棕",
+          "pinyin": "zōng",
+          "vi": "nâu",
+          "feedback": "Chưa phù hợp. Chỉ màu nâu thường thấy ở gỗ, tóc hoặc lông thú."
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q109",
+      "type": "hanzi",
+      "related": [
+        "boya-04-w020"
+      ],
+      "question": "Chọn thuật ngữ chỉ từ loại dùng để gọi tên sự vật.",
+      "answer": {
+        "cn": "名词",
+        "pinyin": "míngcí",
+        "vi": "danh từ"
+      },
+      "explanation": "Dùng lượng từ thông dụng khi đếm từ. Danh từ thường làm chủ ngữ hoặc tân ngữ.",
+      "options": [
+        {
+          "cn": "名词",
+          "pinyin": "míngcí",
+          "vi": "danh từ",
+          "feedback": "Đúng. Từ dùng để gọi tên người, vật, nơi chốn hoặc khái niệm."
+        },
+        {
+          "cn": "动词",
+          "pinyin": "dòngcí",
+          "vi": "động từ",
+          "feedback": "Chưa phù hợp. Từ loại thường biểu thị hành động, trạng thái hay hoạt động tâm lý."
+        },
+        {
+          "cn": "专家",
+          "pinyin": "zhuānjiā",
+          "vi": "chuyên gia",
+          "feedback": "Chưa phù hợp. Người có kiến thức chuyên sâu về một lĩnh vực."
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q110",
+      "type": "hanzi",
+      "related": [
+        "boya-04-w025"
+      ],
+      "question": "Chọn tên nước Đức.",
+      "answer": {
+        "cn": "德国",
+        "pinyin": "Déguó",
+        "vi": "Đức"
+      },
+      "explanation": "Đặt sau giới từ nơi chốn và trước hoạt động diễn ra tại đó.",
+      "options": [
+        {
+          "cn": "日本",
+          "pinyin": "Rìběn",
+          "vi": "Nhật Bản",
+          "feedback": "Chưa phù hợp. Tên quốc gia, trong bài là một nơi được nghiên cứu."
+        },
+        {
+          "cn": "意大利",
+          "pinyin": "Yìdàlì",
+          "vi": "Ý",
+          "feedback": "Chưa phù hợp. Tên nước Ý, có thể bổ nghĩa cho sản phẩm hoặc món ăn."
+        },
+        {
+          "cn": "德国",
+          "pinyin": "Déguó",
+          "vi": "Đức",
+          "feedback": "Đúng. Tên nước Đức, dùng để xác định địa điểm hoặc xuất xứ."
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q111",
+      "type": "context",
+      "related": [
+        "boya-04-w005"
+      ],
+      "question": "Bạn mở hộp và bất ngờ thấy vé xem trận chung kết. Từ nào diễn tả phản ứng của bạn?",
+      "answer": {
+        "cn": "吃惊",
+        "pinyin": "chī jīng",
+        "vi": "ngạc nhiên, sửng sốt"
+      },
+      "explanation": "Đặt sau chủ thể trải nghiệm. Có thể tách hai âm tiết để chen lượng hoặc dấu hiệu hoàn thành.",
+      "options": [
+        {
+          "cn": "相同",
+          "pinyin": "xiāngtóng",
+          "vi": "giống nhau, trùng nhau",
+          "feedback": "Chưa phù hợp. Hai đối tượng trùng nhau ở đặc điểm đang xét."
+        },
+        {
+          "cn": "吃惊",
+          "pinyin": "chī jīng",
+          "vi": "ngạc nhiên, sửng sốt",
+          "feedback": "Đúng. Phản ứng khi sự việc khác xa dự đoán."
+        },
+        {
+          "cn": "确定",
+          "pinyin": "quèdìng",
+          "vi": "xác định, chốt, biết chắc",
+          "feedback": "Chưa phù hợp. Đi đến kết luận rõ ràng về điều trước đó còn bỏ ngỏ."
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q112",
+      "type": "context",
+      "related": [
+        "boya-04-w014"
+      ],
+      "question": "Bạn muốn mời người có chuyên môn sâu đến tư vấn. Chọn cách gọi phù hợp.",
+      "answer": {
+        "cn": "专家",
+        "pinyin": "zhuānjiā",
+        "vi": "chuyên gia"
+      },
+      "explanation": "Đặt lĩnh vực trước danh từ chỉ người. Dùng lượng từ lịch sự khi giới thiệu khách mời.",
+      "options": [
+        {
+          "cn": "专家",
+          "pinyin": "zhuānjiā",
+          "vi": "chuyên gia",
+          "feedback": "Đúng. Người có kiến thức chuyên sâu về một lĩnh vực."
+        },
+        {
+          "cn": "儿童",
+          "pinyin": "értóng",
+          "vi": "trẻ em",
+          "feedback": "Chưa phù hợp. Chỉ trẻ em như một nhóm tuổi, thường gặp trong giáo dục và dịch vụ."
+        },
+        {
+          "cn": "母语",
+          "pinyin": "mǔyǔ",
+          "vi": "tiếng mẹ đẻ",
+          "feedback": "Chưa phù hợp. Ngôn ngữ tiếp thu tự nhiên từ nhỏ, có thể có hơn một."
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q113",
+      "type": "context",
+      "related": [
+        "boya-04-w011"
+      ],
+      "question": "Sau cụm chỉ ba mươi phút, thêm từ nào để nói thời lượng chỉ là ước tính?",
+      "answer": {
+        "cn": "左右",
+        "pinyin": "zuǒyòu",
+        "vi": "khoảng, xấp xỉ"
+      },
+      "explanation": "Đặt sau cả cụm số và đơn vị, kể cả khi cụm đó là mốc giờ.",
+      "options": [
+        {
+          "cn": "之类",
+          "pinyin": "zhīlèi",
+          "vi": "những thứ cùng loại, vân vân",
+          "feedback": "Chưa phù hợp. Mở rộng từ vài ví dụ sang các sự vật tương tự."
+        },
+        {
+          "cn": "另",
+          "pinyin": "lìng",
+          "vi": "khác, còn lại",
+          "feedback": "Chưa phù hợp. Tách một đối tượng khác khỏi đối tượng vừa nhắc."
+        },
+        {
+          "cn": "左右",
+          "pinyin": "zuǒyòu",
+          "vi": "khoảng, xấp xỉ",
+          "feedback": "Đúng. Cho phép số thực tế cao hoặc thấp hơn mốc nêu ra một chút."
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q114",
+      "type": "confusion",
+      "related": [
+        "boya-04-w016"
+      ],
+      "question": "Bạn để ngỏ khả năng chuyến đi bị hủy. Chọn cách nói có nghĩa chưa chắc.",
+      "answer": {
+        "cn": "不一定",
+        "pinyin": "bù yídìng",
+        "vi": "chưa chắc, không nhất thiết"
+      },
+      "explanation": "Đổi thứ tự phủ định khiến người nói khẳng định chắc chắn điều đó sẽ không xảy ra.",
+      "options": [
+        {
+          "cn": "通常",
+          "pinyin": "tōngcháng",
+          "vi": "thông thường, thường",
+          "feedback": "Chưa phù hợp. Nói về điều điển hình, vẫn cho phép ngoại lệ."
+        },
+        {
+          "cn": "不一定",
+          "pinyin": "bù yídìng",
+          "vi": "chưa chắc, không nhất thiết",
+          "feedback": "Đúng. Bác bỏ tính chắc chắn, vẫn để ngỏ khả năng xảy ra."
+        },
+        {
+          "cn": "一定不",
+          "pinyin": "yídìng bù",
+          "vi": "chắc chắn không",
+          "feedback": "Chưa phù hợp. Đổi thứ tự phủ định khiến người nói khẳng định chắc chắn điều đó sẽ không xảy ra."
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q115",
+      "type": "confusion",
+      "related": [
+        "boya-04-w008"
+      ],
+      "question": "Bạn muốn nói về một điểm giống nhau giữa hai truyện. Danh từ nào dùng được với nghĩa khía cạnh?",
+      "answer": {
+        "cn": "地方",
+        "pinyin": "dìfang",
+        "vi": "điểm, khía cạnh hoặc nơi chốn"
+      },
+      "explanation": "Chỉ địa điểm cụ thể của sự việc, không thay được khi nói về khía cạnh.",
+      "options": [
+        {
+          "cn": "地方",
+          "pinyin": "dìfang",
+          "vi": "điểm, khía cạnh hoặc nơi chốn",
+          "feedback": "Đúng. Trong bài, từ này chỉ một khía cạnh có thể đem ra so sánh."
+        },
+        {
+          "cn": "地点",
+          "pinyin": "dìdiǎn",
+          "vi": "địa điểm",
+          "feedback": "Chưa phù hợp. Chỉ địa điểm cụ thể của sự việc, không thay được khi nói về khía cạnh."
+        },
+        {
+          "cn": "顺序",
+          "pinyin": "shùnxù",
+          "vi": "thứ tự, trình tự",
+          "feedback": "Chưa phù hợp. Quan hệ trước sau giữa các bước hoặc đối tượng."
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q116",
+      "type": "confusion",
+      "related": [
+        "boya-04-w007"
+      ],
+      "question": "Hai mã màu trùng khớp hoàn toàn. Chọn từ khẳng định sự trùng khớp, không chỉ gần giống.",
+      "answer": {
+        "cn": "相同",
+        "pinyin": "xiāngtóng",
+        "vi": "giống nhau, trùng nhau"
+      },
+      "explanation": "Chỉ cần có nét giống, vẫn có thể khác ở chính đặc điểm đang so.",
+      "options": [
+        {
+          "cn": "相似",
+          "pinyin": "xiāngsì",
+          "vi": "tương tự",
+          "feedback": "Chưa phù hợp. Chỉ cần có nét giống, vẫn có thể khác ở chính đặc điểm đang so."
+        },
+        {
+          "cn": "但",
+          "pinyin": "dàn",
+          "vi": "nhưng",
+          "feedback": "Chưa phù hợp. Mở ra ý tương phản hoặc trái với điều dễ suy ra từ vế trước."
+        },
+        {
+          "cn": "相同",
+          "pinyin": "xiāngtóng",
+          "vi": "giống nhau, trùng nhau",
+          "feedback": "Đúng. Hai đối tượng trùng nhau ở đặc điểm đang xét."
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q117",
+      "type": "collocation",
+      "related": [
+        "boya-04-w003"
+      ],
+      "question": "Chọn cụm diễn đạt sự chuẩn bị tinh thần.",
+      "answer": {
+        "cn": "心理准备",
+        "pinyin": "xīnlǐ zhǔnbèi",
+        "vi": "sự chuẩn bị về tâm lý"
+      },
+      "explanation": "Đặt sau nhóm người được tìm hiểu, làm tân ngữ của động từ nghiên cứu hoặc tìm hiểu.",
+      "options": [
+        {
+          "cn": "确定地点",
+          "pinyin": "quèdìng dìdiǎn",
+          "vi": "chốt địa điểm",
+          "feedback": "Chưa phù hợp. Đi đến kết luận rõ ràng về điều trước đó còn bỏ ngỏ."
+        },
+        {
+          "cn": "心理准备",
+          "pinyin": "xīnlǐ zhǔnbèi",
+          "vi": "sự chuẩn bị về tâm lý",
+          "feedback": "Đúng. Chỉ suy nghĩ, cảm xúc và động cơ bên trong con người."
+        },
+        {
+          "cn": "请教专家",
+          "pinyin": "qǐngjiào zhuānjiā",
+          "vi": "xin ý kiến chuyên gia",
+          "feedback": "Chưa phù hợp. Người có kiến thức chuyên sâu về một lĩnh vực."
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q118",
+      "type": "collocation",
+      "related": [
+        "boya-04-w013"
+      ],
+      "question": "Chọn cụm dùng chó và mèo làm ví dụ cho một nhóm động vật.",
+      "answer": {
+        "cn": "猫狗之类的动物",
+        "pinyin": "māo gǒu zhīlèi de dòngwù",
+        "vi": "những con vật như chó mèo"
+      },
+      "explanation": "Đặt sau ví dụ. Khi có danh từ bao quát theo sau, thêm trợ từ nối.",
+      "options": [
+        {
+          "cn": "猫狗之类的动物",
+          "pinyin": "māo gǒu zhīlèi de dòngwù",
+          "vi": "những con vật như chó mèo",
+          "feedback": "Đúng. Mở rộng từ vài ví dụ sang các sự vật tương tự."
+        },
+        {
+          "cn": "比如苹果",
+          "pinyin": "bǐrú píngguǒ",
+          "vi": "ví dụ như táo",
+          "feedback": "Chưa phù hợp. Dẫn một trường hợp cụ thể để làm rõ ý khái quát."
+        },
+        {
+          "cn": "普通名词",
+          "pinyin": "pǔtōng míngcí",
+          "vi": "danh từ chung",
+          "feedback": "Chưa phù hợp. Từ dùng để gọi tên người, vật, nơi chốn hoặc khái niệm."
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q119",
+      "type": "collocation",
+      "related": [
+        "boya-04-w021"
+      ],
+      "question": "Chọn cụm chỉ một người khác.",
+      "answer": {
+        "cn": "另一个人",
+        "pinyin": "lìng yíge rén",
+        "vi": "một người khác"
+      },
+      "explanation": "Đặt trước số từ và lượng từ. Có thể lược số một khi ngữ cảnh rõ.",
+      "options": [
+        {
+          "cn": "通过练习",
+          "pinyin": "tōngguò liànxí",
+          "vi": "qua luyện tập",
+          "feedback": "Chưa phù hợp. Nêu phương tiện hoặc quá trình giúp đạt kết quả."
+        },
+        {
+          "cn": "日本文化",
+          "pinyin": "Rìběn wénhuà",
+          "vi": "văn hóa Nhật Bản",
+          "feedback": "Chưa phù hợp. Tên quốc gia, trong bài là một nơi được nghiên cứu."
+        },
+        {
+          "cn": "另一个人",
+          "pinyin": "lìng yíge rén",
+          "vi": "một người khác",
+          "feedback": "Đúng. Tách một đối tượng khác khỏi đối tượng vừa nhắc."
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q120",
+      "type": "gap",
+      "related": [
+        "boya-04-w010"
+      ],
+      "question": "Điền mục từ phù hợp vào chỗ trống.",
+      "answer": {
+        "cn": "但",
+        "pinyin": "dàn",
+        "vi": "nhưng"
+      },
+      "explanation": "Đặt ở đầu vế sau, có thể lược chủ ngữ nếu hai vế cùng chủ thể.",
+      "prompt": {
+        "cn": "他很忙，___每天都来。",
+        "pinyin": "Tā hěn máng, ___ měitiān dōu lái.",
+        "vi": "Anh ấy bận, ___ ngày nào cũng đến."
+      }
+    },
+    {
+      "id": "boya-04-q121",
+      "type": "gap",
+      "related": [
+        "boya-04-w012"
+      ],
+      "question": "Điền mục từ phù hợp vào chỗ trống.",
+      "answer": {
+        "cn": "通常",
+        "pinyin": "tōngcháng",
+        "vi": "thông thường, thường"
+      },
+      "explanation": "Đặt trước động từ hoặc động từ năng nguyện để nói điều thường xảy ra.",
+      "prompt": {
+        "cn": "我___六点起床。",
+        "pinyin": "Wǒ ___ liùdiǎn qǐchuáng.",
+        "vi": "Tôi ___ dậy lúc sáu giờ."
+      }
+    },
+    {
+      "id": "boya-04-q122",
+      "type": "gap",
+      "related": [
+        "boya-04-w011"
+      ],
+      "question": "Điền mục từ phù hợp vào chỗ trống.",
+      "answer": {
+        "cn": "左右",
+        "pinyin": "zuǒyòu",
+        "vi": "khoảng, xấp xỉ"
+      },
+      "explanation": "Đặt sau cả cụm số và đơn vị, kể cả khi cụm đó là mốc giờ.",
+      "prompt": {
+        "cn": "我们等了半小时___。",
+        "pinyin": "Wǒmen děng le bànxiǎoshí ___.",
+        "vi": "Chúng tôi đã đợi ___ nửa giờ."
+      }
+    },
+    {
+      "id": "boya-04-q123",
+      "type": "gap",
+      "related": [
+        "boya-04-w009"
+      ],
+      "question": "Điền mục từ phù hợp vào chỗ trống.",
+      "answer": {
+        "cn": "比如",
+        "pinyin": "bǐrú",
+        "vi": "ví dụ như"
+      },
+      "explanation": "Dùng trước ví dụ, có thể mở đầu câu tiếp theo trong lời nói.",
+      "prompt": {
+        "cn": "有些动物会飞，___蝙蝠。",
+        "pinyin": "Yǒuxiē dòngwù huì fēi, ___ biānfú.",
+        "vi": "Một số loài vật biết bay, ___ dơi."
+      }
+    },
+    {
+      "id": "boya-04-q124",
+      "type": "gap",
+      "related": [
+        "boya-04-w022"
+      ],
+      "question": "Điền mục từ phù hợp vào chỗ trống.",
+      "answer": {
+        "cn": "确定",
+        "pinyin": "quèdìng",
+        "vi": "xác định, chốt, biết chắc"
+      },
+      "explanation": "Đứng trước điều cần quyết định, thường dùng khi hẹn gặp hoặc lập kế hoạch.",
+      "prompt": {
+        "cn": "请先___人数。",
+        "pinyin": "Qǐng xiān ___ rénshù.",
+        "vi": "Xin hãy ___ số người trước."
+      }
+    },
+    {
+      "id": "boya-04-q125",
+      "type": "gap",
+      "related": [
+        "boya-04-w006"
+      ],
+      "question": "Điền mục từ phù hợp vào chỗ trống.",
+      "answer": {
+        "cn": "母语",
+        "pinyin": "mǔyǔ",
+        "vi": "tiếng mẹ đẻ"
+      },
+      "explanation": "Đặt cụm chỉ ngôn ngữ trước hành động nói, kể hoặc giải thích.",
+      "prompt": {
+        "cn": "越南语是我的___。",
+        "pinyin": "Yuènányǔ shì wǒ de ___.",
+        "vi": "Tiếng Việt là ___ của tôi."
+      }
+    },
+    {
+      "id": "boya-04-q126",
+      "type": "sentence",
+      "related": [
+        "boya-04-w004"
+      ],
+      "question": "Sắp xếp các cụm thành câu hoàn chỉnh.",
+      "answer": {
+        "cn": "她通过练习提高了听力。",
+        "pinyin": "Tā tōngguò liànxí tígāo le tīnglì.",
+        "vi": "Cô ấy đã cải thiện kỹ năng nghe qua luyện tập."
+      },
+      "explanation": "Đặt trước hoạt động làm phương tiện, rồi nêu điều phát hiện được ở vế chính.",
+      "parts": [
+        {
+          "cn": "她",
+          "pinyin": "tā",
+          "vi": "cô ấy"
+        },
+        {
+          "cn": "通过练习",
+          "pinyin": "tōngguò liànxí",
+          "vi": "qua luyện tập"
+        },
+        {
+          "cn": "提高了",
+          "pinyin": "tígāo le",
+          "vi": "đã nâng cao"
+        },
+        {
+          "cn": "听力",
+          "pinyin": "tīnglì",
+          "vi": "kỹ năng nghe"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q127",
+      "type": "sentence",
+      "related": [
+        "boya-04-w015"
+      ],
+      "question": "Sắp xếp các cụm thành câu hoàn chỉnh.",
+      "answer": {
+        "cn": "大家按顺序进场。",
+        "pinyin": "Dàjiā àn shùnxù jìnchǎng.",
+        "vi": "Mọi người vào sân theo thứ tự."
+      },
+      "explanation": "Đặt sau giới từ chỉ căn cứ và trước động tác cần thực hiện theo trình tự.",
+      "parts": [
+        {
+          "cn": "大家",
+          "pinyin": "dàjiā",
+          "vi": "mọi người"
+        },
+        {
+          "cn": "按顺序",
+          "pinyin": "àn shùnxù",
+          "vi": "theo thứ tự"
+        },
+        {
+          "cn": "进场",
+          "pinyin": "jìnchǎng",
+          "vi": "vào sân"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q128",
+      "type": "sentence",
+      "related": [
+        "boya-04-w016"
+      ],
+      "question": "Sắp xếp các cụm thành câu hoàn chỉnh.",
+      "answer": {
+        "cn": "他明天不一定有空。",
+        "pinyin": "Tā míngtiān bù yídìng yǒu kòng.",
+        "vi": "Ngày mai anh ấy chưa chắc rảnh."
+      },
+      "explanation": "Đặt trước vị ngữ để giảm mức độ chắc chắn của dự báo.",
+      "parts": [
+        {
+          "cn": "他",
+          "pinyin": "tā",
+          "vi": "anh ấy"
+        },
+        {
+          "cn": "明天",
+          "pinyin": "míngtiān",
+          "vi": "ngày mai"
+        },
+        {
+          "cn": "不一定",
+          "pinyin": "bù yídìng",
+          "vi": "chưa chắc"
+        },
+        {
+          "cn": "有空",
+          "pinyin": "yǒu kòng",
+          "vi": "rảnh"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q129",
+      "type": "sentence",
+      "related": [
+        "boya-04-w023"
+      ],
+      "question": "Sắp xếp các cụm thành câu hoàn chỉnh.",
+      "answer": {
+        "cn": "这件外套既轻又暖和。",
+        "pinyin": "Zhèjiàn wàitào jì qīng yòu nuǎnhuo.",
+        "vi": "Chiếc áo khoác này vừa nhẹ vừa ấm."
+      },
+      "explanation": "Đặt mỗi liên từ trước một thành phần song song, thường là hai tính từ hoặc hai cụm động từ.",
+      "parts": [
+        {
+          "cn": "这件外套",
+          "pinyin": "zhèjiàn wàitào",
+          "vi": "chiếc áo khoác này"
+        },
+        {
+          "cn": "既轻",
+          "pinyin": "jì qīng",
+          "vi": "vừa nhẹ"
+        },
+        {
+          "cn": "又暖和",
+          "pinyin": "yòu nuǎnhuo",
+          "vi": "vừa ấm"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q130",
+      "type": "sentence",
+      "related": [
+        "boya-04-w021"
+      ],
+      "question": "Sắp xếp các cụm thành câu hoàn chỉnh.",
+      "answer": {
+        "cn": "请再试试另一种方法。",
+        "pinyin": "Qǐng zài shìshì lìng yìzhǒng fāngfǎ.",
+        "vi": "Mời bạn thử thêm một cách khác."
+      },
+      "explanation": "Đặt trước số từ và lượng từ. Có thể lược số một khi ngữ cảnh rõ.",
+      "parts": [
+        {
+          "cn": "请",
+          "pinyin": "qǐng",
+          "vi": "mời"
+        },
+        {
+          "cn": "再试试",
+          "pinyin": "zài shìshì",
+          "vi": "thử thêm"
+        },
+        {
+          "cn": "另一种方法",
+          "pinyin": "lìng yìzhǒng fāngfǎ",
+          "vi": "một cách khác"
+        }
+      ]
+    },
+    {
+      "id": "boya-04-q131",
+      "type": "sentence",
+      "related": [
+        "boya-04-w008"
+      ],
+      "question": "Sắp xếp các cụm thành câu hoàn chỉnh.",
+      "answer": {
+        "cn": "这里有很多好玩的地方。",
+        "pinyin": "Zhèlǐ yǒu hěnduō hǎowán de dìfang.",
+        "vi": "Ở đây có nhiều nơi thú vị."
+      },
+      "explanation": "Đặt sau cụm miêu tả có trợ từ nối để chỉ mặt khác biệt giữa các đối tượng.",
+      "parts": [
+        {
+          "cn": "这里",
+          "pinyin": "zhèlǐ",
+          "vi": "ở đây"
+        },
+        {
+          "cn": "有",
+          "pinyin": "yǒu",
+          "vi": "có"
+        },
+        {
+          "cn": "很多",
+          "pinyin": "hěnduō",
+          "vi": "nhiều"
+        },
+        {
+          "cn": "好玩的地方",
+          "pinyin": "hǎowán de dìfang",
+          "vi": "nơi thú vị"
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "boya-04-chat01",
+      "title": "Buổi chơi ngôn ngữ sáng thứ Bảy",
+      "context": "Ryan và Lucia lên kế hoạch cho một buổi sinh hoạt đa ngôn ngữ. Hãy vào vai Lucia để thống nhất trò chơi, phân công và hẹn giờ.",
+      "turns": [
+        {
+          "ryan": {
+            "id": "boya-04-chat01-01r",
+            "line": {
+              "cn": "周六的亲子活动，你想好主题了吗？",
+              "pinyin": "Zhōuliù de qīnzǐ huódòng, nǐ xiǎng hǎo zhǔtí le ma?",
+              "vi": "Bạn đã nghĩ ra chủ đề cho buổi sinh hoạt gia đình thứ Bảy chưa?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-01l",
+            "prompt": "Nêu ý định tổ chức và đối tượng tham gia. Mình muốn tổ chức một buổi trò chơi ngôn ngữ cho trẻ em.",
+            "answer": {
+              "cn": "我想办一场儿童语言游戏会。",
+              "pinyin": "Wǒ xiǎng bàn yìchǎng értóng yǔyán yóuxì huì.",
+              "vi": "Mình muốn tổ chức một buổi trò chơi ngôn ngữ cho trẻ em."
+            },
+            "alternatives": [
+              {
+                "cn": "我想给儿童办一场语言游戏会。",
+                "pinyin": "Wǒ xiǎng gěi értóng bàn yìchǎng yǔyán yóuxì huì.",
+                "vi": "Mình muốn tổ chức một buổi trò chơi ngôn ngữ cho trẻ em."
+              }
+            ],
+            "related": [
+              "boya-04-w001"
+            ],
+            "hints": [
+              {
+                "cn": "儿童",
+                "pinyin": "értóng",
+                "vi": "trẻ em"
+              }
+            ],
+            "explanation": "Danh từ chỉ trẻ em đứng trước loại hoạt động để xác định đối tượng."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-02r",
+            "line": {
+              "cn": "谁能帮我们设计游戏？",
+              "pinyin": "Shéi néng bāng wǒmen shèjì yóuxì?",
+              "vi": "Ai có thể giúp mình thiết kế trò chơi?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-02l",
+            "prompt": "Cho biết bạn quen ai có chuyên môn phù hợp. Mình quen một chuyên gia tâm lý học trẻ em.",
+            "answer": {
+              "cn": "我认识一位儿童心理学专家。",
+              "pinyin": "Wǒ rènshi yíwèi értóng xīnlǐxué zhuānjiā.",
+              "vi": "Mình quen một chuyên gia tâm lý học trẻ em."
+            },
+            "alternatives": [
+              {
+                "cn": "我有个熟人是儿童心理学专家。",
+                "pinyin": "Wǒ yǒu ge shúrén shì értóng xīnlǐxué zhuānjiā.",
+                "vi": "Mình quen một chuyên gia tâm lý học trẻ em."
+              }
+            ],
+            "related": [
+              "boya-04-w001",
+              "boya-04-w002",
+              "boya-04-w003",
+              "boya-04-w014"
+            ],
+            "hints": [
+              {
+                "cn": "心理学",
+                "pinyin": "xīnlǐxué",
+                "vi": "tâm lý học"
+              }
+            ],
+            "explanation": "Ghép tên ngành trước chức danh và dùng lượng từ lịch sự cho người."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-03r",
+            "line": {
+              "cn": "她能来现场吗？",
+              "pinyin": "Tā néng lái xiànchǎng ma?",
+              "vi": "Cô ấy đến tận nơi được không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-03l",
+            "prompt": "Nói rõ khả năng có mặt và cách hỗ trợ từ xa. Cô ấy chưa chắc đến được nhưng có thể giúp mình qua video.",
+            "answer": {
+              "cn": "她不一定能来，但可以通过视频帮我们。",
+              "pinyin": "Tā bù yídìng néng lái, dàn kěyǐ tōngguò shìpín bāng wǒmen.",
+              "vi": "Cô ấy chưa chắc đến được nhưng có thể giúp mình qua video."
+            },
+            "alternatives": [
+              {
+                "cn": "她不一定能到场，但能通过视频帮我们。",
+                "pinyin": "Tā bù yídìng néng dàochǎng, dàn néng tōngguò shìpín bāng wǒmen.",
+                "vi": "Cô ấy chưa chắc đến được nhưng có thể giúp mình qua video."
+              }
+            ],
+            "related": [
+              "boya-04-w004",
+              "boya-04-w010",
+              "boya-04-w016"
+            ],
+            "hints": [
+              {
+                "cn": "不一定",
+                "pinyin": "bù yídìng",
+                "vi": "chưa chắc"
+              }
+            ],
+            "explanation": "Phủ định đứng trước từ chỉ sự chắc chắn. Vế sau nêu phương tiện hỗ trợ."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-04r",
+            "line": {
+              "cn": "那我给她发个邀请。孩子们多大？",
+              "pinyin": "Nà wǒ gěi tā fā ge yāoqǐng. Háizimen duō dà?",
+              "vi": "Vậy mình gửi lời mời cho cô ấy nhé. Các bé bao nhiêu tuổi?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-04l",
+            "prompt": "Ước lượng tuổi của phần lớn các bé. Phần lớn các bé khoảng năm tuổi.",
+            "answer": {
+              "cn": "大部分孩子都在五岁左右。",
+              "pinyin": "Dàbùfèn háizi dōu zài wǔsuì zuǒyòu.",
+              "vi": "Phần lớn các bé khoảng năm tuổi."
+            },
+            "alternatives": [
+              {
+                "cn": "大多数孩子五岁左右。",
+                "pinyin": "Dàduōshù háizi wǔsuì zuǒyòu.",
+                "vi": "Phần lớn các bé khoảng năm tuổi."
+              }
+            ],
+            "related": [
+              "boya-04-w011"
+            ],
+            "hints": [
+              {
+                "cn": "左右",
+                "pinyin": "zuǒyòu",
+                "vi": "khoảng"
+              }
+            ],
+            "explanation": "Đặt từ ước lượng sau cả số tuổi, giữ giới hạn là phần lớn."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-05r",
+            "line": {
+              "cn": "他们平时在家说什么语言？",
+              "pinyin": "Tāmen píngshí zàijiā shuō shénme yǔyán?",
+              "vi": "Ở nhà các bé thường nói tiếng gì?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-05l",
+            "prompt": "Nêu sự khác biệt về ngôn ngữ gia đình. Tiếng mẹ đẻ của các bé không hoàn toàn giống nhau.",
+            "answer": {
+              "cn": "他们的母语不完全相同。",
+              "pinyin": "Tāmen de mǔyǔ bù wánquán xiāngtóng.",
+              "vi": "Tiếng mẹ đẻ của các bé không hoàn toàn giống nhau."
+            },
+            "alternatives": [
+              {
+                "cn": "这些孩子的母语不全一样。",
+                "pinyin": "Zhèxiē háizi de mǔyǔ bù quán yíyàng.",
+                "vi": "Tiếng mẹ đẻ của các bé không hoàn toàn giống nhau."
+              }
+            ],
+            "related": [
+              "boya-04-w006",
+              "boya-04-w007"
+            ],
+            "hints": [
+              {
+                "cn": "母语",
+                "pinyin": "mǔyǔ",
+                "vi": "tiếng mẹ đẻ"
+              }
+            ],
+            "explanation": "Phủ định đặt trước từ chỉ toàn bộ để chừa khả năng một số bé trùng nhau."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-06r",
+            "line": {
+              "cn": "能举个例子吗？",
+              "pinyin": "Néng jǔ ge lìzi ma?",
+              "vi": "Bạn cho ví dụ được không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-06l",
+            "prompt": "Nêu ví dụ về nơi các bé đến. Chẳng hạn, có hai bé đến từ Nhật Bản và một bé đến từ Đức.",
+            "answer": {
+              "cn": "比如，有两个孩子来自日本，一个来自德国。",
+              "pinyin": "Bǐrú, yǒu liǎngge háizi láizì Rìběn, yíge láizì Déguó.",
+              "vi": "Chẳng hạn, có hai bé đến từ Nhật Bản và một bé đến từ Đức."
+            },
+            "alternatives": [
+              {
+                "cn": "比如，两个孩子来自日本，还有一个来自德国。",
+                "pinyin": "Bǐrú, liǎngge háizi láizì Rìběn, háiyǒu yíge láizì Déguó.",
+                "vi": "Chẳng hạn, có hai bé đến từ Nhật Bản và một bé đến từ Đức."
+              }
+            ],
+            "related": [
+              "boya-04-w009",
+              "boya-04-w024",
+              "boya-04-w025"
+            ],
+            "hints": [
+              {
+                "cn": "比如",
+                "pinyin": "bǐrú",
+                "vi": "chẳng hạn"
+              }
+            ],
+            "explanation": "Mở lời bằng từ dẫn ví dụ. Sau số một có thể lược danh từ đã rõ."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-07r",
+            "line": {
+              "cn": "还有别的国家的孩子吗？",
+              "pinyin": "Háiyǒu biéde guójiā de háizi ma?",
+              "vi": "Còn bé nào từ nước khác không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-07l",
+            "prompt": "Bổ sung thông tin về hai bé sinh đôi. Còn có một cặp song sinh đến từ Ý.",
+            "answer": {
+              "cn": "还有一对来自意大利的双胞胎。",
+              "pinyin": "Háiyǒu yíduì láizì Yìdàlì de shuāngbāotāi.",
+              "vi": "Còn có một cặp song sinh đến từ Ý."
+            },
+            "alternatives": [
+              {
+                "cn": "还有一对双胞胎来自意大利。",
+                "pinyin": "Háiyǒu yíduì shuāngbāotāi láizì Yìdàlì.",
+                "vi": "Còn có một cặp song sinh đến từ Ý."
+              }
+            ],
+            "related": [
+              "boya-04-w026"
+            ],
+            "hints": [
+              {
+                "cn": "一对",
+                "pinyin": "yíduì",
+                "vi": "một cặp"
+              }
+            ],
+            "explanation": "Dùng lượng từ chỉ cặp. Cụm xuất xứ có thể bổ nghĩa cho danh từ theo sau."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-08r",
+            "line": {
+              "cn": "这么多孩子，在哪儿玩合适？",
+              "pinyin": "Zhème duō háizi, zài nǎr wán héshì?",
+              "vi": "Đông trẻ thế thì chơi ở đâu hợp nhỉ?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-08l",
+            "prompt": "Giới thiệu nơi đã tìm được và hai ưu điểm. Mình tìm được một nơi vừa rộng rãi vừa yên tĩnh.",
+            "answer": {
+              "cn": "我找到了一个既宽敞又安静的地方。",
+              "pinyin": "Wǒ zhǎodào le yíge jì kuānchang yòu ānjìng de dìfang.",
+              "vi": "Mình tìm được một nơi vừa rộng rãi vừa yên tĩnh."
+            },
+            "alternatives": [
+              {
+                "cn": "我找到的地方既宽敞又安静。",
+                "pinyin": "Wǒ zhǎodào de dìfang jì kuānchang yòu ānjìng.",
+                "vi": "Mình tìm được một nơi vừa rộng rãi vừa yên tĩnh."
+              }
+            ],
+            "related": [
+              "boya-04-w008",
+              "boya-04-w023"
+            ],
+            "hints": [
+              {
+                "cn": "既…又…",
+                "pinyin": "jì … yòu …",
+                "vi": "vừa… vừa…"
+              }
+            ],
+            "explanation": "Hai tính từ cùng miêu tả một nơi, đặt từ nối trước từng tính từ."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-09r",
+            "line": {
+              "cn": "是楼下的活动室吗？",
+              "pinyin": "Shì lóuxià de huódòngshì ma?",
+              "vi": "Là phòng sinh hoạt dưới tầng à?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-09l",
+            "prompt": "Xác nhận và nói về tình hình thường lệ. Đúng rồi, sáng thứ Bảy ở đó thường không có ai.",
+            "answer": {
+              "cn": "对，那儿周六上午通常没人。",
+              "pinyin": "Duì, nàr zhōuliù shàngwǔ tōngcháng méi rén.",
+              "vi": "Đúng rồi, sáng thứ Bảy ở đó thường không có ai."
+            },
+            "alternatives": [
+              {
+                "cn": "对，周六上午那儿通常没有人。",
+                "pinyin": "Duì, zhōuliù shàngwǔ nàr tōngcháng méiyǒu rén.",
+                "vi": "Đúng rồi, sáng thứ Bảy ở đó thường không có ai."
+              }
+            ],
+            "related": [
+              "boya-04-w012"
+            ],
+            "hints": [
+              {
+                "cn": "通常",
+                "pinyin": "tōngcháng",
+                "vi": "thông thường"
+              }
+            ],
+            "explanation": "Trạng ngữ chỉ thông lệ đặt trước vị ngữ phủ định."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-10r",
+            "line": {
+              "cn": "那我去订房间。先玩什么？",
+              "pinyin": "Nà wǒ qù dìng fángjiān. Xiān wán shénme?",
+              "vi": "Vậy mình đi đặt phòng. Chơi gì trước?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-10l",
+            "prompt": "Đề nghị thống nhất trình tự trước. Mình chốt thứ tự trò chơi trước nhé.",
+            "answer": {
+              "cn": "咱们先确定一下游戏的顺序吧。",
+              "pinyin": "Zánmen xiān quèdìng yíxià yóuxì de shùnxù ba.",
+              "vi": "Mình chốt thứ tự trò chơi trước nhé."
+            },
+            "alternatives": [
+              {
+                "cn": "我们先把游戏的顺序确定下来吧。",
+                "pinyin": "Wǒmen xiān bǎ yóuxì de shùnxù quèdìng xiàlái ba.",
+                "vi": "Mình chốt thứ tự trò chơi trước nhé."
+              }
+            ],
+            "related": [
+              "boya-04-w015",
+              "boya-04-w022"
+            ],
+            "hints": [
+              {
+                "cn": "顺序",
+                "pinyin": "shùnxù",
+                "vi": "thứ tự"
+              }
+            ],
+            "explanation": "Từ chỉ thứ tự là tân ngữ của động từ chốt. Cách nói ngắn nhẹ làm dịu lời đề nghị."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-11r",
+            "line": {
+              "cn": "第一轮让孩子们做什么？",
+              "pinyin": "Dìyī lún ràng háizimen zuò shénme?",
+              "vi": "Vòng đầu cho các bé làm gì?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-11l",
+            "prompt": "Mô tả hoạt động gọi tên qua tranh. Trước tiên cho các bé nhìn tranh rồi nói danh từ.",
+            "answer": {
+              "cn": "先让他们看图说名词。",
+              "pinyin": "Xiān ràng tāmen kàn tú shuō míngcí.",
+              "vi": "Trước tiên cho các bé nhìn tranh rồi nói danh từ."
+            },
+            "alternatives": [
+              {
+                "cn": "先让孩子们看着图说名词。",
+                "pinyin": "Xiān ràng háizimen kànzhe tú shuō míngcí.",
+                "vi": "Trước tiên cho các bé nhìn tranh rồi nói danh từ."
+              }
+            ],
+            "related": [
+              "boya-04-w020"
+            ],
+            "hints": [
+              {
+                "cn": "名词",
+                "pinyin": "míngcí",
+                "vi": "danh từ"
+              }
+            ],
+            "explanation": "Sau động từ sai khiến là người thực hiện rồi đến hai hành động nối tiếp."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-12r",
+            "line": {
+              "cn": "画哪些东西好？",
+              "pinyin": "Huà nǎxiē dōngxi hǎo?",
+              "vi": "Nên vẽ những thứ gì nhỉ?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-12l",
+            "prompt": "Đề xuất các hình quen thuộc kèm ví dụ. Vẽ các loại trái cây như táo, chuối nhé.",
+            "answer": {
+              "cn": "画苹果、香蕉之类的水果吧。",
+              "pinyin": "Huà píngguǒ, xiāngjiāo zhīlèi de shuǐguǒ ba.",
+              "vi": "Vẽ các loại trái cây như táo, chuối nhé."
+            },
+            "alternatives": [
+              {
+                "cn": "画些水果吧，比如苹果和香蕉。",
+                "pinyin": "Huà xiē shuǐguǒ ba, bǐrú píngguǒ hé xiāngjiāo.",
+                "vi": "Vẽ các loại trái cây như táo, chuối nhé."
+              }
+            ],
+            "related": [
+              "boya-04-w013"
+            ],
+            "hints": [
+              {
+                "cn": "之类",
+                "pinyin": "zhīlèi",
+                "vi": "cùng loại"
+              }
+            ],
+            "explanation": "Đặt cụm chỉ những thứ tương tự sau ví dụ, rồi nối với nhóm khái quát."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-13r",
+            "line": {
+              "cn": "第二轮呢？",
+              "pinyin": "Dì'èr lún ne?",
+              "vi": "Còn vòng hai?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-13l",
+            "prompt": "Phân vai người diễn và người đoán. Mình làm động tác để các bé đoán động từ.",
+            "answer": {
+              "cn": "我做动作，让他们猜动词。",
+              "pinyin": "Wǒ zuò dòngzuò, ràng tāmen cāi dòngcí.",
+              "vi": "Mình làm động tác để các bé đoán động từ."
+            },
+            "alternatives": [
+              {
+                "cn": "我来做动作，请孩子们猜动词。",
+                "pinyin": "Wǒ lái zuò dòngzuò, qǐng háizimen cāi dòngcí.",
+                "vi": "Mình làm động tác để các bé đoán động từ."
+              }
+            ],
+            "related": [
+              "boya-04-w019"
+            ],
+            "hints": [
+              {
+                "cn": "动词",
+                "pinyin": "dòngcí",
+                "vi": "động từ"
+              }
+            ],
+            "explanation": "Phân biệt hành động được diễn với từ dùng để gọi hành động đó."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-14r",
+            "line": {
+              "cn": "要是有人不敢开口呢？",
+              "pinyin": "Yàoshì yǒurén bùgǎn kāikǒu ne?",
+              "vi": "Nếu có bé không dám nói thì sao?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-14l",
+            "prompt": "Gợi ý một cách tham gia không cần nói. Mình có thể đổi sang cách chơi khác, cho bé chỉ tranh.",
+            "answer": {
+              "cn": "我们可以换另一种玩法，让他指图片。",
+              "pinyin": "Wǒmen kěyǐ huàn lìng yìzhǒng wánfǎ, ràng tā zhǐ túpiàn.",
+              "vi": "Mình có thể đổi sang cách chơi khác, cho bé chỉ tranh."
+            },
+            "alternatives": [
+              {
+                "cn": "可以换个玩法，让他用手指图片。",
+                "pinyin": "Kěyǐ huàn ge wánfǎ, ràng tā yòng shǒu zhǐ túpiàn.",
+                "vi": "Mình có thể đổi sang cách chơi khác, cho bé chỉ tranh."
+              }
+            ],
+            "related": [
+              "boya-04-w021"
+            ],
+            "hints": [
+              {
+                "cn": "另一种",
+                "pinyin": "lìng yìzhǒng",
+                "vi": "một kiểu khác"
+              }
+            ],
+            "explanation": "Đặt từ chỉ sự thay thế trước cụm số lượng chỉ loại."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-15r",
+            "line": {
+              "cn": "怎么区分这两套图片？",
+              "pinyin": "Zěnme qūfēn zhè liǎngtào túpiàn?",
+              "vi": "Làm sao phân biệt hai bộ tranh này?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-15l",
+            "prompt": "Quy định màu cho từng loại thẻ. Thẻ danh từ dùng màu tím, thẻ động từ dùng màu nâu.",
+            "answer": {
+              "cn": "名词卡用紫色，动词卡用棕色。",
+              "pinyin": "Míngcí kǎ yòng zǐsè, dòngcí kǎ yòng zōngsè.",
+              "vi": "Thẻ danh từ dùng màu tím, thẻ động từ dùng màu nâu."
+            },
+            "alternatives": [
+              {
+                "cn": "紫色用来标名词，棕色用来标动词。",
+                "pinyin": "Zǐsè yònglái biāo míngcí, zōngsè yònglái biāo dòngcí.",
+                "vi": "Thẻ danh từ dùng màu tím, thẻ động từ dùng màu nâu."
+              }
+            ],
+            "related": [
+              "boya-04-w017",
+              "boya-04-w018",
+              "boya-04-w019",
+              "boya-04-w020"
+            ],
+            "hints": [
+              {
+                "cn": "紫色",
+                "pinyin": "zǐsè",
+                "vi": "màu tím"
+              }
+            ],
+            "explanation": "Đưa từng loại thẻ lên đầu vế rồi nêu màu tương ứng."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-16r",
+            "line": {
+              "cn": "这两种颜色孩子们能分清吗？",
+              "pinyin": "Zhè liǎngzhǒng yánsè háizimen néng fēnqīng ma?",
+              "vi": "Các bé phân biệt được hai màu này không?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-16l",
+            "prompt": "Kể về lần thử hôm qua và cảm xúc của bạn. Hôm qua mình thử rồi, kết quả khiến mình rất ngạc nhiên.",
+            "answer": {
+              "cn": "昨天试了一下，结果让我很吃惊。",
+              "pinyin": "Zuótiān shì le yíxià, jiéguǒ ràng wǒ hěn chījīng.",
+              "vi": "Hôm qua mình thử rồi, kết quả khiến mình rất ngạc nhiên."
+            },
+            "alternatives": [
+              {
+                "cn": "我昨天试过了，结果真让我吃惊。",
+                "pinyin": "Wǒ zuótiān shì guo le, jiéguǒ zhēn ràng wǒ chījīng.",
+                "vi": "Hôm qua mình thử rồi, kết quả khiến mình rất ngạc nhiên."
+              }
+            ],
+            "related": [
+              "boya-04-w005"
+            ],
+            "hints": [
+              {
+                "cn": "吃惊",
+                "pinyin": "chījīng",
+                "vi": "ngạc nhiên"
+              }
+            ],
+            "explanation": "Dùng kết quả làm chủ ngữ gây ra cảm xúc, người cảm nhận đứng ngay sau động từ gây khiến."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-17r",
+            "line": {
+              "cn": "怎么了？他们分不清吗？",
+              "pinyin": "Zěnme le? Tāmen fēnbuqīng ma?",
+              "vi": "Sao thế? Các bé không phân biệt được à?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-17l",
+            "prompt": "Đính chính và nêu kết quả của bé nhỏ nhất. Ngược lại đấy, ngay cả bé nhỏ nhất cũng chọn đúng.",
+            "answer": {
+              "cn": "正好相反，连最小的孩子都选对了。",
+              "pinyin": "Zhènghǎo xiāngfǎn, lián zuìxiǎo de háizi dōu xuǎn duì le.",
+              "vi": "Ngược lại đấy, ngay cả bé nhỏ nhất cũng chọn đúng."
+            },
+            "alternatives": [
+              {
+                "cn": "恰恰相反，最小的孩子也选对了。",
+                "pinyin": "Qiàqiàxiāngfǎn, zuìxiǎo de háizi yě xuǎn duì le.",
+                "vi": "Ngược lại đấy, ngay cả bé nhỏ nhất cũng chọn đúng."
+              }
+            ],
+            "related": [],
+            "hints": [
+              {
+                "cn": "连…都…",
+                "pinyin": "lián … dōu …",
+                "vi": "ngay cả… cũng…"
+              }
+            ],
+            "explanation": "Cặp từ nhấn mạnh trường hợp ít được kỳ vọng nhất làm rõ lý do bất ngờ."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-18r",
+            "line": {
+              "cn": "太好了！最后怎么收尾？",
+              "pinyin": "Tàihǎole! Zuìhòu zěnme shōuwěi?",
+              "vi": "Tuyệt quá! Cuối buổi kết thúc thế nào?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-18l",
+            "prompt": "Đề nghị hoạt động cuối buổi cho từng bé. Mời mỗi bé dạy mọi người một từ bằng tiếng mẹ đẻ nhé.",
+            "answer": {
+              "cn": "请每个孩子用母语教大家一个词吧。",
+              "pinyin": "Qǐng měige háizi yòng mǔyǔ jiāo dàjiā yíge cí ba.",
+              "vi": "Mời mỗi bé dạy mọi người một từ bằng tiếng mẹ đẻ nhé."
+            },
+            "alternatives": [
+              {
+                "cn": "让每个孩子用自己的母语教大家一个词吧。",
+                "pinyin": "Ràng měige háizi yòng zìjǐ de mǔyǔ jiāo dàjiā yíge cí ba.",
+                "vi": "Mời mỗi bé dạy mọi người một từ bằng tiếng mẹ đẻ nhé."
+              }
+            ],
+            "related": [
+              "boya-04-w006"
+            ],
+            "hints": [
+              {
+                "cn": "用母语",
+                "pinyin": "yòng mǔyǔ",
+                "vi": "bằng tiếng mẹ đẻ"
+              }
+            ],
+            "explanation": "Đặt ngôn ngữ sử dụng trước động từ dạy, sau đó là người học rồi đến nội dung."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-19r",
+            "line": {
+              "cn": "好主意！我还要准备什么？",
+              "pinyin": "Hǎo zhǔyi! Wǒ háiyào zhǔnbèi shénme?",
+              "vi": "Ý hay đấy! Mình còn phải chuẩn bị gì?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-19l",
+            "prompt": "Chia việc in thẻ và liên hệ khách mời. Bạn phụ trách in thẻ, mình sẽ liên hệ chuyên gia.",
+            "answer": {
+              "cn": "你负责打印卡片，我来联系专家。",
+              "pinyin": "Nǐ fùzé dǎyìn kǎpiàn, wǒ lái liánxì zhuānjiā.",
+              "vi": "Bạn phụ trách in thẻ, mình sẽ liên hệ chuyên gia."
+            },
+            "alternatives": [
+              {
+                "cn": "你来打印卡片，我负责联系专家。",
+                "pinyin": "Nǐ lái dǎyìn kǎpiàn, wǒ fùzé liánxì zhuānjiā.",
+                "vi": "Bạn phụ trách in thẻ, mình sẽ liên hệ chuyên gia."
+              }
+            ],
+            "related": [
+              "boya-04-w014"
+            ],
+            "hints": [
+              {
+                "cn": "负责",
+                "pinyin": "fùzé",
+                "vi": "phụ trách"
+              }
+            ],
+            "explanation": "Hai chủ ngữ khác nhau mở đầu hai vế để phân công rõ ràng."
+          }
+        },
+        {
+          "ryan": {
+            "id": "boya-04-chat01-20r",
+            "line": {
+              "cn": "那周六几点见？",
+              "pinyin": "Nà zhōuliù jǐdiǎn jiàn?",
+              "vi": "Vậy thứ Bảy mấy giờ gặp nhau?"
+            },
+            "related": []
+          },
+          "lucia": {
+            "id": "boya-04-chat01-20l",
+            "prompt": "Chốt hẹn và nhắc bạn đến đúng giờ. Sáng thứ Bảy tám giờ gặp ở cửa phòng sinh hoạt nhé, đừng đến muộn đấy!",
+            "answer": {
+              "cn": "周六早上八点在活动室门口见，别迟到哦！",
+              "pinyin": "Zhōuliù zǎoshàng bādiǎn zài huódòngshì ménkǒu jiàn, bié chídào o!",
+              "vi": "Sáng thứ Bảy tám giờ gặp ở cửa phòng sinh hoạt nhé, đừng đến muộn đấy!"
+            },
+            "alternatives": [
+              {
+                "cn": "周六早上八点活动室门口见，别迟到啊！",
+                "pinyin": "Zhōuliù zǎoshàng bādiǎn huódòngshì ménkǒu jiàn, bié chídào a!",
+                "vi": "Sáng thứ Bảy tám giờ gặp ở cửa phòng sinh hoạt nhé, đừng đến muộn đấy!"
+              }
+            ],
+            "related": [],
+            "hints": [
+              {
+                "cn": "门口",
+                "pinyin": "ménkǒu",
+                "vi": "cửa ra vào"
+              }
+            ],
+            "explanation": "Nêu thời gian trước địa điểm rồi mới đến động từ gặp. Cuối câu dùng lời nhắc thân mật."
+          }
+        }
+      ]
+    }
+  ]
+}
