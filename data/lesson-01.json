@@ -209,7 +209,9 @@
       ],
       "mistakes": [],
       "emoji": "🥗",
-      "imagePrompt": "Một cô gái chọn đậu phụ và rau xanh cho khay cơm, bỏ qua quầy thịt nướng."
+      "imagePrompt": "Một cô gái chọn đậu phụ và rau xanh cho khay cơm, bỏ qua quầy thịt nướng.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w002.webp",
+      "imageAlt": "Một cô gái chọn đậu phụ và rau xanh cho khay cơm, bỏ qua quầy thịt nướng."
     },
     {
       "id": "boya-01-w003",
@@ -317,7 +319,9 @@
       ],
       "mistakes": [],
       "emoji": "➕",
-      "imagePrompt": "Một sinh viên vừa giành cúp chạy vừa được trao huy chương âm nhạc, hai thành tích nổi bật cùng lúc."
+      "imagePrompt": "Một sinh viên vừa giành cúp chạy vừa được trao huy chương âm nhạc, hai thành tích nổi bật cùng lúc.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w003.webp",
+      "imageAlt": "Nam sinh trên sân chạy nâng cúp thể thao và cầm đàn vĩ cầm, trên cổ đeo cả huy chương chạy và âm nhạc."
     },
     {
       "id": "boya-01-w004",
@@ -408,7 +412,9 @@
       ],
       "mistakes": [],
       "emoji": "🥬",
-      "imagePrompt": "Đĩa cải thìa xào nấm hương và cà rốt trên bàn ăn, hoàn toàn không có thịt."
+      "imagePrompt": "Đĩa cải thìa xào nấm hương và cà rốt trên bàn ăn, hoàn toàn không có thịt.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w004.webp",
+      "imageAlt": "Đĩa cải thìa xào nấm hương và cà rốt trên bàn ăn, hoàn toàn không có thịt."
     },
     {
       "id": "boya-01-w005",
@@ -499,7 +505,9 @@
       ],
       "mistakes": [],
       "emoji": "🍳",
-      "imagePrompt": "Ba bước chế biến cùng một quả cà tím, từ thái lát đến áp chảo rồi bày ra đĩa."
+      "imagePrompt": "Ba bước chế biến cùng một quả cà tím, từ thái lát đến áp chảo rồi bày ra đĩa.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w005.webp",
+      "imageAlt": "Ba bước chế biến cùng một quả cà tím, từ thái lát đến áp chảo rồi bày ra đĩa."
     },
     {
       "id": "boya-01-w006",
@@ -590,7 +598,9 @@
       ],
       "mistakes": [],
       "emoji": "🍆",
-      "imagePrompt": "Giỏ cà tím dài màu tím bóng còn cuống xanh trên sạp chợ."
+      "imagePrompt": "Giỏ cà tím dài màu tím bóng còn cuống xanh trên sạp chợ.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w006.webp",
+      "imageAlt": "Giỏ cà tím dài màu tím bóng còn cuống xanh trên sạp chợ."
     },
     {
       "id": "boya-01-w007",
@@ -685,7 +695,9 @@
       ],
       "mistakes": [],
       "emoji": "🔁",
-      "imagePrompt": "Ba khung liên tiếp cùng một người chạy bộ dưới ba buổi bình minh nối nhau."
+      "imagePrompt": "Ba khung liên tiếp cùng một người chạy bộ dưới ba buổi bình minh nối nhau.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w007.webp",
+      "imageAlt": "Ba khung liên tiếp cùng một người chạy bộ dưới ba buổi bình minh nối nhau."
     },
     {
       "id": "boya-01-w008",
@@ -781,7 +793,9 @@
       ],
       "mistakes": [],
       "emoji": "🕒",
-      "imagePrompt": "Nhân viên đặt bút xuống giữa buổi làm, tranh thủ uống trà bên cửa sổ lúc rảnh."
+      "imagePrompt": "Nhân viên đặt bút xuống giữa buổi làm, tranh thủ uống trà bên cửa sổ lúc rảnh.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w008.webp",
+      "imageAlt": "Nhân viên đặt bút xuống giữa buổi làm, tranh thủ uống trà bên cửa sổ lúc rảnh."
     },
     {
       "id": "boya-01-w009",
@@ -872,7 +886,9 @@
       ],
       "mistakes": [],
       "emoji": "💪",
-      "imagePrompt": "Người vừa bình phục vui vẻ tự đi lại trong vườn, đôi nạng đã đặt sang bên."
+      "imagePrompt": "Người vừa bình phục vui vẻ tự đi lại trong vườn, đôi nạng đã đặt sang bên.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w009.webp",
+      "imageAlt": "Người vừa bình phục vui vẻ tự đi lại trong vườn, đôi nạng đã đặt sang bên."
     },
     {
       "id": "boya-01-w010",
@@ -977,7 +993,9 @@
       ],
       "mistakes": [],
       "emoji": "🩺",
-      "imagePrompt": "Y tá đo huyết áp bằng vòng bít quấn cánh tay và đồng hồ kim không có chữ số."
+      "imagePrompt": "Y tá đo huyết áp bằng vòng bít quấn cánh tay và đồng hồ kim không có chữ số.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w010.webp",
+      "imageAlt": "Y tá đo huyết áp bằng vòng bít quấn cánh tay và đồng hồ kim không có chữ số."
     },
     {
       "id": "boya-01-w011",
@@ -1096,7 +1114,9 @@
         }
       ],
       "emoji": "💍",
-      "imagePrompt": "Đôi uyên ương trao nhẫn trong lễ cưới bên cổng hoa."
+      "imagePrompt": "Đôi uyên ương trao nhẫn trong lễ cưới bên cổng hoa.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w011.webp",
+      "imageAlt": "Đôi uyên ương trao nhẫn trong lễ cưới bên cổng hoa."
     },
     {
       "id": "boya-01-w012",
@@ -1182,7 +1202,9 @@
       ],
       "mistakes": [],
       "emoji": "👔",
-      "imagePrompt": "Chủ quán đeo tạp dề giao chìa khóa và phân công nhân viên trước giờ mở cửa."
+      "imagePrompt": "Chủ quán đeo tạp dề giao chìa khóa và phân công nhân viên trước giờ mở cửa.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w012.webp",
+      "imageAlt": "Chủ quán đeo tạp dề giao chìa khóa và phân công nhân viên trước giờ mở cửa."
     },
     {
       "id": "boya-01-w013",
@@ -1282,7 +1304,9 @@
       ],
       "mistakes": [],
       "emoji": "🗯️",
-      "imagePrompt": "Hai bạn cùng phòng cau mày tranh cãi, chỉ tay về phía chồng bát đĩa chưa rửa."
+      "imagePrompt": "Hai bạn cùng phòng cau mày tranh cãi, chỉ tay về phía chồng bát đĩa chưa rửa.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w013.webp",
+      "imageAlt": "Hai bạn cùng phòng cau mày tranh cãi, chỉ tay về phía chồng bát đĩa chưa rửa."
     },
     {
       "id": "boya-01-w014",
@@ -1396,7 +1420,9 @@
         }
       ],
       "emoji": "😠",
-      "imagePrompt": "Cận cảnh một người khoanh tay, má đỏ và nhíu mày vì tức giận khi thấy cốc yêu thích bị vỡ."
+      "imagePrompt": "Cận cảnh một người khoanh tay, má đỏ và nhíu mày vì tức giận khi thấy cốc yêu thích bị vỡ.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w014.webp",
+      "imageAlt": "Cận cảnh một người khoanh tay, má đỏ và nhíu mày vì tức giận khi thấy cốc yêu thích bị vỡ."
     },
     {
       "id": "boya-01-w015",
@@ -1482,7 +1508,9 @@
       ],
       "mistakes": [],
       "emoji": "🏢",
-      "imagePrompt": "Một nhóm nhân viên họp trong phòng kính tại trụ sở công ty có nhiều bàn làm việc."
+      "imagePrompt": "Một nhóm nhân viên họp trong phòng kính tại trụ sở công ty có nhiều bàn làm việc.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w015.webp",
+      "imageAlt": "Một nhóm nhân viên họp trong phòng kính tại trụ sở công ty có nhiều bàn làm việc."
     },
     {
       "id": "boya-01-w016",
@@ -1573,7 +1601,9 @@
       ],
       "mistakes": [],
       "emoji": "📄",
-      "imagePrompt": "Nhân viên căng tin chia thức ăn thành ba suất giống nhau trên ba khay riêng."
+      "imagePrompt": "Nhân viên căng tin chia thức ăn thành ba suất giống nhau trên ba khay riêng.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w016.webp",
+      "imageAlt": "Nhân viên căng tin chia thức ăn thành ba suất giống nhau trên ba khay riêng."
     },
     {
       "id": "boya-01-w017",
@@ -1681,7 +1711,9 @@
       ],
       "mistakes": [],
       "emoji": "😟",
-      "imagePrompt": "Người mẹ lo lắng nhìn đồng hồ và nhìn ra ngoài cửa sổ khi trời tối mưa to."
+      "imagePrompt": "Người mẹ lo lắng nhìn đồng hồ và nhìn ra ngoài cửa sổ khi trời tối mưa to.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w017.webp",
+      "imageAlt": "Người mẹ đeo đồng hồ nhìn ra đêm mưa với vẻ lo lắng."
     },
     {
       "id": "boya-01-w018",
@@ -1776,7 +1808,9 @@
       ],
       "mistakes": [],
       "emoji": "💻",
-      "imagePrompt": "Máy tính để bàn với màn hình nền phong cảnh, bàn phím và chuột trên bàn học."
+      "imagePrompt": "Máy tính để bàn với màn hình nền phong cảnh, bàn phím và chuột trên bàn học.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w018.webp",
+      "imageAlt": "Máy tính để bàn với màn hình nền phong cảnh, bàn phím và chuột trên bàn học."
     },
     {
       "id": "boya-01-w019",
@@ -1867,7 +1901,9 @@
       ],
       "mistakes": [],
       "emoji": "📩",
-      "imagePrompt": "Cô gái vừa nhận thư trên điện thoại và gõ lời hồi đáp, hai bong bóng trống hướng ngược nhau."
+      "imagePrompt": "Cô gái vừa nhận thư trên điện thoại và gõ lời hồi đáp, hai bong bóng trống hướng ngược nhau.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w019.webp",
+      "imageAlt": "Cô gái vừa nhận thư trên điện thoại và gõ lời hồi đáp, hai bong bóng trống hướng ngược nhau."
     },
     {
       "id": "boya-01-w020",
@@ -1977,7 +2013,9 @@
       ],
       "mistakes": [],
       "emoji": "📤",
-      "imagePrompt": "Một người nhấn nút gửi hình máy bay giấy, ảnh gia đình chuyển từ điện thoại này sang điện thoại kia."
+      "imagePrompt": "Một người nhấn nút gửi hình máy bay giấy, ảnh gia đình chuyển từ điện thoại này sang điện thoại kia.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w020.webp",
+      "imageAlt": "Một người nhấn nút gửi hình máy bay giấy, ảnh gia đình chuyển từ điện thoại này sang điện thoại kia."
     },
     {
       "id": "boya-01-w021",
@@ -2063,7 +2101,9 @@
       ],
       "mistakes": [],
       "emoji": "✅",
-      "imagePrompt": "Người bạn tự tin chỉ vào bầu trời phủ mây đen và đưa ô cho bạn sắp ra ngoài."
+      "imagePrompt": "Người bạn tự tin chỉ vào bầu trời phủ mây đen và đưa ô cho bạn sắp ra ngoài.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w021.webp",
+      "imageAlt": "Người bạn tự tin chỉ vào bầu trời phủ mây đen và đưa ô cho bạn sắp ra ngoài."
     },
     {
       "id": "boya-01-w022",
@@ -2159,7 +2199,9 @@
       ],
       "mistakes": [],
       "emoji": "🤔",
-      "imagePrompt": "Một người giấu món quà sau lưng, người kia nghiêng đầu suy đoán với vẻ tò mò."
+      "imagePrompt": "Một người giấu món quà sau lưng, người kia nghiêng đầu suy đoán với vẻ tò mò.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w022.webp",
+      "imageAlt": "Một người giấu món quà sau lưng, người kia nghiêng đầu suy đoán với vẻ tò mò."
     },
     {
       "id": "boya-01-w023",
@@ -2245,7 +2287,9 @@
       ],
       "mistakes": [],
       "emoji": "🧠",
-      "imagePrompt": "Cô gái sắp ra khỏi cửa chợt nhớ và quay lại lấy chìa khóa treo bên cửa."
+      "imagePrompt": "Cô gái sắp ra khỏi cửa chợt nhớ và quay lại lấy chìa khóa treo bên cửa.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w023.webp",
+      "imageAlt": "Cô gái sắp ra khỏi cửa chợt nhớ và quay lại lấy chìa khóa treo bên cửa."
     },
     {
       "id": "boya-01-w024",
@@ -2354,7 +2398,9 @@
         }
       ],
       "emoji": "🎓",
-      "imagePrompt": "Nhóm sinh viên mặc lễ phục tốt nghiệp tung mũ, cầm ống bằng trên sân trường."
+      "imagePrompt": "Nhóm sinh viên mặc lễ phục tốt nghiệp tung mũ, cầm ống bằng trên sân trường.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w024.webp",
+      "imageAlt": "Nhóm sinh viên mặc lễ phục tốt nghiệp tung mũ, cầm ống bằng trên sân trường."
     },
     {
       "id": "boya-01-w025",
@@ -2450,7 +2496,9 @@
       ],
       "mistakes": [],
       "emoji": "📐",
-      "imagePrompt": "Nhà thiết kế phác thảo chiếc váy bằng bút chì bên mẫu vải và ma nơ canh."
+      "imagePrompt": "Nhà thiết kế phác thảo chiếc váy bằng bút chì bên mẫu vải và ma nơ canh.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w025.webp",
+      "imageAlt": "Nhà thiết kế phác thảo chiếc váy bằng bút chì bên mẫu vải và ma nơ canh."
     },
     {
       "id": "boya-01-w026",
@@ -2536,7 +2584,9 @@
       ],
       "mistakes": [],
       "emoji": "🧍",
-      "imagePrompt": "Một thanh niên có vóc dáng gầy tự nhiên thử chiếc áo rộng trước gương."
+      "imagePrompt": "Một thanh niên có vóc dáng gầy tự nhiên thử chiếc áo rộng trước gương.",
+      "image": "assets/vocabulary/lesson-01/boya-01-w026.webp",
+      "imageAlt": "Một thanh niên có vóc dáng gầy tự nhiên thử chiếc áo rộng trước gương."
     }
   ],
   "exercises": [

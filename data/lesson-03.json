@@ -119,7 +119,9 @@
         "vi": "Nếu ngày mai mưa, chúng tôi sẽ ở nhà."
       },
       "naturalUsage": "Dùng khi nêu kế hoạch hoặc kết quả phụ thuộc vào một điều kiện; thường có từ nối chỉ kết quả ở vế sau.",
-      "imagePrompt": "Một người cân nhắc kế hoạch cuối tuần, hai viễn cảnh trời mưa thì ở nhà và trời nắng thì đi dã ngoại."
+      "imagePrompt": "Một người cân nhắc kế hoạch cuối tuần, hai viễn cảnh trời mưa thì ở nhà và trời nắng thì đi dã ngoại.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w001.webp",
+      "imageAlt": "Một người cân nhắc kế hoạch cuối tuần, hai viễn cảnh trời mưa thì ở nhà và trời nắng thì đi dã ngoại."
     },
     {
       "id": "boya-03-w002",
@@ -226,7 +228,9 @@
         "vi": "Hãy cho tôi biết số điện thoại của bạn."
       },
       "naturalUsage": "Đặt người nhận thông tin ngay sau động từ, tiếp đến là điều cần báo.",
-      "imagePrompt": "Sinh viên chỉ vị trí phòng học trên sơ đồ đơn giản và nói cho bạn mới biết đường."
+      "imagePrompt": "Sinh viên chỉ vị trí phòng học trên sơ đồ đơn giản và nói cho bạn mới biết đường.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w002.webp",
+      "imageAlt": "Sinh viên chỉ vị trí phòng học trên sơ đồ đơn giản và nói cho bạn mới biết đường."
     },
     {
       "id": "boya-03-w003",
@@ -335,7 +339,9 @@
         "vi": "Buổi tối tôi thường trò chuyện với bạn cùng phòng."
       },
       "naturalUsage": "Diễn tả trò chuyện thân mật với ai; dùng giới từ để chỉ người cùng trò chuyện.",
-      "imagePrompt": "Hai người bạn ngồi thư giãn bên tách trà, vui vẻ trò chuyện trong quán nhỏ."
+      "imagePrompt": "Hai người bạn ngồi thư giãn bên tách trà, vui vẻ trò chuyện trong quán nhỏ.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w003.webp",
+      "imageAlt": "Hai người bạn ngồi thư giãn bên tách trà, vui vẻ trò chuyện trong quán nhỏ."
     },
     {
       "id": "boya-03-w004",
@@ -419,7 +425,9 @@
         "vi": "Buổi thảo luận trên lớp hôm nay rất thú vị."
       },
       "naturalUsage": "Chỉ hoạt động học tập diễn ra trong giờ học chính thức.",
-      "imagePrompt": "Giảng viên và học sinh cùng thảo luận trong giờ học, một bạn giơ tay phát biểu."
+      "imagePrompt": "Giảng viên và học sinh cùng thảo luận trong giờ học, một bạn giơ tay phát biểu.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w004.webp",
+      "imageAlt": "Giảng viên và học sinh cùng thảo luận trong giờ học, một bạn giơ tay phát biểu."
     },
     {
       "id": "boya-03-w005",
@@ -503,7 +511,9 @@
         "vi": "Hãy làm động tác theo giáo viên."
       },
       "naturalUsage": "Dùng trong học thể dục, biểu diễn và luyện tập động tác.",
-      "imagePrompt": "Huấn luyện viên làm mẫu động tác giơ tay và nghiêng người cho học viên bắt chước."
+      "imagePrompt": "Huấn luyện viên làm mẫu động tác giơ tay và nghiêng người cho học viên bắt chước.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w005.webp",
+      "imageAlt": "Huấn luyện viên làm mẫu động tác giơ tay và nghiêng người cho học viên bắt chước."
     },
     {
       "id": "boya-03-w006",
@@ -610,7 +620,9 @@
         "vi": "Xin lỗi, hãy nhắc lại một lần."
       },
       "naturalUsage": "Dùng để đề nghị nhắc lại lời nói hoặc thao tác cho dễ nghe, dễ nhớ.",
-      "imagePrompt": "Giáo viên làm lại cùng một động tác vỗ tay để học sinh quan sát lần nữa, hai khung nối tiếp."
+      "imagePrompt": "Giáo viên làm lại cùng một động tác vỗ tay để học sinh quan sát lần nữa, hai khung nối tiếp.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w006.webp",
+      "imageAlt": "Giáo viên làm lại cùng một động tác vỗ tay để học sinh quan sát lần nữa, hai khung nối tiếp."
     },
     {
       "id": "boya-03-w007",
@@ -717,7 +729,9 @@
         "vi": "Đừng vội, chúng ta vẫn còn thời gian."
       },
       "naturalUsage": "Dùng để trấn an ai khi họ lo lắng hoặc đang nóng vội.",
-      "imagePrompt": "Người đi tàu hớt hải kéo vali, vừa chạy vừa nhìn đồng hồ khi cửa tàu sắp đóng."
+      "imagePrompt": "Người đi tàu hớt hải kéo vali, vừa chạy vừa nhìn đồng hồ khi cửa tàu sắp đóng.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w007.webp",
+      "imageAlt": "Người đi tàu hớt hải kéo vali, vừa chạy vừa nhìn đồng hồ khi cửa tàu sắp đóng."
     },
     {
       "id": "boya-03-w008",
@@ -824,7 +838,9 @@
         "vi": "Bạn cứ đi thẳng sẽ nhìn thấy bệnh viện."
       },
       "naturalUsage": "Cách nói chỉ đường: thường đi với thành tố chỉ hướng hoặc thời gian liên tục.",
-      "imagePrompt": "Người đi bộ tiếp tục đi thẳng trên con đường dài qua ngã rẽ, hàng cây dẫn mắt về phía trước."
+      "imagePrompt": "Người đi bộ tiếp tục đi thẳng trên con đường dài qua ngã rẽ, hàng cây dẫn mắt về phía trước.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w008.webp",
+      "imageAlt": "Người đi bộ tiếp tục đi thẳng trên con đường dài qua ngã rẽ, hàng cây dẫn mắt về phía trước."
     },
     {
       "id": "boya-03-w009",
@@ -917,7 +933,9 @@
         "vi": "Mẹ xoa nhẹ đầu đứa trẻ."
       },
       "naturalUsage": "Chỉ tiếp xúc nhẹ bằng tay; có thể là cử chỉ chăm sóc hoặc kiểm tra.",
-      "imagePrompt": "Bàn tay nhẹ nhàng chạm vào lớp lông mềm của mèo đang lim dim."
+      "imagePrompt": "Bàn tay nhẹ nhàng chạm vào lớp lông mềm của mèo đang lim dim.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w009.webp",
+      "imageAlt": "Bàn tay nhẹ nhàng chạm vào lớp lông mềm của mèo đang lim dim."
     },
     {
       "id": "boya-03-w010",
@@ -1008,7 +1026,9 @@
         "vi": "Canh dạ dày heo ở quán này rất ngon."
       },
       "naturalUsage": "Trong tên thực phẩm, chỉ dạ dày heo dùng chế biến món ăn.",
-      "imagePrompt": "Đĩa dạ dày lợn đã làm sạch, thái thành những dải dày màu ngà cạnh gừng và hành."
+      "imagePrompt": "Đĩa dạ dày lợn đã làm sạch, thái thành những dải dày màu ngà cạnh gừng và hành.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w010.webp",
+      "imageAlt": "Đĩa dạ dày lợn đã làm sạch, thái thành những dải dày màu ngà cạnh gừng và hành."
     },
     {
       "id": "boya-03-w011",
@@ -1115,7 +1135,9 @@
         "vi": "Thưa thầy cô, xin giải thích giúp em từ này."
       },
       "naturalUsage": "Dùng khi lịch sự đề nghị làm rõ điều chưa hiểu.",
-      "imagePrompt": "Giáo viên dùng mô hình quả địa cầu và đèn để giải thích ngày đêm cho học sinh."
+      "imagePrompt": "Giáo viên dùng mô hình quả địa cầu và đèn để giải thích ngày đêm cho học sinh.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w011.webp",
+      "imageAlt": "Giáo viên dùng mô hình quả địa cầu và đèn để giải thích ngày đêm cho học sinh."
     },
     {
       "id": "boya-03-w012",
@@ -1224,7 +1246,9 @@
         "vi": "Hôm nay tôi bận, bạn có thể đi thay tôi không?"
       },
       "naturalUsage": "Dùng khi một người thực hiện công việc thay cho người khác.",
-      "imagePrompt": "Đồng nghiệp bị bó bột tay ngồi nghỉ, người bạn làm thay phần đóng gói hàng."
+      "imagePrompt": "Đồng nghiệp bị bó bột tay ngồi nghỉ, người bạn làm thay phần đóng gói hàng.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w012.webp",
+      "imageAlt": "Đồng nghiệp bị bó bột tay ngồi nghỉ, người bạn làm thay phần đóng gói hàng."
     },
     {
       "id": "boya-03-w013",
@@ -1308,7 +1332,9 @@
         "vi": "Mẹ đang xào thức ăn trong bếp."
       },
       "naturalUsage": "Dùng khi nấu các món xào từ rau, thịt hoặc nguyên liệu khác.",
-      "imagePrompt": "Đầu bếp đảo rau nhanh bằng xẻng trong chảo sâu đang bốc hơi trên bếp nóng."
+      "imagePrompt": "Đầu bếp đảo rau nhanh bằng xẻng trong chảo sâu đang bốc hơi trên bếp nóng.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w013.webp",
+      "imageAlt": "Đầu bếp đảo rau nhanh bằng xẻng trong chảo sâu đang bốc hơi trên bếp nóng."
     },
     {
       "id": "boya-03-w014",
@@ -1415,7 +1441,9 @@
         "vi": "Tôi luyện tiếng Trung gần như mỗi ngày."
       },
       "naturalUsage": "Nhấn tần suất rất cao nhưng vẫn có ngoại lệ.",
-      "imagePrompt": "Lọ thủy tinh gần đầy những viên bi màu, chỉ còn một khoảng trống rất nhỏ sát nắp."
+      "imagePrompt": "Lọ thủy tinh gần đầy những viên bi màu, chỉ còn một khoảng trống rất nhỏ sát nắp.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w014.webp",
+      "imageAlt": "Lọ thủy tinh gần đầy những viên bi màu, chỉ còn một khoảng trống rất nhỏ sát nắp."
     },
     {
       "id": "boya-03-w015",
@@ -1522,7 +1550,9 @@
         "vi": "Giáo viên dạy chúng tôi một phương pháp hữu ích."
       },
       "naturalUsage": "Dùng để đánh giá tài liệu, thông tin hoặc cách làm có ích.",
-      "imagePrompt": "Người đi bộ đường dài dùng chiếc la bàn nhỏ tìm được hướng đi ở ngã ba trong rừng."
+      "imagePrompt": "Người đi bộ đường dài dùng chiếc la bàn nhỏ tìm được hướng đi ở ngã ba trong rừng.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w015.webp",
+      "imageAlt": "Người đi bộ đường dài dùng chiếc la bàn nhỏ tìm được hướng đi ở ngã ba trong rừng."
     },
     {
       "id": "boya-03-w016",
@@ -1608,7 +1638,9 @@
         "vi": "Bác sĩ nói gan của anh ấy khỏe mạnh."
       },
       "naturalUsage": "Cách gọi cơ quan nội tạng trong bối cảnh sức khỏe và y học.",
-      "imagePrompt": "Đĩa gan lợn thái lát mỏng màu nâu đỏ trên bàn bếp cạnh hành tây và ớt xanh."
+      "imagePrompt": "Đĩa gan lợn thái lát mỏng màu nâu đỏ trên bàn bếp cạnh hành tây và ớt xanh.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w016.webp",
+      "imageAlt": "Đĩa gan lợn thái lát mỏng màu nâu đỏ trên bàn bếp cạnh hành tây và ớt xanh."
     },
     {
       "id": "boya-03-w017",
@@ -1694,7 +1726,9 @@
         "vi": "Ở chợ có bán lòng heo."
       },
       "naturalUsage": "Trong mua bán thực phẩm hoặc chế biến món ăn, chỉ nhóm nội tạng của con vật.",
-      "imagePrompt": "Khay nguyên liệu nhà bếp chia ngăn đựng gan, dạ dày và lòng lợn đã sơ chế sạch."
+      "imagePrompt": "Khay nguyên liệu nhà bếp chia ngăn đựng gan, dạ dày và lòng lợn đã sơ chế sạch.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w017.webp",
+      "imageAlt": "Khay nguyên liệu nhà bếp chia ngăn đựng gan, dạ dày và lòng lợn đã sơ chế sạch."
     },
     {
       "id": "boya-03-w018",
@@ -1801,7 +1835,9 @@
         "vi": "Tôi rất biết ơn vì bạn luôn giúp đỡ tôi."
       },
       "naturalUsage": "Dùng trong lời cảm ơn có chiều sâu, nhất là với sự giúp đỡ quan trọng.",
-      "imagePrompt": "Một sinh viên cúi nhẹ người, hai tay nhận lại chiếc ví bị mất với vẻ biết ơn."
+      "imagePrompt": "Một sinh viên cúi nhẹ người, hai tay nhận lại chiếc ví bị mất với vẻ biết ơn.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w018.webp",
+      "imageAlt": "Một sinh viên cúi nhẹ người, hai tay nhận lại chiếc ví bị mất với vẻ biết ơn."
     },
     {
       "id": "boya-03-w019",
@@ -1908,7 +1944,9 @@
         "vi": "Bạn có thể giúp tôi một việc không?"
       },
       "naturalUsage": "Lời nhờ vả ngắn gọn, thân mật nhưng vẫn lịch sự nếu thêm cách nói mềm.",
-      "imagePrompt": "Một người bạn đỡ đầu kia của thùng sách nặng để cùng khiêng lên cầu thang."
+      "imagePrompt": "Một người bạn đỡ đầu kia của thùng sách nặng để cùng khiêng lên cầu thang.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w019.webp",
+      "imageAlt": "Một người bạn đỡ đầu kia của thùng sách nặng để cùng khiêng lên cầu thang."
     },
     {
       "id": "boya-03-w020",
@@ -2006,7 +2044,9 @@
         "vi": "Trong giờ học chúng tôi đều nói tiếng Phổ thông."
       },
       "naturalUsage": "Dùng để mô tả ngôn ngữ được sử dụng khi giao tiếp.",
-      "imagePrompt": "Sinh viên đeo tai nghe luyện nói tiếng Phổ thông theo giáo viên trong phòng học ngôn ngữ."
+      "imagePrompt": "Sinh viên đeo tai nghe luyện nói tiếng Phổ thông theo giáo viên trong phòng học ngôn ngữ.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w020.webp",
+      "imageAlt": "Sinh viên đeo tai nghe luyện nói tiếng Phổ thông theo giáo viên trong phòng học ngôn ngữ."
     },
     {
       "id": "boya-03-w021",
@@ -2113,7 +2153,9 @@
         "vi": "Giáo viên nói phát âm của tôi ngày càng chuẩn."
       },
       "naturalUsage": "Tính từ đánh giá âm đọc hoặc động tác đúng theo mẫu.",
-      "imagePrompt": "Thợ may đối chiếu hai mảnh vải với khuôn chuẩn, các cạnh trùng khít hoàn toàn."
+      "imagePrompt": "Thợ may đối chiếu hai mảnh vải với khuôn chuẩn, các cạnh trùng khít hoàn toàn.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w021.webp",
+      "imageAlt": "Thợ may cẩn thận đặt rập chuẩn lên tấm vải để kiểm tra kích thước."
     },
     {
       "id": "boya-03-w022",
@@ -2222,7 +2264,9 @@
         "vi": "Tôi đã từng đến Bắc Kinh hai lần."
       },
       "naturalUsage": "Dùng khi kể trải nghiệm trong quá khứ, thường đi với trợ từ kinh nghiệm.",
-      "imagePrompt": "Người lớn xem ảnh cũ của chính mình thời còn là cầu thủ ở sân bóng trường."
+      "imagePrompt": "Người lớn xem ảnh cũ của chính mình thời còn là cầu thủ ở sân bóng trường.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w022.webp",
+      "imageAlt": "Người lớn xem ảnh cũ của chính mình thời còn là cầu thủ ở sân bóng trường."
     },
     {
       "id": "boya-03-w023",
@@ -2329,7 +2373,9 @@
         "vi": "Chúng tôi tập đối thoại bằng tiếng Trung với giáo viên."
       },
       "naturalUsage": "Chỉ hoạt động trao đổi trực tiếp qua nhiều lượt phát biểu.",
-      "imagePrompt": "Hai bạn diễn đối diện nhau trên sân khấu lớp học, lần lượt nói và lắng nghe."
+      "imagePrompt": "Hai bạn diễn đối diện nhau trên sân khấu lớp học, lần lượt nói và lắng nghe.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w023.webp",
+      "imageAlt": "Hai bạn diễn đối diện nhau trên sân khấu lớp học, lần lượt nói và lắng nghe."
     },
     {
       "id": "boya-03-w024",
@@ -2434,7 +2480,9 @@
         "vi": "Học sinh này rất ham học."
       },
       "naturalUsage": "Dùng nhận xét tích cực về người thích học hỏi; đây không phải nghĩa tốt của âm đọc thanh ba.",
-      "imagePrompt": "Sinh viên ham học chăm chú tìm thêm sách sau giờ học, trên bàn có nhiều tài liệu tự học."
+      "imagePrompt": "Sinh viên ham học chăm chú tìm thêm sách sau giờ học, trên bàn có nhiều tài liệu tự học.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w024.webp",
+      "imageAlt": "Sinh viên ham học chăm chú đọc sách và ghi chép giữa nhiều chồng tài liệu tự học."
     },
     {
       "id": "boya-03-w025",
@@ -2544,7 +2592,9 @@
         "vi": "Do mưa to nên trận đấu bị hủy."
       },
       "naturalUsage": "Làm liên từ dẫn một nguyên nhân, thường trong lời giải thích mạch lạc hoặc văn viết.",
-      "imagePrompt": "Mưa lớn làm sân bóng ngập nước, các cầu thủ buộc phải thu dọn đồ rời sân."
+      "imagePrompt": "Mưa lớn làm sân bóng ngập nước, các cầu thủ buộc phải thu dọn đồ rời sân.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w025.webp",
+      "imageAlt": "Mưa lớn làm sân bóng ngập nước, các cầu thủ buộc phải thu dọn đồ rời sân."
     },
     {
       "id": "boya-03-w026",
@@ -2651,7 +2701,9 @@
         "vi": "Cô ấy nói tiếng Trung rất lưu loát."
       },
       "naturalUsage": "Dùng để đánh giá độ trôi chảy của lời nói, không đồng nghĩa với phát âm hoàn toàn chuẩn.",
-      "imagePrompt": "Nữ sinh tự tin kể chuyện liền mạch trước lớp, cử chỉ tự nhiên và người nghe chăm chú."
+      "imagePrompt": "Nữ sinh tự tin kể chuyện liền mạch trước lớp, cử chỉ tự nhiên và người nghe chăm chú.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w026.webp",
+      "imageAlt": "Nữ sinh tự tin kể chuyện liền mạch trước lớp, cử chỉ tự nhiên và người nghe chăm chú."
     },
     {
       "id": "boya-03-w027",
@@ -2758,7 +2810,9 @@
         "vi": "Chúng ta có đủ thời gian chuẩn bị kỳ thi."
       },
       "naturalUsage": "Dùng trước danh từ để nhấn lượng cần thiết đã đáp ứng.",
-      "imagePrompt": "Chủ nhà đặt vừa đủ một chiếc bát và một đôi đũa cho từng người quanh bàn."
+      "imagePrompt": "Chủ nhà đặt vừa đủ một chiếc bát và một đôi đũa cho từng người quanh bàn.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w027.webp",
+      "imageAlt": "Chủ nhà đặt vừa đủ một chiếc bát và một đôi đũa cho từng người quanh bàn."
     },
     {
       "id": "boya-03-w028",
@@ -2842,7 +2896,9 @@
         "vi": "Ông thích nói tiếng địa phương ở nhà."
       },
       "naturalUsage": "Dùng khi nhắc tới ngôn ngữ địa phương trong đời sống và giao tiếp gia đình.",
-      "imagePrompt": "Hai người lớn tuổi trò chuyện bằng tiếng địa phương trong chợ quê, khách từ xa cố nghe hiểu."
+      "imagePrompt": "Hai người lớn tuổi trò chuyện bằng tiếng địa phương trong chợ quê, khách từ xa cố nghe hiểu.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w028.webp",
+      "imageAlt": "Hai người lớn tuổi trò chuyện bằng tiếng địa phương trong chợ quê, khách từ xa cố nghe hiểu."
     },
     {
       "id": "boya-03-w029",
@@ -2928,7 +2984,9 @@
         "vi": "Mùa đông vùng Đông Bắc Trung Quốc rất lạnh."
       },
       "naturalUsage": "Dùng khi nói về khu vực địa lý, khí hậu, phong tục của miền Đông Bắc Trung Quốc.",
-      "imagePrompt": "Bản đồ dáng Trung Quốc giản lược, góc đông bắc được tô nổi bật cạnh cảnh rừng tuyết và làng mùa đông."
+      "imagePrompt": "Bản đồ dáng Trung Quốc giản lược, góc đông bắc được tô nổi bật cạnh cảnh rừng tuyết và làng mùa đông.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w029.webp",
+      "imageAlt": "Bản đồ dáng Trung Quốc giản lược, góc đông bắc được tô nổi bật cạnh cảnh rừng tuyết và làng mùa đông."
     },
     {
       "id": "boya-03-w030",
@@ -3035,7 +3093,9 @@
         "vi": "Đây là một vấn đề rất nghiêm túc."
       },
       "naturalUsage": "Dùng khi sự việc cần được xem xét nghiêm chỉnh, không thể xem nhẹ.",
-      "imagePrompt": "Thầy giáo có nét mặt nghiêm túc trao đổi vấn đề quan trọng với cả lớp đang im lặng."
+      "imagePrompt": "Thầy giáo có nét mặt nghiêm túc trao đổi vấn đề quan trọng với cả lớp đang im lặng.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w030.webp",
+      "imageAlt": "Thầy giáo có nét mặt nghiêm túc trao đổi vấn đề quan trọng với cả lớp đang im lặng."
     },
     {
       "id": "boya-03-w031",
@@ -3142,7 +3202,9 @@
         "vi": "Cuộc họp ngày mai do quản lý chủ trì."
       },
       "naturalUsage": "Dùng khi chỉ người điều hành cuộc họp và mời các thành viên phát biểu.",
-      "imagePrompt": "Người dẫn chương trình cầm micro trên sân khấu và đưa tay giới thiệu khách mời."
+      "imagePrompt": "Người dẫn chương trình cầm micro trên sân khấu và đưa tay giới thiệu khách mời.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w031.webp",
+      "imageAlt": "Người dẫn chương trình cầm micro trên sân khấu và đưa tay giới thiệu khách mời."
     },
     {
       "id": "boya-03-w032",
@@ -3249,7 +3311,9 @@
         "vi": "Anh ấy nói tiếng Phổ thông có chút giọng miền Nam."
       },
       "naturalUsage": "Dùng khi nhận xét dấu ấn vùng miền trong cách phát âm.",
-      "imagePrompt": "Hai người từ hai vùng cùng nói vào micro, hai dải sóng giọng nói có đường nét khác nhau."
+      "imagePrompt": "Hai người từ hai vùng cùng nói vào micro, hai dải sóng giọng nói có đường nét khác nhau.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w032.webp",
+      "imageAlt": "Hai người từ hai vùng cùng nói vào micro, hai dải sóng giọng nói có đường nét khác nhau."
     },
     {
       "id": "boya-03-w033",
@@ -3335,7 +3399,9 @@
         "vi": "Chúng ta gọi một đĩa thịt heo chua ngọt nhé."
       },
       "naturalUsage": "Dùng khi gọi món trên thực đơn, thường đi với động từ chỉ gọi món.",
-      "imagePrompt": "Đĩa thịt lợn chiên phủ sốt chua ngọt bóng bên các miếng dứa và ớt chuông nhiều màu."
+      "imagePrompt": "Đĩa thịt lợn chiên phủ sốt chua ngọt bóng bên các miếng dứa và ớt chuông nhiều màu.",
+      "image": "assets/vocabulary/lesson-03/boya-03-w033.webp",
+      "imageAlt": "Đĩa thịt lợn chiên phủ sốt chua ngọt bóng bên các miếng dứa và ớt chuông nhiều màu."
     },
     {
       "id": "boya-03-w034",

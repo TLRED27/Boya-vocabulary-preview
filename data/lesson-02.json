@@ -97,7 +97,9 @@
       ],
       "mistakes": [],
       "emoji": "🥇",
-      "imagePrompt": "Một sinh viên kéo vali qua cổng ký túc xá lần đầu, cầm chìa khóa mới và bản đồ trống."
+      "imagePrompt": "Một sinh viên kéo vali qua cổng ký túc xá lần đầu, cầm chìa khóa mới và bản đồ trống.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w001.webp",
+      "imageAlt": "Một sinh viên kéo vali qua cổng ký túc xá lần đầu, cầm chìa khóa mới và bản đồ trống."
     },
     {
       "id": "boya-02-w002",
@@ -183,7 +185,9 @@
       ],
       "mistakes": [],
       "emoji": "🏫",
-      "imagePrompt": "Tân sinh viên đeo ba lô được thầy cô chào đón tại bàn nhập học trong sân trường."
+      "imagePrompt": "Tân sinh viên đeo ba lô được thầy cô chào đón tại bàn nhập học trong sân trường.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w002.webp",
+      "imageAlt": "Tân sinh viên đeo ba lô được thầy cô chào đón tại bàn nhập học trong sân trường."
     },
     {
       "id": "boya-02-w003",
@@ -269,7 +273,9 @@
       ],
       "mistakes": [],
       "emoji": "📑",
-      "imagePrompt": "Sinh viên lần lượt nộp hồ sơ, nhận dấu xác nhận rồi lấy thẻ tại quầy hành chính."
+      "imagePrompt": "Sinh viên lần lượt nộp hồ sơ, nhận dấu xác nhận rồi lấy thẻ tại quầy hành chính.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w003.webp",
+      "imageAlt": "Sinh viên lần lượt nộp hồ sơ, nhận dấu xác nhận rồi lấy thẻ tại quầy hành chính."
     },
     {
       "id": "boya-02-w004",
@@ -355,7 +361,9 @@
       ],
       "mistakes": [],
       "emoji": "😣",
-      "imagePrompt": "Một người đau khổ cúi mặt ôm bức ảnh cũ, bạn thân ngồi cạnh an ủi."
+      "imagePrompt": "Một người đau khổ cúi mặt ôm bức ảnh cũ, bạn thân ngồi cạnh an ủi.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w004.webp",
+      "imageAlt": "Một người đau khổ cúi mặt ôm bức ảnh cũ, bạn thân ngồi cạnh an ủi."
     },
     {
       "id": "boya-02-w005",
@@ -441,7 +449,9 @@
       ],
       "mistakes": [],
       "emoji": "📖",
-      "imagePrompt": "Tối trước buổi học, sinh viên mở bài mới có hình minh họa và chuẩn bị sách vở cho sáng mai."
+      "imagePrompt": "Tối trước buổi học, sinh viên mở bài mới có hình minh họa và chuẩn bị sách vở cho sáng mai.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w005.webp",
+      "imageAlt": "Tối trước buổi học, sinh viên mở bài mới có hình minh họa và chuẩn bị sách vở cho sáng mai."
     },
     {
       "id": "boya-02-w006",
@@ -615,7 +625,9 @@
       ],
       "mistakes": [],
       "emoji": "🌾",
-      "imagePrompt": "Sau buổi học làm gốm, học viên tự hào nâng chiếc bát đầu tiên tự làm cạnh bàn xoay."
+      "imagePrompt": "Sau buổi học làm gốm, học viên tự hào nâng chiếc bát đầu tiên tự làm cạnh bàn xoay.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w007.webp",
+      "imageAlt": "Sau buổi học làm gốm, học viên tự hào nâng chiếc bát đầu tiên tự làm cạnh bàn xoay."
     },
     {
       "id": "boya-02-w008",
@@ -710,7 +722,9 @@
       ],
       "mistakes": [],
       "emoji": "☝️",
-      "imagePrompt": "Đầu bếp giơ một ngón tay nhắc học viên rửa tay trước khi bắt đầu nấu ăn."
+      "imagePrompt": "Đầu bếp giơ một ngón tay nhắc học viên rửa tay trước khi bắt đầu nấu ăn.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w008.webp",
+      "imageAlt": "Đầu bếp giơ một ngón tay nhắc học viên rửa tay trước khi bắt đầu nấu ăn."
     },
     {
       "id": "boya-02-w009",
@@ -796,7 +810,9 @@
       ],
       "mistakes": [],
       "emoji": "🎯",
-      "imagePrompt": "Mũi tên ghim chính giữa hồng tâm trên bia tròn nhiều màu không có chữ số."
+      "imagePrompt": "Mũi tên ghim chính giữa hồng tâm trên bia tròn nhiều màu không có chữ số.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w009.webp",
+      "imageAlt": "Mũi tên ghim chính giữa hồng tâm trên bia tròn nhiều màu không có chữ số."
     },
     {
       "id": "boya-02-w010",
@@ -882,7 +898,9 @@
       ],
       "mistakes": [],
       "emoji": "💡",
-      "imagePrompt": "Học sinh chợt hiểu cách ghép hình khi bạn chỉ đúng vị trí, nét mặt bừng sáng."
+      "imagePrompt": "Học sinh chợt hiểu cách ghép hình khi bạn chỉ đúng vị trí, nét mặt bừng sáng.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w010.webp",
+      "imageAlt": "Học sinh chợt hiểu cách ghép hình khi bạn chỉ đúng vị trí, nét mặt bừng sáng."
     },
     {
       "id": "boya-02-w011",
@@ -968,7 +986,9 @@
       ],
       "mistakes": [],
       "emoji": "❓",
-      "imagePrompt": "Học sinh suy nghĩ trước bài toán hình học minh họa bằng hình khối và một ô còn trống."
+      "imagePrompt": "Học sinh suy nghĩ trước bài toán hình học minh họa bằng hình khối và một ô còn trống.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w011.webp",
+      "imageAlt": "Học sinh suy nghĩ trước bài toán hình học minh họa bằng hình khối và một ô còn trống."
     },
     {
       "id": "boya-02-w012",
@@ -1054,7 +1074,9 @@
       ],
       "mistakes": [],
       "emoji": "⭐",
-      "imagePrompt": "Giữa nhiều loại trái cây, cô gái vui vẻ chọn riêng quả xoài yêu thích, các quả khác lùi về hậu cảnh."
+      "imagePrompt": "Giữa nhiều loại trái cây, cô gái vui vẻ chọn riêng quả xoài yêu thích, các quả khác lùi về hậu cảnh.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w012.webp",
+      "imageAlt": "Giữa nhiều loại trái cây, cô gái vui vẻ chọn riêng quả xoài yêu thích, các quả khác lùi về hậu cảnh."
     },
     {
       "id": "boya-02-w013",
@@ -1140,7 +1162,9 @@
       ],
       "mistakes": [],
       "emoji": "✍️",
-      "imagePrompt": "Bàn tay cầm bút điền vào ô trống của biểu mẫu chỉ có các dòng kẻ và ô vuông."
+      "imagePrompt": "Bàn tay cầm bút điền vào ô trống của biểu mẫu chỉ có các dòng kẻ và ô vuông.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w013.webp",
+      "imageAlt": "Bàn tay cầm bút điền vào ô trống của biểu mẫu chỉ có các dòng kẻ và ô vuông."
     },
     {
       "id": "boya-02-w014",
@@ -1226,7 +1250,9 @@
       ],
       "mistakes": [],
       "emoji": "📚",
-      "imagePrompt": "Sinh viên chăm chú đọc sách dày trong góc thư viện yên tĩnh, bìa sách hướng ra ngoài."
+      "imagePrompt": "Sinh viên chăm chú đọc sách dày trong góc thư viện yên tĩnh, bìa sách hướng ra ngoài.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w014.webp",
+      "imageAlt": "Sinh viên chăm chú đọc sách dày trong góc thư viện yên tĩnh, bìa sách hướng ra ngoài."
     },
     {
       "id": "boya-02-w015",
@@ -1312,7 +1338,9 @@
       ],
       "mistakes": [],
       "emoji": "🔁",
-      "imagePrompt": "Ba buổi sáng khác nhau, cùng một sinh viên luôn chạy tới khi xe buýt vừa rời bến."
+      "imagePrompt": "Ba buổi sáng khác nhau, cùng một sinh viên luôn chạy tới khi xe buýt vừa rời bến.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w015.webp",
+      "imageAlt": "Ba buổi sáng khác nhau, cùng một sinh viên luôn chạy tới khi xe buýt vừa rời bến."
     },
     {
       "id": "boya-02-w016",
@@ -1398,7 +1426,9 @@
       ],
       "mistakes": [],
       "emoji": "👥",
-      "imagePrompt": "Sinh viên ngạc nhiên nhìn khá nhiều sách vừa mượn xếp thành nhiều chồng trên bàn."
+      "imagePrompt": "Sinh viên ngạc nhiên nhìn khá nhiều sách vừa mượn xếp thành nhiều chồng trên bàn.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w016.webp",
+      "imageAlt": "Sinh viên ngạc nhiên nhìn khá nhiều sách vừa mượn xếp thành nhiều chồng trên bàn."
     },
     {
       "id": "boya-02-w017",
@@ -1484,7 +1514,9 @@
       ],
       "mistakes": [],
       "emoji": "⏱️",
-      "imagePrompt": "Hai vận động viên chạm dải băng đích đúng cùng một thời điểm."
+      "imagePrompt": "Hai vận động viên chạm dải băng đích đúng cùng một thời điểm.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w017.webp",
+      "imageAlt": "Hai vận động viên chạm dải băng đích đúng cùng một thời điểm."
     },
     {
       "id": "boya-02-w018",
@@ -1579,7 +1611,9 @@
       ],
       "mistakes": [],
       "emoji": "🧭",
-      "imagePrompt": "Cư dân quen đường tự tin chỉ lối tắt trong ngõ nhỏ cho du khách đang xem bản đồ."
+      "imagePrompt": "Cư dân quen đường tự tin chỉ lối tắt trong ngõ nhỏ cho du khách đang xem bản đồ.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w018.webp",
+      "imageAlt": "Cư dân quen đường tự tin chỉ lối tắt trong ngõ nhỏ cho du khách đang xem bản đồ."
     },
     {
       "id": "boya-02-w019",
@@ -1665,7 +1699,9 @@
       ],
       "mistakes": [],
       "emoji": "🌳",
-      "imagePrompt": "Không gian sống quanh ký túc xá với cây xanh, sân tập, lối đi và hồ nước sạch."
+      "imagePrompt": "Không gian sống quanh ký túc xá với cây xanh, sân tập, lối đi và hồ nước sạch.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w019.webp",
+      "imageAlt": "Không gian sống quanh ký túc xá với cây xanh, sân tập, lối đi và hồ nước sạch."
     },
     {
       "id": "boya-02-w020",
@@ -1751,7 +1787,9 @@
       ],
       "mistakes": [],
       "emoji": "🦎",
-      "imagePrompt": "Sinh viên mới ban đầu bỡ ngỡ, sau đó vui vẻ dùng đũa thành thạo cùng bạn trong nhà ăn."
+      "imagePrompt": "Sinh viên mới ban đầu bỡ ngỡ, sau đó vui vẻ dùng đũa thành thạo cùng bạn trong nhà ăn.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w020.webp",
+      "imageAlt": "Sinh viên mới tập dùng đũa trong nhà ăn, có bạn bên cạnh động viên để dần quen với cách ăn mới."
     },
     {
       "id": "boya-02-w021",
@@ -1837,7 +1875,9 @@
       ],
       "mistakes": [],
       "emoji": "💭",
-      "imagePrompt": "Một em nhỏ nhìn hộp bìa, trong bong bóng tưởng tượng chiếc hộp biến thành tàu vũ trụ."
+      "imagePrompt": "Một em nhỏ nhìn hộp bìa, trong bong bóng tưởng tượng chiếc hộp biến thành tàu vũ trụ.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w021.webp",
+      "imageAlt": "Một em nhỏ nhìn hộp bìa, trong bong bóng tưởng tượng chiếc hộp biến thành tàu vũ trụ."
     },
     {
       "id": "boya-02-w022",
@@ -1923,7 +1963,9 @@
       ],
       "mistakes": [],
       "emoji": "🌐",
-      "imagePrompt": "Một ngư dân tung lưới mắt cáo rộng trên mặt hồ, đường lưới hiện rõ dưới nắng."
+      "imagePrompt": "Một ngư dân tung lưới mắt cáo rộng trên mặt hồ, đường lưới hiện rõ dưới nắng.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w022.webp",
+      "imageAlt": "Một ngư dân tung lưới mắt cáo rộng trên mặt hồ, đường lưới hiện rõ dưới nắng."
     },
     {
       "id": "boya-02-w023",
@@ -2009,7 +2051,9 @@
       ],
       "mistakes": [],
       "emoji": "🚦",
-      "imagePrompt": "Ngã tư đông đúc có xe buýt, ô tô, xe đạp và người qua đường theo đèn giao thông."
+      "imagePrompt": "Ngã tư đông đúc có xe buýt, ô tô, xe đạp và người qua đường theo đèn giao thông.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w023.webp",
+      "imageAlt": "Ngã tư đông đúc có xe buýt, ô tô, xe đạp và người qua đường theo đèn giao thông."
     },
     {
       "id": "boya-02-w024",
@@ -2095,7 +2139,9 @@
       ],
       "mistakes": [],
       "emoji": "🛍️",
-      "imagePrompt": "Hai người bạn thong thả dạo qua các gian hàng ngoài trời, dừng ngắm đồ thủ công."
+      "imagePrompt": "Hai người bạn thong thả dạo qua các gian hàng ngoài trời, dừng ngắm đồ thủ công.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w024.webp",
+      "imageAlt": "Hai người bạn thong thả dạo qua các gian hàng ngoài trời, dừng ngắm đồ thủ công."
     },
     {
       "id": "boya-02-w025",
@@ -2198,7 +2244,9 @@
       ],
       "mistakes": [],
       "emoji": "📌",
-      "imagePrompt": "Giáo viên giới thiệu nhóm nhạc cụ rồi nhấc một chiếc đàn nhỏ làm ví dụ cho cả lớp."
+      "imagePrompt": "Giáo viên giới thiệu nhóm nhạc cụ rồi nhấc một chiếc đàn nhỏ làm ví dụ cho cả lớp.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w025.webp",
+      "imageAlt": "Giáo viên giới thiệu nhóm nhạc cụ rồi nhấc một chiếc đàn nhỏ làm ví dụ cho cả lớp."
     },
     {
       "id": "boya-02-w026",
@@ -2284,7 +2332,9 @@
       ],
       "mistakes": [],
       "emoji": "🤝",
-      "imagePrompt": "Người mua và người bán ở chợ mỉm cười, ra hiệu bằng ngón tay để thương lượng giá chiếc túi."
+      "imagePrompt": "Người mua và người bán ở chợ mỉm cười, ra hiệu bằng ngón tay để thương lượng giá chiếc túi.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w026.webp",
+      "imageAlt": "Người mua và người bán ở chợ mỉm cười, ra hiệu bằng ngón tay để thương lượng giá chiếc túi."
     },
     {
       "id": "boya-02-w027",
@@ -2370,7 +2420,9 @@
       ],
       "mistakes": [],
       "emoji": "🌍",
-      "imagePrompt": "Sinh viên từ nhiều quốc gia cùng trao đổi quanh quả địa cầu trong phòng hội thảo."
+      "imagePrompt": "Sinh viên từ nhiều quốc gia cùng trao đổi quanh quả địa cầu trong phòng hội thảo.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w027.webp",
+      "imageAlt": "Sinh viên từ nhiều quốc gia cùng trao đổi quanh quả địa cầu trong phòng hội thảo."
     },
     {
       "id": "boya-02-w028",
@@ -2456,7 +2508,9 @@
       ],
       "mistakes": [],
       "emoji": "❗",
-      "imagePrompt": "Người đi xe đạp dừng lại đội mũ bảo hiểm trước khi lên đường, làm nổi bật bước cần thiết."
+      "imagePrompt": "Người đi xe đạp dừng lại đội mũ bảo hiểm trước khi lên đường, làm nổi bật bước cần thiết.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w028.webp",
+      "imageAlt": "Người đi xe đạp dừng lại đội mũ bảo hiểm trước khi lên đường, làm nổi bật bước cần thiết."
     },
     {
       "id": "boya-02-w029",
@@ -2551,7 +2605,9 @@
       ],
       "mistakes": [],
       "emoji": "💬",
-      "imagePrompt": "Hai sinh viên trao đổi ý tưởng qua lại, cùng chỉ vào mô hình và lắng nghe nhau."
+      "imagePrompt": "Hai sinh viên trao đổi ý tưởng qua lại, cùng chỉ vào mô hình và lắng nghe nhau.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w029.webp",
+      "imageAlt": "Hai sinh viên trao đổi ý tưởng qua lại, cùng chỉ vào mô hình và lắng nghe nhau."
     },
     {
       "id": "boya-02-w030",
@@ -2637,7 +2693,9 @@
       ],
       "mistakes": [],
       "emoji": "🧑‍🏫",
-      "imagePrompt": "Một chuyên gia máy tính giải thích bo mạch cho nhóm bạn đang chăm chú lắng nghe."
+      "imagePrompt": "Một chuyên gia máy tính giải thích bo mạch cho nhóm bạn đang chăm chú lắng nghe.",
+      "image": "assets/vocabulary/lesson-02/boya-02-w030.webp",
+      "imageAlt": "Một chuyên gia máy tính giải thích bo mạch cho nhóm bạn đang chăm chú lắng nghe."
     }
   ],
   "exercises": [
